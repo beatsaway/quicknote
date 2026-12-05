@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fix-it practice &mdash; plurals, prepositions, verbs</title>
+  <style>
+    :root {
+      --bg: #fff;
+      --text: #1a1a1a;
+      --muted: #555;
+      --accent: #1565c0;
+      --border: #dcd6cb;
+      --ok: #e8f5e9;
+      --ok-b: #2e7d32;
+      --bad: #ffebee;
+      --bad-b: #c62828;
+      --bank: #e3f2fd;
+      --font: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.45rem 0.75rem;
+    }
+    .home-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      font-size: 1rem;
+      text-decoration: none;
+      border-radius: 4px;
+      flex-shrink: 0;
+      color: #fff;
+    }
+    .home-link:hover { background: rgba(255, 255, 255, 0.15); }
+    header h1 {
+      margin: 0;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    header .sub {
+      margin-left: 0.4rem;
+      font-size: 0.78rem;
+      font-weight: 400;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1rem 1.1rem 2.5rem;
+    }
+    .intro {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: 0 0 1.1rem;
+    }
+    .intro p { margin: 0 0 0.6rem; }
+    .section {
+      padding: 0.25rem 0 1.15rem;
+      margin-bottom: 0.75rem;
+    }
+    .section-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #fff;
+      background: #2e7d32;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.45rem;
+    }
+    .section h2 {
+      margin: 0 0 0.55rem;
+      font-size: 0.98rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .marks {
+      float: right;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.2rem 0.5rem;
+      margin-top: -0.15rem;
+    }
+    .word-bank {
+      margin: 0 0 0.85rem;
+      padding: 0.55rem 0.75rem;
+      background: var(--bank);
+      border: 1px dashed var(--accent);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #0d47a1;
+      letter-spacing: 0.02em;
+    }
+    .item {
+      margin: 0 0 0.85rem;
+      font-size: 0.94rem;
+      line-height: 1.85;
+    }
+    .item:last-child { margin-bottom: 0; }
+    .item-num {
+      display: inline-block;
+      min-width: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .blank-wrap {
+      display: inline-block;
+      vertical-align: baseline;
+      margin: 0 1px;
+    }
+    .blank-select {
+      font: inherit;
+      font-size: 0.88rem;
+      min-width: 5.2em;
+      max-width: 8.5em;
+      padding: 2px 4px;
+      border: 1px solid #bbb;
+      border-radius: 4px;
+      background: #fffef8;
+      vertical-align: baseline;
+    }
+    .blank-select:hover,
+    .blank-select:focus {
+      border-color: var(--accent);
+      outline: none;
+      background: #fff;
+    }
+    .blank-select.correct {
+      border-color: var(--ok-b);
+      background: var(--ok);
+    }
+    .blank-select.incorrect {
+      border-color: var(--bad-b);
+      background: var(--bad);
+    }
+    .quiz {
+      margin: 0 0 1rem;
+    }
+    .quiz .q {
+      margin: 0 0 0.45rem;
+      font-size: 0.94rem;
+    }
+    .quiz label.opt {
+      display: block;
+      margin: 0.3rem 0;
+      padding: 0.3rem 0.45rem;
+      border: 1px solid #e2ded6;
+      border-radius: 6px;
+      background: #fbfaf7;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .quiz label.opt input {
+      margin-right: 0.45rem;
+    }
+    .quiz label.opt.correct {
+      border-color: var(--ok-b);
+      background: var(--ok);
+    }
+    .quiz label.opt.incorrect {
+      border-color: var(--bad-b);
+      background: var(--bad);
+    }
+    .remember {
+      margin-top: 0.75rem;
+      padding: 0.55rem 0.7rem;
+      background: #fff8e1;
+      border-left: 4px solid #f9a825;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      color: var(--text);
+    }
+    .remember strong {
+      display: block;
+      margin-bottom: 0.2rem;
+      color: #8d6e00;
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+    }
+    .remember .yue {
+      display: block;
+      margin-top: 0.25rem;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      margin-top: 0.25rem;
+    }
+    button {
+      font-family: inherit;
+      font-size: 0.85rem;
+      padding: 0.4rem 0.85rem;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: #fff;
+      color: var(--accent);
+    }
+    .score {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .score.done { color: var(--ok-b); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="home-link" aria-label="Grammar hub" title="Grammar hub">←</a>
+    <h1>Fix-it practice <span class="sub">plurals · prepositions · verbs</span></h1>
+  </header>
+  <main>
+    <div class="intro">
+      <p>Three patterns came up in the Chinese white dolphins speech. This set drills those three patterns, using sentences from the speech and a few new ones.</p>
+      <p>Try one section at a time, then press <strong>Check answers</strong>. Wrong answers turn red so you can try again.</p>
+    </div>
+
+    <section class="section" id="part-a">
+      <span class="marks" id="marks-a">Marks: — / 9</span>
+      <div class="section-label">A</div>
+      <h2>One or many? Choose the correct noun.</h2>
+
+      <p class="item"><span class="item-num">1.</span> A dolphin has one <span data-blank data-section="a" data-answer="body" data-bank="body"></span>.</p>
+      <p class="item"><span class="item-num">2.</span> Dolphins have pink <span data-blank data-section="a" data-answer="bodies" data-bank="body"></span>.</p>
+      <p class="item"><span class="item-num">3.</span> We saw three <span data-blank data-section="a" data-answer="dolphins" data-bank="dolphin"></span> near Lantau Island.</p>
+      <p class="item"><span class="item-num">4.</span> There is a lot of <span data-blank data-section="a" data-answer="rubbish" data-bank="rubbish"></span> in the sea.</p>
+      <p class="item"><span class="item-num">5.</span> The teacher gave us some useful <span data-blank data-section="a" data-answer="advice" data-bank="advice"></span>.</p>
+      <p class="item"><span class="item-num">6.</span> I need more <span data-blank data-section="a" data-answer="information" data-bank="information"></span> about the dolphins.</p>
+      <p class="item"><span class="item-num">7.</span> The fishermen caught two <span data-blank data-section="a" data-answer="fish" data-bank="fish"></span> and one <span data-blank data-section="a" data-answer="squid" data-bank="squid"></span>.</p>
+      <p class="item"><span class="item-num">8.</span> Their <span data-blank data-section="a" data-answer="habitat" data-bank="habitat"></span> is the sea around Lantau Island.</p>
+
+      <div class="remember">
+        <strong>Remember</strong>
+        body → bodies. dolphin → dolphins. habitat → habitats. rubbish, advice and information never take an s. fish and squid stay the same in the plural.
+        <span class="yue">記住：rubbish、advice、information 唔加 s。fish、squid 複數不變。</span>
+      </div>
+    </section>
+
+    <section class="section" id="part-b">
+      <span class="marks" id="marks-b">Marks: — / 11</span>
+      <div class="section-label">B</div>
+      <h2>Which preposition? Fill in the blanks.</h2>
+      <div class="word-bank">about &nbsp;·&nbsp; as &nbsp;·&nbsp; for &nbsp;·&nbsp; from &nbsp;·&nbsp; in &nbsp;·&nbsp; on &nbsp;·&nbsp; with</div>
+
+      <p class="item"><span class="item-num">1.</span> Chinese white dolphins are listed <span data-blank data-section="b" data-answer="as" data-bank="prep"></span> an endangered species.</p>
+      <p class="item"><span class="item-num">2.</span> We must protect the dolphins <span data-blank data-section="b" data-answer="from" data-bank="prep"></span> pollution.</p>
+      <p class="item"><span class="item-num">3.</span> This can prevent rubbish <span data-blank data-section="b" data-answer="from" data-bank="prep"></span> going into the sea.</p>
+      <p class="item"><span class="item-num">4.</span> God shall deliver us <span data-blank data-section="b" data-answer="from" data-bank="prep"></span> evil.</p>
+      <p class="item"><span class="item-num">5.</span> Dolphins depend <span data-blank data-section="b" data-answer="on" data-bank="prep"></span> fish and squid.</p>
+      <p class="item"><span class="item-num">6.</span> Overfishing results <span data-blank data-section="b" data-answer="in" data-bank="prep"></span> less food for the dolphins.</p>
+      <p class="item"><span class="item-num">7.</span> We should apologise <span data-blank data-section="b" data-answer="for" data-bank="prep"></span> the rubbish in the sea.</p>
+      <p class="item"><span class="item-num">8.</span> The dolphins suffer <span data-blank data-section="b" data-answer="from" data-bank="prep"></span> dirty water.</p>
+      <p class="item"><span class="item-num">9.</span> We must deal <span data-blank data-section="b" data-answer="with" data-bank="prep"></span> the rubbish properly.</p>
+      <p class="item"><span class="item-num">10.</span> They are famous <span data-blank data-section="b" data-answer="for" data-bank="prep"></span> their pink colour.</p>
+      <p class="item"><span class="item-num">11.</span> I am worried <span data-blank data-section="b" data-answer="about" data-bank="prep"></span> the dolphins.</p>
+
+      <div class="remember">
+        <strong>Remember</strong>
+        listed as · protect … from · prevent … from · deliver … from · suffer … from · depend on · result in · apologise for · deal with · famous for · worried about
+        <span class="yue">記住：prevent … from、protect … from、depend on。介詞要連住動詞一齊記。</span>
+      </div>
+    </section>
+
+    <section class="section" id="part-c">
+      <span class="marks" id="marks-c">Marks: — / 6</span>
+      <div class="section-label">C</div>
+      <h2>Put the verb back. Choose the correct form.</h2>
+
+      <p class="item"><span class="item-num">1.</span> Their bodies <span data-blank data-section="c" data-answer="are" data-bank="be"></span> pink.</p>
+      <p class="item"><span class="item-num">2.</span> The first threat they <span data-blank data-section="c" data-answer="face" data-bank="face"></span> is overfishing.</p>
+      <p class="item"><span class="item-num">3.</span> The fishers <span data-blank data-section="c" data-answer="are" data-bank="be"></span> overfishing in these areas.</p>
+      <p class="item"><span class="item-num">4.</span> It can prevent water pollution from <span data-blank data-section="c" data-answer="happening" data-bank="happen"></span>.</p>
+      <p class="item"><span class="item-num">5.</span> Chinese white dolphins <span data-blank data-section="c" data-answer="are listed" data-bank="list"></span> as an endangered species.</p>
+      <p class="item"><span class="item-num">6.</span> Their numbers <span data-blank data-section="c" data-answer="are falling" data-bank="fall"></span> rapidly.</p>
+
+      <div class="remember">
+        <strong>Remember</strong>
+        Every sentence needs a main verb. Singular subject takes is, becomes or faces. Plural subject takes are, become or face. After from, use the -ing form, as in from happening.
+        <span class="yue">記住：每句都要有動詞。單數主語用 is／becomes，複數用 are／become。from 後面用 -ing。</span>
+      </div>
+    </section>
+
+    <section class="section" id="part-d">
+      <span class="marks" id="marks-d">Marks: — / 6</span>
+      <div class="section-label">D</div>
+      <h2>Pick the better sentence.</h2>
+
+      <div class="quiz" data-quiz data-section="d" data-answer="a">
+        <p class="q"><span class="item-num">1.</span> Which sentence is correct?</p>
+        <label class="opt"><input type="radio" name="q1" value="a"> The first threat they face is overfishing.</label>
+        <label class="opt"><input type="radio" name="q1" value="b"> The first threat that they are facing which is overfishing.</label>
+      </div>
+
+      <div class="quiz" data-quiz data-section="d" data-answer="b">
+        <p class="q"><span class="item-num">2.</span> Which sentence is correct?</p>
+        <label class="opt"><input type="radio" name="q2" value="a"> Their body becomes sick and poisoned.</label>
+        <label class="opt"><input type="radio" name="q2" value="b"> Their bodies become sick and poisoned.</label>
+      </div>
+
+      <div class="quiz" data-quiz data-section="d" data-answer="b">
+        <p class="q"><span class="item-num">3.</span> Which sentence is correct?</p>
+        <label class="opt"><input type="radio" name="q3" value="a"> She was listed in the second seed.</label>
+        <label class="opt"><input type="radio" name="q3" value="b"> She was listed as the second seed.</label>
+      </div>
+
+      <div class="quiz" data-quiz data-section="d" data-answer="a">
+        <p class="q"><span class="item-num">4.</span> Which sentence is correct?</p>
+        <label class="opt"><input type="radio" name="q4" value="a"> It can prevent overfishing from happening.</label>
+        <label class="opt"><input type="radio" name="q4" value="b"> It can prevent overfishing from happen.</label>
+      </div>
+
+      <div class="quiz" data-quiz data-section="d" data-answer="b">
+        <p class="q"><span class="item-num">5.</span> Which sentence is right for the speech?</p>
+        <label class="opt"><input type="radio" name="q5" value="a"> There are only 40 dolphins in the world.</label>
+        <label class="opt"><input type="radio" name="q5" value="b"> There are only 40 dolphins in Hong Kong waters.</label>
+      </div>
+
+      <div class="quiz" data-quiz data-section="d" data-answer="a">
+        <p class="q"><span class="item-num">6.</span> Which sentence is correct?</p>
+        <label class="opt"><input type="radio" name="q6" value="a"> Fish and squid are the same in the plural.</label>
+        <label class="opt"><input type="radio" name="q6" value="b"> Fish and squids are the same in the plural.</label>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="btn-check">Check answers</button>
+      <button type="button" class="secondary" id="btn-reset">Reset</button>
+      <span class="score" id="score">Total: — / 32</span>
+    </div>
+  </main>
+
+  <script>
+(function () {
+  var banks = {
+    body: ["body", "bodies"],
+    dolphin: ["dolphin", "dolphins"],
+    rubbish: ["rubbish", "rubbishes"],
+    advice: ["advice", "advices"],
+    information: ["information", "informations"],
+    fish: ["fish", "fishes"],
+    squid: ["squid", "squids"],
+    habitat: ["habitat", "habitats"],
+    prep: ["about", "as", "for", "from", "in", "on", "with"],
+    be: ["is", "are", "be"],
+    face: ["face", "faces", "facing"],
+    happen: ["happen", "happening", "happened"],
+    list: ["lists", "are listed", "listing"],
+    fall: ["is falling", "are falling", "falling"]
+  };
+
+  var sections = ["a", "b", "c", "d"];
+  var maxMarks = { a: 0, b: 0, c: 0, d: 0 };
+
+  function buildSelects() {
+    document.querySelectorAll("[data-blank]").forEach(function (el) {
+      var bankKey = el.getAttribute("data-bank");
+      var words = banks[bankKey] || [];
+      var sel = document.createElement("select");
+      sel.className = "blank-select";
+      sel.setAttribute("aria-label", "Choose a word");
+      sel.setAttribute("data-answer", el.getAttribute("data-answer"));
+      var opt0 = document.createElement("option");
+      opt0.value = "";
+      opt0.textContent = "—";
+      sel.appendChild(opt0);
+      words.forEach(function (w) {
+        var o = document.createElement("option");
+        o.value = w;
+        o.textContent = w;
+        sel.appendChild(o);
+      });
+      el.className = "blank-wrap";
+      el.appendChild(sel);
+    });
+  }
+
+  function countMax() {
+    sections.forEach(function (s) { maxMarks[s] = 0; });
+    document.querySelectorAll("[data-blank]").forEach(function (el) {
+      maxMarks[el.getAttribute("data-section")]++;
+    });
+    document.querySelectorAll("[data-quiz]").forEach(function (q) {
+      maxMarks[q.getAttribute("data-section")]++;
+    });
+    sections.forEach(function (s) {
+      var m = document.getElementById("marks-" + s);
+      if (m) m.textContent = "Marks: — / " + maxMarks[s];
+    });
+    var total = sections.reduce(function (n, s) { return n + maxMarks[s]; }, 0);
+    document.getElementById("score").textContent = "Total: — / " + total;
+  }
+
+  function clearMarks() {
+    document.querySelectorAll(".blank-select").forEach(function (sel) {
+      sel.classList.remove("correct", "incorrect");
+    });
+    document.querySelectorAll(".quiz label.opt").forEach(function (lab) {
+      lab.classList.remove("correct", "incorrect");
+    });
+    var total = sections.reduce(function (n, s) { return n + maxMarks[s]; }, 0);
+    sections.forEach(function (s) {
+      document.getElementById("marks-" + s).textContent = "Marks: — / " + maxMarks[s];
+    });
+    var score = document.getElementById("score");
+    score.textContent = "Total: — / " + total;
+    score.classList.remove("done");
+  }
+
+  function check() {
+    var got = { a: 0, b: 0, c: 0, d: 0 };
+
+    document.querySelectorAll("[data-blank]").forEach(function (el) {
+      var sel = el.querySelector("select");
+      var sec = el.getAttribute("data-section");
+      var val = sel.value;
+      var ans = el.getAttribute("data-answer");
+      sel.classList.remove("correct", "incorrect");
+      if (val && val === ans) {
+        sel.classList.add("correct");
+        got[sec]++;
+      } else {
+        sel.classList.add("incorrect");
+      }
+    });
+
+    document.querySelectorAll("[data-quiz]").forEach(function (q) {
+      var sec = q.getAttribute("data-section");
+      var picked = q.querySelector("input:checked");
+      q.querySelectorAll("label.opt").forEach(function (lab) {
+        lab.classList.remove("correct", "incorrect");
+      });
+      if (!picked) return;
+      var lab = picked.closest("label");
+      if (picked.value === q.getAttribute("data-answer")) {
+        lab.classList.add("correct");
+        got[sec]++;
+      } else {
+        lab.classList.add("incorrect");
+      }
+    });
+
+    var total = 0, max = 0;
+    sections.forEach(function (s) {
+      document.getElementById("marks-" + s).textContent = "Marks: " + got[s] + " / " + maxMarks[s];
+      total += got[s];
+      max += maxMarks[s];
+    });
+    var score = document.getElementById("score");
+    score.textContent = "Total: " + total + " / " + max;
+    score.classList.toggle("done", total === max);
+  }
+
+  function reset() {
+    document.querySelectorAll(".blank-select").forEach(function (sel) {
+      sel.value = "";
+    });
+    document.querySelectorAll(".quiz input[type=radio]").forEach(function (r) {
+      r.checked = false;
+    });
+    clearMarks();
+  }
+
+  buildSelects();
+  countMax();
+  document.getElementById("btn-check").addEventListener("click", check);
+  document.getElementById("btn-reset").addEventListener("click", reset);
+})();
+  </script>
+</body>
+</html>
