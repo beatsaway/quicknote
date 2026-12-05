@@ -237,7 +237,7 @@
   <main>
     <div class="intro">
       <p>Three patterns came up in the Chinese white dolphins speech. This set drills those three patterns, using sentences from the speech and a few new ones.</p>
-      <p>Try one section at a time, then press <strong>Check answers</strong>. Wrong answers turn red so you can try again.</p>
+      <p>Try one section at a time. Each section has its own <strong>Check this section</strong> button. Wrong answers turn red so you can try again.</p>
     </div>
 
     <section class="section" id="part-a">
@@ -246,7 +246,7 @@
       <h2>One or many? Choose the correct noun.</h2>
 
       <p class="item"><span class="item-num">1.</span> A dolphin has one <span data-blank data-section="a" data-answer="body" data-bank="body"></span>.</p>
-      <p class="item"><span class="item-num">2.</span> Dolphins have pink <span data-blank data-section="a" data-answer="bodies" data-bank="body"></span>.</p>
+      <p class="item"><span class="item-num">2.</span> Their <span data-blank data-section="a" data-answer="body is" data-bank="bodybe"></span> pink.</p>
       <p class="item"><span class="item-num">3.</span> We saw three <span data-blank data-section="a" data-answer="dolphins" data-bank="dolphin"></span> near Lantau Island.</p>
       <p class="item"><span class="item-num">4.</span> There is a lot of <span data-blank data-section="a" data-answer="rubbish" data-bank="rubbish"></span> in the sea.</p>
       <p class="item"><span class="item-num">5.</span> The teacher gave us some useful <span data-blank data-section="a" data-answer="advice" data-bank="advice"></span>.</p>
@@ -256,8 +256,12 @@
 
       <div class="remember">
         <strong>Remember</strong>
-        body → bodies. dolphin → dolphins. habitat → habitats. rubbish, advice and information never take an s. fish and squid stay the same in the plural.
-        <span class="yue">記住：rubbish、advice、information 唔加 s。fish、squid 複數不變。</span>
+        Write Their body is pink when you describe the species. dolphin → dolphins. habitat → habitats. rubbish, advice and information never take an s. fish and squid stay the same in the plural.
+        <span class="yue">記住：講中華白海豚呢個物種，寫 Their body is pink。rubbish、advice、information 唔加 s。fish、squid 複數不變。</span>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn-check" data-section="a">Check this section</button>
+        <button type="button" class="secondary btn-reset" data-section="a">Reset</button>
       </div>
     </section>
 
@@ -284,6 +288,10 @@
         listed as · protect … from · prevent … from · deliver … from · suffer … from · depend on · result in · apologise for · deal with · famous for · worried about
         <span class="yue">記住：prevent … from、protect … from、depend on。介詞要連住動詞一齊記。</span>
       </div>
+      <div class="actions">
+        <button type="button" class="btn-check" data-section="b">Check this section</button>
+        <button type="button" class="secondary btn-reset" data-section="b">Reset</button>
+      </div>
     </section>
 
     <section class="section" id="part-c">
@@ -302,6 +310,10 @@
         <strong>Remember</strong>
         Every sentence needs a main verb. Singular subject takes is, becomes or faces. Plural subject takes are, become or face. After from, use the -ing form, as in from happening.
         <span class="yue">記住：每句都要有動詞。單數主語用 is／becomes，複數用 are／become。from 後面用 -ing。</span>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn-check" data-section="c">Check this section</button>
+        <button type="button" class="secondary btn-reset" data-section="c">Reset</button>
       </div>
     </section>
 
@@ -345,19 +357,19 @@
         <label class="opt"><input type="radio" name="q6" value="a"> Fish and squid are the same in the plural.</label>
         <label class="opt"><input type="radio" name="q6" value="b"> Fish and squids are the same in the plural.</label>
       </div>
+      <div class="actions">
+        <button type="button" class="btn-check" data-section="d">Check this section</button>
+        <button type="button" class="secondary btn-reset" data-section="d">Reset</button>
+      </div>
     </section>
 
-    <div class="actions">
-      <button type="button" id="btn-check">Check answers</button>
-      <button type="button" class="secondary" id="btn-reset">Reset</button>
-      <span class="score" id="score">Total: — / 32</span>
-    </div>
   </main>
 
   <script>
 (function () {
   var banks = {
     body: ["body", "bodies"],
+    bodybe: ["body is", "bodies are"],
     dolphin: ["dolphin", "dolphins"],
     rubbish: ["rubbish", "rubbishes"],
     advice: ["advice", "advices"],
@@ -383,7 +395,6 @@
       var sel = document.createElement("select");
       sel.className = "blank-select";
       sel.setAttribute("aria-label", "Choose a word");
-      sel.setAttribute("data-answer", el.getAttribute("data-answer"));
       var opt0 = document.createElement("option");
       opt0.value = "";
       opt0.textContent = "—";
@@ -411,45 +422,34 @@
       var m = document.getElementById("marks-" + s);
       if (m) m.textContent = "Marks: — / " + maxMarks[s];
     });
-    var total = sections.reduce(function (n, s) { return n + maxMarks[s]; }, 0);
-    document.getElementById("score").textContent = "Total: — / " + total;
   }
 
-  function clearMarks() {
-    document.querySelectorAll(".blank-select").forEach(function (sel) {
+  function clearSection(sec) {
+    document.querySelectorAll('[data-blank][data-section="' + sec + '"] select').forEach(function (sel) {
       sel.classList.remove("correct", "incorrect");
     });
-    document.querySelectorAll(".quiz label.opt").forEach(function (lab) {
+    document.querySelectorAll('[data-quiz][data-section="' + sec + '"] label.opt').forEach(function (lab) {
       lab.classList.remove("correct", "incorrect");
     });
-    var total = sections.reduce(function (n, s) { return n + maxMarks[s]; }, 0);
-    sections.forEach(function (s) {
-      document.getElementById("marks-" + s).textContent = "Marks: — / " + maxMarks[s];
-    });
-    var score = document.getElementById("score");
-    score.textContent = "Total: — / " + total;
-    score.classList.remove("done");
+    var m = document.getElementById("marks-" + sec);
+    if (m) m.textContent = "Marks: — / " + maxMarks[sec];
   }
 
-  function check() {
-    var got = { a: 0, b: 0, c: 0, d: 0 };
+  function checkSection(sec) {
+    var ok = 0;
 
-    document.querySelectorAll("[data-blank]").forEach(function (el) {
+    document.querySelectorAll('[data-blank][data-section="' + sec + '"]').forEach(function (el) {
       var sel = el.querySelector("select");
-      var sec = el.getAttribute("data-section");
-      var val = sel.value;
-      var ans = el.getAttribute("data-answer");
       sel.classList.remove("correct", "incorrect");
-      if (val && val === ans) {
+      if (sel.value && sel.value === el.getAttribute("data-answer")) {
         sel.classList.add("correct");
-        got[sec]++;
+        ok++;
       } else {
         sel.classList.add("incorrect");
       }
     });
 
-    document.querySelectorAll("[data-quiz]").forEach(function (q) {
-      var sec = q.getAttribute("data-section");
+    document.querySelectorAll('[data-quiz][data-section="' + sec + '"]').forEach(function (q) {
       var picked = q.querySelector("input:checked");
       q.querySelectorAll("label.opt").forEach(function (lab) {
         lab.classList.remove("correct", "incorrect");
@@ -458,37 +458,40 @@
       var lab = picked.closest("label");
       if (picked.value === q.getAttribute("data-answer")) {
         lab.classList.add("correct");
-        got[sec]++;
+        ok++;
       } else {
         lab.classList.add("incorrect");
       }
     });
 
-    var total = 0, max = 0;
-    sections.forEach(function (s) {
-      document.getElementById("marks-" + s).textContent = "Marks: " + got[s] + " / " + maxMarks[s];
-      total += got[s];
-      max += maxMarks[s];
-    });
-    var score = document.getElementById("score");
-    score.textContent = "Total: " + total + " / " + max;
-    score.classList.toggle("done", total === max);
+    var m = document.getElementById("marks-" + sec);
+    if (m) m.textContent = "Marks: " + ok + " / " + maxMarks[sec];
   }
 
-  function reset() {
-    document.querySelectorAll(".blank-select").forEach(function (sel) {
+  function resetSection(sec) {
+    document.querySelectorAll('[data-blank][data-section="' + sec + '"] select').forEach(function (sel) {
       sel.value = "";
     });
-    document.querySelectorAll(".quiz input[type=radio]").forEach(function (r) {
+    document.querySelectorAll('[data-quiz][data-section="' + sec + '"] input[type=radio]').forEach(function (r) {
       r.checked = false;
     });
-    clearMarks();
+    clearSection(sec);
   }
 
   buildSelects();
   countMax();
-  document.getElementById("btn-check").addEventListener("click", check);
-  document.getElementById("btn-reset").addEventListener("click", reset);
+
+  document.querySelectorAll(".btn-check").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      checkSection(btn.getAttribute("data-section"));
+    });
+  });
+
+  document.querySelectorAll(".btn-reset").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      resetSection(btn.getAttribute("data-section"));
+    });
+  });
 })();
   </script>
 </body>
