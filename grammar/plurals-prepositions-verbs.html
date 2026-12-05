@@ -181,6 +181,7 @@
       background: var(--bad);
     }
     .remember {
+      display: none;
       margin-top: 0.75rem;
       padding: 0.55rem 0.7rem;
       background: #fff8e1;
@@ -201,6 +202,7 @@
       margin-top: 0.25rem;
       color: var(--muted);
     }
+    .remember.show { display: block; }
     .actions {
       display: flex;
       flex-wrap: wrap;
@@ -237,7 +239,7 @@
   <main>
     <div class="intro">
       <p>Three patterns came up in the Chinese white dolphins speech. This set drills those three patterns, using sentences from the speech and a few new ones.</p>
-      <p>Try one section at a time. Each section has its own <strong>Check this section</strong> button. Wrong answers turn red so you can try again.</p>
+      <p>Try one section at a time. Each section has its own <strong>Check this section</strong> button. Wrong answers turn red so you can try again. The Remember box appears after you check that section.</p>
     </div>
 
     <section class="section" id="part-a">
@@ -433,6 +435,9 @@
     });
     var m = document.getElementById("marks-" + sec);
     if (m) m.textContent = "Marks: — / " + maxMarks[sec];
+    var part = document.getElementById("part-" + sec);
+    var rem = part && part.querySelector(".remember");
+    if (rem) rem.classList.remove("show");
   }
 
   function checkSection(sec) {
@@ -466,6 +471,9 @@
 
     var m = document.getElementById("marks-" + sec);
     if (m) m.textContent = "Marks: " + ok + " / " + maxMarks[sec];
+    var part = document.getElementById("part-" + sec);
+    var rem = part && part.querySelector(".remember");
+    if (rem) rem.classList.add("show");
   }
 
   function resetSection(sec) {
