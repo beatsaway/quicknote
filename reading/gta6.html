@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Understanding the Buzz Around GTA 6</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      color: #1f2937;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem;
+      background-color: transparent;
+    }
+
+    header {
+      margin-bottom: 2.25rem;
+    }
+
+    .page-nav {
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .page-nav a {
+      color: #4f46e5;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .page-nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top-Left Dropdown Selector - Clean, No Heavy Borders, No Background Fill */
+    .topic-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .topic-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #4f46e5;
+    }
+
+    .topic-select {
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111827;
+      background-color: transparent;
+      border: none;
+      border-bottom: 2px solid #4f46e5;
+      padding: 0.25rem 0.5rem 0.25rem 0;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .topic-select:hover,
+    .topic-select:focus {
+      color: #4f46e5;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 0 0 0.5rem 0;
+      color: #111827;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: #4b5563;
+      margin: 0;
+    }
+
+    /* Article Panels */
+    .article-panel {
+      display: none;
+      animation: fadeIn 0.25s ease-in-out;
+    }
+
+    .article-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .article-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #6b7280;
+      margin-bottom: 0.5rem;
+    }
+
+    h3 {
+      font-size: 1.18rem;
+      color: #374151;
+      margin: 1.85rem 0 0.5rem 0;
+    }
+
+    p {
+      font-size: 1.08rem;
+      margin: 0 0 1.25rem 0;
+    }
+
+    ul, ol {
+      margin: 0 0 1.5rem 0;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+    }
+
+    strong {
+      color: #111827;
+    }
+
+    /* Discussion Section */
+    .discussion-section {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .discussion-section h3 {
+      margin-top: 0;
+      color: #4f46e5;
+    }
+
+    /* Interactive Title Challenge at the End of Each Article */
+    .title-challenge {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .title-challenge h3 {
+      margin-top: 0;
+      color: #111827;
+    }
+
+    .challenge-prompt {
+      font-size: 1.02rem;
+      color: #4b5563;
+      margin-bottom: 1rem;
+    }
+
+    .title-options {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      align-items: flex-start;
+    }
+
+    .title-choice-btn {
+      font-family: inherit;
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-align: left;
+      color: #1f2937;
+      background: transparent;
+      border: none;
+      padding: 0.35rem 0;
+      cursor: pointer;
+      transition: color 0.15s ease, transform 0.15s ease;
+    }
+
+    .title-choice-btn:hover {
+      color: #4f46e5;
+      transform: translateX(4px);
+    }
+
+    .title-choice-btn.selected-correct {
+      color: #059669;
+      font-weight: 700;
+    }
+
+    .title-choice-btn.selected-wrong {
+      color: #dc2626;
+      text-decoration: line-through;
+    }
+
+    .feedback-msg {
+      margin-top: 0.9rem;
+      font-size: 1.02rem;
+      font-weight: 600;
+      min-height: 1.5rem;
+    }
+
+    .feedback-msg.correct {
+      color: #059669;
+    }
+
+    .feedback-msg.wrong {
+      color: #dc2626;
+    }
+
+    /* Summary cloze at the end of each article */
+    .summary-check {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .summary-check h3 {
+      margin-top: 0;
+      color: #4f46e5;
+    }
+
+    .word-bank {
+      margin: 0 0 1rem;
+      padding: 0.6rem 0.8rem;
+      background: #eef2ff;
+      border: 1px dashed #6366f1;
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #3730a3;
+    }
+
+    .cloze {
+      font-size: 1.06rem;
+      line-height: 2.1;
+      margin-bottom: 1rem;
+    }
+
+    .cloze-select {
+      font-family: inherit;
+      font-size: 0.95rem;
+      padding: 0.08rem 0.3rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #fff;
+    }
+
+    .cloze-select.correct {
+      border-color: #059669;
+      background: #ecfdf5;
+    }
+
+    .cloze-select.incorrect {
+      border-color: #dc2626;
+      background: #fef2f2;
+    }
+
+    .summary-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .check-btn,
+    .reset-btn {
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 600;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      cursor: pointer;
+      border: 1px solid #4f46e5;
+    }
+
+    .check-btn {
+      background: #4f46e5;
+      color: #fff;
+    }
+
+    .reset-btn {
+      background: #fff;
+      color: #4f46e5;
+    }
+
+    .summary-score {
+      font-weight: 700;
+      color: #4b5563;
+    }
+
+    .summary-score.all-correct {
+      color: #059669;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-nav"><a href="index.html">← Reading</a></div>
+
+  <header>
+    <div class="topic-bar">
+      <label for="topicSelector" class="topic-label">Read:</label>
+      <select id="topicSelector" class="topic-select" onchange="switchArticle(this.value)">
+        <option value="art1">Article 1</option>
+        <option value="art2">Article 2</option>
+        <option value="art3">Article 3</option>
+        <option value="art4">Article 4</option>
+        <option value="art5">Article 5</option>
+        <option value="art6">Article 6</option>
+        <option value="art7">Article 7</option>
+      </select>
+    </div>
+
+    <h1>Understanding the Buzz Around GTA 6</h1>
+    <p class="subtitle">Pick an article number from the top left, read carefully, and see if you can pick the best headline at the end!</p>
+  </header>
+
+  <main>
+    <!-- ARTICLE 1: MEMES -->
+    <article id="art1" class="article-panel active">
+      <div class="article-tag">Article 1</div>
+      <p>Have you ever watched a funny video of something super surprising or silly happening online, with the caption: <em>"We really got flying skateboards before GTA 6"</em>? Even after the game finally arrived in late 2026, this phrase stayed one of the biggest internet memes of the decade.</p>
+
+      <h3>Why did this meme happen?</h3>
+      <p>The previous game in the series, GTA 5, came out way back in <strong>2013</strong>—more than 13 years ago! Because fans waited over a decade for a new chapter, waiting for GTA 6 became a global inside joke for anything that takes a really, really long time.</p>
+
+      <h3>What memes teach us about the internet</h3>
+      <ul>
+        <li><strong>Shared Humour:</strong> Memes work like a giant inside joke. When millions of people understand the reference, they feel part of an online community.</li>
+        <li><strong>Exaggeration:</strong> Memes stretch the truth to be funny. People don't literally mean the game would never exist—they are playfully teasing about how long game development takes.</li>
+        <li><strong>Why Big Games Take Time:</strong> Modern video games aren't made by one person in a bedroom. Thousands of artists, coders, musicians, and testers work for years to build virtual worlds, fix bugs, and make sure everything runs smoothly.</li>
+      </ul>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Create Your Own:</strong> If you were inventing a funny <em>"We got ___ before ___"</em> joke about waiting for something at school or at home, what would it be?</li>
+          <li><strong>The Power of Patience:</strong> Why do you think game makers choose to spend extra years fixing bugs instead of rushing a game out early?</li>
+          <li><strong>How Memes Travel:</strong> What is another popular meme or catchphrase you have seen recently, and why do you think it spread so fast?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art1">
+        <h3>Choose the Best Title for Article 1</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art1', this, false)">A. How to Build a Flying Skateboard in Real Life</button>
+          <button class="title-choice-btn" onclick="checkTitle('art1', this, true)">B. Why Everyone Says "We Got This Before GTA 6"</button>
+          <button class="title-choice-btn" onclick="checkTitle('art1', this, false)">C. Why Video Games Only Take One Day to Make</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art1"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art1">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 1.</p>
+        <div class="word-bank">decade &middot; inside &middot; community &middot; exaggeration &middot; worlds &middot; bugs &middot; person</div>
+        <p class="cloze">GTA 5 came out in 2013, so fans waited more than a <span class="cloze-slot" data-bank="art1" data-answer="decade"></span> for the next game. The long wait became a global <span class="cloze-slot" data-bank="art1" data-answer="inside"></span> joke. Memes make millions of people feel part of an online <span class="cloze-slot" data-bank="art1" data-answer="community"></span>. They often use <span class="cloze-slot" data-bank="art1" data-answer="exaggeration"></span> to stretch the truth for a laugh. Big games take years because thousands of artists, coders and testers build virtual <span class="cloze-slot" data-bank="art1" data-answer="worlds"></span> and fix <span class="cloze-slot" data-bank="art1" data-answer="bugs"></span>. No single <span class="cloze-slot" data-bank="art1" data-answer="person"></span> can make one alone.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art1')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art1')">Reset</button>
+          <span class="summary-score" id="score-art1"></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTICLE 2: DATA COLLECTION -->
+    <article id="art2" class="article-panel">
+      <div class="article-tag">Article 2</div>
+      <p>Whenever you play an online game, use an app, or watch videos on a tablet, the company that made it collects little bits of information called <strong>data</strong>. Recently, people have been asking big questions about how much data game publishers like Take-Two (the company behind Rockstar Games) collect.</p>
+
+      <h3>Two Types of Game Data</h3>
+      <ul>
+        <li><strong>Helpful Game Data (Telemetry):</strong> If a game freezes, crashes, or has a glitch, data helps developers spot the problem and fix it in the next update. It also helps catch people who are cheating in multiplayer games.</li>
+        <li><strong>Advertising &amp; Profile Data:</strong> Many companies look at what you click on, how long you play, and what you buy in-game to guess what else you might like. This is called a <strong>"profile inference"</strong>—an educated guess about your hobbies and habits so they can show you targeted adverts.</li>
+      </ul>
+
+      <h3>Why "Anonymous" Isn't Always Hidden</h3>
+      <p>Even if you don't type your real name into a game, your console or account has a secret digital ID number. Companies can link your gameplay habits to that ID number, which is why privacy laws treat it as personal information.</p>
+
+      <h3>How You Can Stay in Control</h3>
+      <ul>
+        <li>Ask a parent or carer to check the <strong>Privacy Settings</strong> on your console, tablet, or game account.</li>
+        <li>Turn off <strong>"Personalised Ads"</strong> or optional data sharing where possible.</li>
+        <li>Never share real-life details like your school, address, or full name in public usernames or game chats.</li>
+      </ul>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Fair vs. Unfair Data:</strong> Is it okay for a game to record when it crashes so engineers can fix bugs? What about sharing your habits with advertisers?</li>
+          <li><strong>Digital Footprints:</strong> Why is a secret console ID number still considered personal information even without your real name attached?</li>
+          <li><strong>Safety Habits:</strong> What are three things you should never put in an online gaming username or profile bio?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art2">
+        <h3>Choose the Best Title for Article 2</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art2', this, true)">A. What Do Video Games Know About Players? Data &amp; Privacy</button>
+          <button class="title-choice-btn" onclick="checkTitle('art2', this, false)">B. How to Fix a Broken Tablet Screen at Home</button>
+          <button class="title-choice-btn" onclick="checkTitle('art2', this, false)">C. The Best Cheats to Win Every Multiplayer Match</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art2"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art2">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 2.</p>
+        <div class="word-bank">information &middot; glitches &middot; inference &middot; ID &middot; personal &middot; settings &middot; details</div>
+        <p class="cloze">Games collect small pieces of <span class="cloze-slot" data-bank="art2" data-answer="information"></span> called data. Crash reports help developers find and fix <span class="cloze-slot" data-bank="art2" data-answer="glitches"></span>. Advertisers use profile <span class="cloze-slot" data-bank="art2" data-answer="inference"></span> to guess what you might like. Even without your real name, a secret digital <span class="cloze-slot" data-bank="art2" data-answer="ID"></span> can be linked to your habits. Privacy laws treat that ID as <span class="cloze-slot" data-bank="art2" data-answer="personal"></span> information. You can stay in control by checking privacy <span class="cloze-slot" data-bank="art2" data-answer="settings"></span> and turning off personalised ads. Never share real-life <span class="cloze-slot" data-bank="art2" data-answer="details"></span> in a public profile.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art2')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art2')">Reset</button>
+          <span class="summary-score" id="score-art2"></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTICLE 3: POLITICAL CORRECTNESS & CHANGING CULTURE -->
+    <article id="art3" class="article-panel">
+      <div class="article-tag">Article 3</div>
+      <p>The Grand Theft Auto games are famous for using <strong>satire</strong>—which means using comedy and exaggeration to poke fun at real-life TV shows, social media, celebrities, and everyday life. However, what people find funny or fair changes over time.</p>
+
+      <h3>What is "Political Correctness" and Inclusivity?</h3>
+      <p>You might hear adults talk about whether games are becoming more "politically correct." Simply put, this means thinking carefully about the words and jokes we use so we don't unfairly tease or punch down on certain groups of people.</p>
+      <p>Over the last decade, game makers have realised that gamers come from every background around the world. Because of this, modern games try to include a wider mix of characters—including GTA 6 featuring Lucia, the series' first main female lead character in a modern setting.</p>
+
+      <h3>Why Do People Debate This?</h3>
+      <ul>
+        <li><strong>One View:</strong> Many people feel that updating humour makes games kinder, smarter, and more welcoming so everyone can enjoy the story without feeling left out or insulted.</li>
+        <li><strong>Another View:</strong> Some fans worry that if comedy writers are too careful, games might lose their silly, rebellious edge or feel less daring than older classics.</li>
+      </ul>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Kind Comedy:</strong> Can a story, cartoon, or game be super funny without hurting people's feelings? How do your favourite books or shows do it?</li>
+          <li><strong>Seeing Yourself in Stories:</strong> Why does it matter to players when video games include main characters from different backgrounds?</li>
+          <li><strong>Time Capsules:</strong> Have you ever watched an old cartoon or read an old book that felt very different from stories made today? What changed?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art3">
+        <h3>Choose the Best Title for Article 3</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art3', this, false)">A. Why Nobody Watches TV Shows Anymore</button>
+          <button class="title-choice-btn" onclick="checkTitle('art3', this, false)">B. Ten Jokes That Never Change Over Time</button>
+          <button class="title-choice-btn" onclick="checkTitle('art3', this, true)">C. How Video Game Comedy and Characters Change Over Time</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art3"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art3">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 3.</p>
+        <div class="word-bank">satire &middot; correct &middot; background &middot; mix &middot; lead &middot; edge &middot; debate</div>
+        <p class="cloze">GTA uses <span class="cloze-slot" data-bank="art3" data-answer="satire"></span> to poke fun at real life. Being politically <span class="cloze-slot" data-bank="art3" data-answer="correct"></span> means thinking carefully about jokes that may hurt groups of people. Gamers come from every <span class="cloze-slot" data-bank="art3" data-answer="background"></span>, so modern games include a wider <span class="cloze-slot" data-bank="art3" data-answer="mix"></span> of characters. GTA 6 features Lucia, the first female <span class="cloze-slot" data-bank="art3" data-answer="lead"></span> in a modern setting. Some fans think careful humour makes games kinder, while others worry about losing a rebellious <span class="cloze-slot" data-bank="art3" data-answer="edge"></span>. People still <span class="cloze-slot" data-bank="art3" data-answer="debate"></span> what is funny or fair.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art3')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art3')">Reset</button>
+          <span class="summary-score" id="score-art3"></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTICLE 4: FACT VS RUMOUR -->
+    <article id="art4" class="article-panel">
+      <div class="article-tag">Article 4</div>
+      <p>Because millions of people talk about GTA 6, the internet is full of wild rumours. For example, an anonymous person online recently claimed that GTA 6 uses a secret system called "Lens" to read players' minds through their controller buttons and sell that information to banks and bosses!</p>
+
+      <h3>How to Be a Digital Detective</h3>
+      <p>When you read something shocking online—whether it's about a video game, a celebrity, or the news—use these three detective checks:</p>
+      <ul>
+        <li><strong>Check the Source:</strong> Who posted this? Was it an official announcement from the real company, or an anonymous account with no proof?</li>
+        <li><strong>Look for Evidence:</strong> Can tech experts, scientists, or trusted journalists double-check the claim? (In the "Lens" story, experts found zero proof that such a system exists.)</li>
+        <li><strong>Check Your Feelings:</strong> Rumours are often written to make you feel scared, angry, or amazed so you will click "Share." Always pause and verify before passing a rumour on!</li>
+      </ul>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Playground Rumours:</strong> Have you ever heard a rumour about a video game secret or cheat code that turned out to be completely made up?</li>
+          <li><strong>Why People Invent Hoaxes:</strong> Why do you think someone online would make up a scary story about a video game controller?</li>
+          <li><strong>Detective Check:</strong> If a friend sends you a screenshot with shocking news, what is the very first question you should ask?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art4">
+        <h3>Choose the Best Title for Article 4</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art4', this, false)">A. How Game Controllers Really Read Your Mind</button>
+          <button class="title-choice-btn" onclick="checkTitle('art4', this, true)">B. Being a Digital Detective: Spotting Facts vs. Online Rumours</button>
+          <button class="title-choice-btn" onclick="checkTitle('art4', this, false)">C. Why You Should Share Every Surprising Post Immediately</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art4"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art4">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 4.</p>
+        <div class="word-bank">detective &middot; source &middot; evidence &middot; proof &middot; amazed &middot; verify &middot; hoax</div>
+        <p class="cloze">Online rumours spread fast, so be a digital <span class="cloze-slot" data-bank="art4" data-answer="detective"></span>. Check the <span class="cloze-slot" data-bank="art4" data-answer="source"></span> to see who posted the claim. Look for <span class="cloze-slot" data-bank="art4" data-answer="evidence"></span> from experts or trusted journalists. An anonymous account may have no <span class="cloze-slot" data-bank="art4" data-answer="proof"></span> at all. Rumours are written to make you feel scared or <span class="cloze-slot" data-bank="art4" data-answer="amazed"></span>, so you click share. Always <span class="cloze-slot" data-bank="art4" data-answer="verify"></span> a story before passing it on. The &ldquo;Lens&rdquo; mind-reading story was a <span class="cloze-slot" data-bank="art4" data-answer="hoax"></span>.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art4')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art4')">Reset</button>
+          <span class="summary-score" id="score-art4"></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTICLE 5: AGE RATINGS & GLOBAL RULES -->
+    <article id="art5" class="article-panel">
+      <div class="article-tag">Article 5</div>
+      <p>Just like movies at the cinema, every major video game gets checked by special experts before it goes on sale. In the UK and Europe, this is called <strong>PEGI</strong>, while in other places it might be called ESRB or IGRS. GTA 6 received an <strong>18+ rating</strong> almost everywhere.</p>
+
+      <h3>What Do Ratings Actually Mean?</h3>
+      <ul>
+        <li><strong>Not About Difficulty:</strong> An 18+ badge doesn't mean the puzzles are too hard for kids—it means the themes, language, and storylines are written for adults.</li>
+        <li><strong>Different Rules Around the World:</strong> Every country decides what is suitable for its citizens. For GTA 6, countries like Japan, Australia, and New Zealand asked the makers to edit a few scenes before selling it. Saudi Arabia gave it a 21+ rating, while a few countries decided not to allow it at all.</li>
+        <li><strong>Protecting Younger Players:</strong> Ratings help parents, teachers, and kids make smart choices about what is healthy for growing brains.</li>
+      </ul>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Clear Labels:</strong> Why is it helpful for games and movies to have big age numbers on the front cover?</li>
+          <li><strong>Different Rules:</strong> Why do you think different countries sometimes disagree on what age rating a game or movie should get?</li>
+          <li><strong>Good Alternatives:</strong> What are some of your favourite age-appropriate open-world or adventure games where you can explore big maps safely?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art5">
+        <h3>Choose the Best Title for Article 5</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art5', this, true)">A. Why Video Games Have Age Ratings and Different Rules Worldwide</button>
+          <button class="title-choice-btn" onclick="checkTitle('art5', this, false)">B. Why 18+ Games Only Have Impossible Math Puzzles</button>
+          <button class="title-choice-btn" onclick="checkTitle('art5', this, false)">C. How Every Country Uses the Exact Same Cinema Rules</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art5"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art5">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 5.</p>
+        <div class="word-bank">sale &middot; PEGI &middot; 18+ &middot; difficulty &middot; rules &middot; edited &middot; choices</div>
+        <p class="cloze">Every major game is checked by experts before it goes on <span class="cloze-slot" data-bank="art5" data-answer="sale"></span>. In Europe the rating system is called <span class="cloze-slot" data-bank="art5" data-answer="PEGI"></span>. GTA 6 received an <span class="cloze-slot" data-bank="art5" data-answer="18+"></span> rating in most places. The badge is about themes and language, not <span class="cloze-slot" data-bank="art5" data-answer="difficulty"></span>. Countries have different <span class="cloze-slot" data-bank="art5" data-answer="rules"></span> about what is suitable. Some asked for scenes to be <span class="cloze-slot" data-bank="art5" data-answer="edited"></span> before sale. Ratings help parents make smart <span class="cloze-slot" data-bank="art5" data-answer="choices"></span>.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art5')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art5')">Reset</button>
+          <span class="summary-score" id="score-art5"></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTICLE 6: DIGITAL DOWNLOADS VS DISCS -->
+    <article id="art6" class="article-panel">
+      <div class="article-tag">Article 6</div>
+      <p>When GTA 6 arrived in shops, many fans were surprised to open the plastic game case and find a piece of paper with a <strong>download code</strong> instead of a shiny disc! More and more games are moving away from physical discs and cartridges.</p>
+
+      <h3>Why Are Companies Going Digital?</h3>
+      <ul>
+        <li><strong>Stopping Early Leaks:</strong> When millions of discs are printed in factories and shipped in lorries weeks before launch day, boxes sometimes go missing and spoilers leak online.</li>
+        <li><strong>Instant Updates:</strong> Modern games are huge and get updated all the time. Downloading directly from the internet makes it easy to install the newest version.</li>
+        <li><strong>Less Plastic Waste:</strong> Making fewer plastic cases and discs uses less packaging.</li>
+      </ul>
+
+      <h3>Why Do Players Still Love Discs?</h3>
+      <p>Many gamers miss physical discs because you truly <strong>own</strong> what you buy—you can lend a disc to a friend, put it on your shelf, or play it years later even if an online store closes down.</p>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Borrowing &amp; Sharing:</strong> Have you ever lent a book, board game, or game cartridge to a friend? How is that different from buying a digital download?</li>
+          <li><strong>Empty Boxes:</strong> If you bought a video game box in a shop and there was only a paper code inside, how would you feel?</li>
+          <li><strong>The Future of Media:</strong> Do you think physical discs, books, and DVDs will ever disappear completely, or will people always want things they can hold?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art6">
+        <h3>Choose the Best Title for Article 6</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art6', this, false)">A. How Shiny Discs Are Made Out of Chocolate</button>
+          <button class="title-choice-btn" onclick="checkTitle('art6', this, false)">B. Why Lorries Are Faster Than the Internet</button>
+          <button class="title-choice-btn" onclick="checkTitle('art6', this, true)">C. Where Did the Game Disc Go? Digital Downloads vs. Physical Boxes</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art6"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art6">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 6.</p>
+        <div class="word-bank">code &middot; leaks &middot; updates &middot; packaging &middot; own &middot; lend &middot; store</div>
+        <p class="cloze">Some new game boxes contain a download <span class="cloze-slot" data-bank="art6" data-answer="code"></span> instead of a disc. Companies go digital to stop early <span class="cloze-slot" data-bank="art6" data-answer="leaks"></span>, send instant <span class="cloze-slot" data-bank="art6" data-answer="updates"></span>, and use less plastic <span class="cloze-slot" data-bank="art6" data-answer="packaging"></span>. Players still like discs because they truly <span class="cloze-slot" data-bank="art6" data-answer="own"></span> what they buy and can <span class="cloze-slot" data-bank="art6" data-answer="lend"></span> them to friends. A downloaded game may need an online <span class="cloze-slot" data-bank="art6" data-answer="store"></span> that could close one day.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art6')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art6')">Reset</button>
+          <span class="summary-score" id="score-art6"></span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ARTICLE 7: SPOILERS & LEAKS -->
+    <article id="art7" class="article-panel">
+      <div class="article-tag">Article 7</div>
+      <p>Shortly after GTA 6 launched, a major awards show accidentally played a video clip showing the ending of the game's final mission. Thousands of players who were taking their time playing through the story were upset because the surprise was ruined!</p>
+
+      <h3>What Is the Difference Between a Leak and a Spoiler?</h3>
+      <ul>
+        <li><strong>A Leak:</strong> When private secrets, videos, or unfinished work are stolen or shared before the creators are ready to show the world.</li>
+        <li><strong>A Spoiler:</strong> When someone gives away the surprise ending or big plot twist of a book, movie, or game to people who haven't reached that part yet.</li>
+      </ul>
+
+      <h3>Good Digital Citizenship</h3>
+      <p>Part of being a kind internet user is letting others discover stories at their own pace. Putting a clear <strong>"Spoiler Warning"</strong> before talking about a movie ending or game secret shows respect for your friends and classmates.</p>
+
+      <div class="discussion-section">
+        <h3>Let's Talk About It</h3>
+        <ol>
+          <li><strong>Ruined Surprises:</strong> Has anyone ever spoiled the ending of a book, movie, or sports match for you? How did it feel?</li>
+          <li><strong>Creative Hard Work:</strong> Imagine spending months painting a picture or writing a story for class, and someone shows it to everyone before you are finished. Why are leaks frustrating for creators?</li>
+          <li><strong>Spoiler Etiquette:</strong> How long should people wait after a new movie or game comes out before talking about the ending without a spoiler warning?</li>
+        </ol>
+      </div>
+
+      <div class="title-challenge" id="challenge-art7">
+        <h3>Choose the Best Title for Article 7</h3>
+        <p class="challenge-prompt">Read the article above. Which headline matches the main idea best?</p>
+        <div class="title-options">
+          <button class="title-choice-btn" onclick="checkTitle('art7', this, false)">A. How to Win Every Trophy at an Awards Show</button>
+          <button class="title-choice-btn" onclick="checkTitle('art7', this, true)">B. Leaks, Spoilers, and Respecting Other Players' Surprises</button>
+          <button class="title-choice-btn" onclick="checkTitle('art7', this, false)">C. Why Books and Movies Should Always Tell the Ending First</button>
+        </div>
+        <div class="feedback-msg" id="feedback-art7"></div>
+      </div>
+
+      <div class="summary-check" id="summary-art7">
+        <h3>Summary Check</h3>
+        <p class="challenge-prompt">Fill in the seven missing words to summarise Article 7.</p>
+        <div class="word-bank">leak &middot; spoiler &middot; ending &middot; citizenship &middot; pace &middot; warning &middot; frustrating</div>
+        <p class="cloze">A <span class="cloze-slot" data-bank="art7" data-answer="leak"></span> is private work shared before the creators are ready. A <span class="cloze-slot" data-bank="art7" data-answer="spoiler"></span> gives away an ending or plot twist. After GTA 6 launched, an awards show accidentally played the <span class="cloze-slot" data-bank="art7" data-answer="ending"></span>. Good digital <span class="cloze-slot" data-bank="art7" data-answer="citizenship"></span> means letting others discover stories at their own <span class="cloze-slot" data-bank="art7" data-answer="pace"></span>. Always give a spoiler <span class="cloze-slot" data-bank="art7" data-answer="warning"></span> before discussing a big twist. Leaks are <span class="cloze-slot" data-bank="art7" data-answer="frustrating"></span> for creators.</p>
+        <div class="summary-actions">
+          <button type="button" class="check-btn" onclick="checkCloze('art7')">Check summary</button>
+          <button type="button" class="reset-btn" onclick="resetCloze('art7')">Reset</button>
+          <span class="summary-score" id="score-art7"></span>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    var clozeBanks = {
+      art1: ["decade", "inside", "community", "exaggeration", "worlds", "bugs", "person"],
+      art2: ["information", "glitches", "inference", "ID", "personal", "settings", "details"],
+      art3: ["satire", "correct", "background", "mix", "lead", "edge", "debate"],
+      art4: ["detective", "source", "evidence", "proof", "amazed", "verify", "hoax"],
+      art5: ["sale", "PEGI", "18+", "difficulty", "rules", "edited", "choices"],
+      art6: ["code", "leaks", "updates", "packaging", "own", "lend", "store"],
+      art7: ["leak", "spoiler", "ending", "citizenship", "pace", "warning", "frustrating"]
+    };
+
+    function switchArticle(articleId) {
+      const panels = document.querySelectorAll('.article-panel');
+      panels.forEach(panel => {
+        panel.classList.remove('active');
+      });
+
+      const selected = document.getElementById(articleId);
+      if (selected) {
+        selected.classList.add('active');
+      }
+    }
+
+    function checkTitle(articleId, clickedBtn, isCorrect) {
+      const container = document.getElementById('challenge-' + articleId);
+      const buttons = container.querySelectorAll('.title-choice-btn');
+      const feedback = document.getElementById('feedback-' + articleId);
+
+      // Reset previous states in this article's challenge
+      buttons.forEach(btn => {
+        btn.classList.remove('selected-correct', 'selected-wrong');
+      });
+
+      if (isCorrect) {
+        clickedBtn.classList.add('selected-correct');
+        feedback.textContent = 'Spot on! You understood the main idea of this article.';
+        feedback.className = 'feedback-msg correct';
+      } else {
+        clickedBtn.classList.add('selected-wrong');
+        feedback.textContent = 'Not quite—re-read the paragraphs above and try another headline!';
+        feedback.className = 'feedback-msg wrong';
+      }
+    }
+
+    function buildCloze() {
+      document.querySelectorAll('.cloze-slot').forEach(function (slot) {
+        var bankKey = slot.getAttribute('data-bank');
+        var words = clozeBanks[bankKey] || [];
+        var select = document.createElement('select');
+        select.className = 'cloze-select';
+        select.setAttribute('aria-label', 'Choose the missing word');
+        var blank = document.createElement('option');
+        blank.value = '';
+        blank.textContent = '—';
+        select.appendChild(blank);
+        words.forEach(function (word) {
+          var option = document.createElement('option');
+          option.value = word;
+          option.textContent = word;
+          select.appendChild(option);
+        });
+        slot.appendChild(select);
+      });
+    }
+
+    function checkCloze(articleId) {
+      var panel = document.getElementById(articleId);
+      var slots = panel.querySelectorAll('.cloze-slot');
+      var correct = 0;
+
+      slots.forEach(function (slot) {
+        var select = slot.querySelector('select');
+        select.classList.remove('correct', 'incorrect');
+        if (select.value && select.value === slot.getAttribute('data-answer')) {
+          select.classList.add('correct');
+          correct++;
+        } else {
+          select.classList.add('incorrect');
+        }
+      });
+
+      var score = document.getElementById('score-' + articleId);
+      score.textContent = correct + ' / ' + slots.length + ' correct';
+      score.classList.toggle('all-correct', correct === slots.length);
+    }
+
+    function resetCloze(articleId) {
+      var panel = document.getElementById(articleId);
+      panel.querySelectorAll('.cloze-select').forEach(function (select) {
+        select.value = '';
+        select.classList.remove('correct', 'incorrect');
+      });
+      var score = document.getElementById('score-' + articleId);
+      score.textContent = '';
+      score.classList.remove('all-correct');
+    }
+
+    buildCloze();
+  </script>
+
+</body>
+</html>
