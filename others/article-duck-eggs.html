@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duck eggs article &mdash; writing &amp; proofreading</title>
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --text: #1a1a1a;
+      --muted: #555;
+      --flip-bg: #fff3bf;
+      --flip-border: #d4a012;
+      --flip-ok: #c8e6c9;
+      --flip-ok-b: #2e7d32;
+      --panel: #fff;
+      --accent: #1565c0;
+      --border: #dcd6cb;
+      --font: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: 1.25rem 1.25rem 2.5rem; }
+    section.box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    section.box h2 { margin: 0 0 0.75rem; font-size: 1rem; color: var(--accent); }
+    .topic { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin: 0 0 0.5rem; }
+    .prompt { font-size: 0.9rem; color: var(--muted); margin: 0 0 0.85rem; }
+    .prompt:last-child { margin-bottom: 0; }
+    .word-list {
+      margin: 0.75rem 0 0;
+      padding: 0.65rem 0.85rem;
+      background: #e3f2fd;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+    .word-list strong { display: block; margin-bottom: 0.35rem; font-size: 0.8rem; color: var(--accent); }
+    .word-list-compact {
+      display: block;
+      line-height: 1.5;
+      font-size: 0.82rem;
+    }
+    .word-list .vocab-note {
+      display: inline;
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .letter p { margin: 0 0 0.9rem; }
+    .letter p:last-child { margin-bottom: 0; }
+    .letter h3 {
+      margin: 0 0 0.85rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .letter ul { margin: 0 0 0.9rem; padding-left: 1.15rem; }
+    .letter li { margin: 0.5rem 0; }
+    .task-bullets {
+      margin: 0.5rem 0 0;
+      padding-left: 1.15rem;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .task-bullets li { margin: 0.3rem 0; }
+    .stats { font-size: 0.82rem; color: var(--muted); margin-top: 0.65rem; }
+    .flip {
+      background: var(--flip-bg);
+      border-bottom: 2px solid var(--flip-border);
+      cursor: pointer;
+      padding: 0 1px;
+      border-radius: 2px;
+      transition: background 0.15s ease;
+    }
+    .flip:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .flip.show-correct {
+      background: var(--flip-ok);
+      border-bottom-color: var(--flip-ok-b);
+    }
+    .flip.show-correct.show-note {
+      box-shadow: 0 0 0 2px var(--accent);
+    }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
+    .fb-grid {
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 700px) {
+      .fb-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .fb-block {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 0.75rem;
+      background: #fafafa;
+    }
+    .fb-block h3 { margin: 0 0 0.4rem; font-size: 0.9rem; color: var(--accent); }
+    .fb-block ul { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; }
+    .fb-block li { margin: 0.25rem 0; }
+    .fb-praise-lead {
+      margin: 0 0 0.5rem;
+      font-size: 0.88rem;
+    }
+    .comment-bilingual {
+      margin: 0.75rem 0 0;
+      padding: 0.65rem 0.75rem;
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--text);
+    }
+    .comment-bilingual .comment-pair {
+      margin: 0 0 0.65rem;
+      padding: 0.55rem 0.65rem;
+      border-radius: 6px;
+      border-left: 4px solid transparent;
+    }
+    .comment-bilingual .comment-pair:last-child {
+      margin-bottom: 0;
+    }
+    .comment-pair-praise {
+      background: #e8f5e9;
+      border-left-color: #43a047;
+    }
+    .comment-pair-upgrade {
+      background: #fff8e1;
+      border-left-color: #f9a825;
+    }
+    .comment-bilingual .comment-en,
+    .comment-bilingual .comment-yue {
+      margin: 0 0 0.55rem;
+    }
+    .comment-bilingual .comment-yue:last-child,
+    .comment-bilingual .comment-en:last-child {
+      margin-bottom: 0;
+    }
+    .comment-bilingual .lang-tag {
+      display: inline-block;
+      margin-right: 0.35rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    .letter h4 {
+      margin: 1rem 0 0.4rem;
+      font-size: 0.98rem;
+      color: var(--accent);
+      font-weight: 650;
+      line-height: 1.35;
+    }
+    .letter h4:first-of-type { margin-top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="box">
+      <h2>About this piece</h2>
+      <p class="topic">Magazine explainer about duck eggs</p>
+      <p class="prompt">Write a short magazine-style explainer on why <strong>chicken eggs are everywhere but duck eggs are rare</strong>. Give <strong>three reasons</strong>, support them with facts, and end with a section on why readers should still try duck eggs.</p>
+      <ul class="task-bullets">
+        <li>The audience is curious general readers. The tone is informative and friendly.</li>
+        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to flip it and read a short note.</li>
+      </ul>
+      <p class="stats">Draft length (student), about <strong>359 words</strong> &middot; about <strong>2,108 characters</strong> &middot; about <strong>21 sentences</strong> &middot; about <strong>12 paragraphs</strong>.</p>
+      <div class="word-list">
+        <strong>Useful words (from the task)</strong> <span class="prompt vocab-note">(English &middot; 粵語)</span>
+        <span class="word-list-compact">duck egg(鴨蛋), chicken egg(雞蛋), laying hen(蛋雞), breed(品種), semi-aquatic(半水生), pasture(牧草地), yolk(蛋黃), custard(蛋奶凍), protein(蛋白質), retail(零售), staple food(主食), livestock(家畜)</span>
+      </div>
+    </section>
+
+    <section class="box">
+      <div class="fb-grid">
+        <div class="fb-block">
+          <h3>What went well</h3>
+          <p class="prompt fb-praise-lead">This reads like a real magazine explainer. The supermarket-aisle hook and the three-part answer make the question easy to follow.</p>
+          <ul>
+            <li>🎯 <strong>Hook.</strong> &ldquo;Walk down any supermarket aisle&rdquo; puts the reader in the scene in one line.</li>
+            <li>🏗️ <strong>Structure.</strong> Three numbered reasons, each with a fact box, then a turn to cooking. Very clear.</li>
+            <li>📊 <strong>Evidence.</strong> Space, feed and cleaning figures make the comparison concrete.</li>
+            <li>🍳 <strong>Voice.</strong> The baking section is warm and sensory, and it gives the reader a reason to care.</li>
+          </ul>
+        </div>
+        <div class="fb-block">
+          <h3>Could be even better</h3>
+          <ul>
+            <li>💡 <strong>Fragments.</strong> A heading and one sentence are not complete sentences. Join <em>Requires extra labour</em> and <em>Have a higher ratio</em> to what comes before.</li>
+            <li>💡 <strong>Comparisons.</strong> <em>times more &hellip; than</em>, <em>compared with</em>, and enough of the verb to finish the comparison.</li>
+            <li>💡 <strong>Sources.</strong> &ldquo;Up to twenty percent&rdquo; and &ldquo;three to four times&rdquo; need a source. The Runner duck claim should be qualified, since commercial laying hens can produce over 300 eggs a year.</li>
+            <li>💡 <strong>Ending.</strong> Add one closing line that returns to the supermarket aisle so the article feels finished.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="box">
+      <div class="letter">
+        <h3>Article (draft)</h3>
+        <p>Walk down any supermarket aisle. You will see many cartons of chicken eggs, yet you will hardly see a single duck egg. Even though some duck breeds, like the Runner duck, can lay more eggs <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="than a regular farm chicken" data-r="than a regular farm chicken does" data-note-en="Add does to finish the comparison: more eggs than a chicken does." data-note-yue="加 does 完成比較：more eggs than a chicken does。">than a regular farm chicken</span><span class="flip-popup" role="tooltip"></span></span>, chicken eggs still dominate our breakfast tables. The reason has nothing to do with taste; it comes down to farm space, water and cost.</p>
+
+        <h4>1. Ducks need more space and water than chickens</h4>
+        <p>Chickens can be raised <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="in tight, dry barns" data-r="in crowded, dry barns" data-note-en="tight is unclear here. crowded says what you mean." data-note-yue="tight 呢度意思唔清。用 crowded 講出你想講嘅迫。">in tight, dry barns</span><span class="flip-popup" role="tooltip"></span></span>, whereas ducks are semi-aquatic birds that love the outdoors and need open water to stay healthy and keep their <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="noses and eyes" data-r="nostrils and eyes" data-note-en="Birds have nostrils, not noses. nostrils is the precise word." data-note-yue="雀鳥有 nostrils，唔係 noses。用 nostrils 準確啲。">noses and eyes</span><span class="flip-popup" role="tooltip"></span></span> clean. Because commercial duck farms need ponds or special watering systems, they <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="cannot make eggs as much as chickens" data-r="cannot produce eggs on the same scale as chicken farms" data-note-en="make eggs is informal, and as much as compares amounts. You mean scale, so on the same scale as." data-note-yue="make eggs 太口語，as much as 比較數量。你想講規模，用 on the same scale as。">cannot make eggs as much as chickens</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>Fact: A commercial laying duck usually needs about <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="three to four times floor and outdoor pasture space than" data-r="three to four times more floor and outdoor pasture space than" data-note-en="The pattern is times ... more ... than. Without more, the comparison is incomplete." data-note-yue="句式係 times ... more ... than。冇 more，個比較唔完整。">three to four times floor and outdoor pasture space than</span><span class="flip-popup" role="tooltip"></span></span> a laying hen.</p>
+
+        <h4>2. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Duck farming is messier. Requires extra labour" data-r="Duck farming is messier and requires extra labour" data-note-en="Requires extra labour is a fragment. Join it with and requires." data-note-yue="Requires extra labour 唔完整，用 and requires 連埋。">Duck farming is messier. Requires extra labour</span><span class="flip-popup" role="tooltip"></span></span></h4>
+        <p>Unlike chickens, which produce relatively dry droppings and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="neatly use raised nesting boxes" data-r="use raised nesting boxes" data-note-en="neatly is a human habit, not a chicken one, so drop it." data-note-yue="neatly 係人嘅習慣，唔係雞嘅，刪咗佢。">neatly use raised nesting boxes</span><span class="flip-popup" role="tooltip"></span></span>, ducks <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="enjoy splashing water" data-r="enjoy splashing in water" data-note-en="You splash in water, so add in." data-note-yue="splash 後面要 in：splashing in water。">enjoy splashing water</span><span class="flip-popup" role="tooltip"></span></span> and often lay their eggs directly on damp ground. Farmers must spend time cleaning muddy bedding and hand-washing soiled duck eggs before they can be packed and sold.</p>
+        <p>Fact: Because ducks do not perch and prefer laying at ground level, up to twenty percent of duck eggs on a farm can require extra cleaning <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="compared to automated chicken-egg belts" data-r="compared with eggs collected by automated belts" data-note-en="compared with is the standard phrase, and eggs are compared with eggs, not with belts." data-note-yue="用 compared with。比較嘅係蛋同蛋，唔係蛋同輸送帶。">compared to automated chicken-egg belts</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+
+        <h4>3. Higher farming costs make duck eggs expensive</h4>
+        <p>Ducks are larger birds with <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="bigger appetites and the extra space" data-r="bigger appetites, and the extra space" data-note-en="Two full clauses are joined, so a comma goes before and." data-note-yue="兩個完整子句用 and 連埋，前面加逗號。">bigger appetites and the extra space</span><span class="flip-popup" role="tooltip"></span></span>, water management and manual labour all add up. Supermarkets focus on staple foods, so higher retail prices keep duck eggs out of everyday shopping baskets.</p>
+        <p>Fact: A duck eats thirty percent to fifty percent more feed per day than a laying chicken, which often makes a carton of duck eggs almost twice the price of a carton of chicken eggs.</p>
+
+        <h4>Why you should still try them</h4>
+        <p>Despite being rarer and pricier, duck eggs <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are a weapon for bakers" data-r="are a secret weapon for bakers" data-note-en="a weapon alone sounds odd. a secret weapon is the idiom for a hidden advantage." data-note-yue="淨係 a weapon 好怪。a secret weapon 係慣用語，指秘密優勢。">are a weapon for bakers</span><span class="flip-popup" role="tooltip"></span></span> and food lovers. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Duck eggs are larger than chicken eggs. Have a higher yolk-to-white ratio" data-r="Duck eggs are larger than chicken eggs, with a higher yolk-to-white ratio" data-note-en="Have a higher ... is a fragment. Join it to the first sentence with with." data-note-yue="Have a higher ... 唔完整，用 with 連去上一句。">Duck eggs are larger than chicken eggs. Have a higher yolk-to-white ratio</span><span class="flip-popup" role="tooltip"></span></span>, plus extra protein and healthy fats. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="This makes cakes rise higher, custards become richer and fried eggs become noticeably creamier." data-r="This helps cakes rise higher and makes custards richer and fried eggs noticeably creamier." data-note-en="makes ... become repeats the verb and sounds clumsy. One makes can carry all three results." data-note-yue="makes ... become 重覆又累贅。一個 makes 可以帶三個結果。">This makes cakes rise higher, custards become richer and fried eggs become noticeably creamier.</span><span class="flip-popup" role="tooltip"></span></span></p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Comments</h2>
+      <p class="prompt">This is already a polished, reader-friendly explainer. The structure does the hard work, and the ending gives the facts a purpose. Fix the two fragments, complete the comparisons, and source the figures before you publish.</p>
+      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to flip it and read the note. The rest is your draft as written.</p>
+      <div class="comment-bilingual">
+        <div class="comment-pair comment-pair-praise">
+          <p class="comment-en"><span class="lang-tag">EN</span><strong>Strong hook.</strong> The supermarket aisle is a concrete place, so readers can picture the empty space where duck eggs should be.</p>
+          <p class="comment-yue"><span class="lang-tag">粵</span><strong>開頭有力。</strong> 超級市場貨架係具體場景，讀者一睇就想像到鴨蛋嘅空位。</p>
+        </div>
+        <div class="comment-pair comment-pair-praise">
+          <p class="comment-en"><span class="lang-tag">EN</span><strong>Clear structure.</strong> Three numbered reasons with fact boxes, then a cooking section. The reader never loses the thread.</p>
+          <p class="comment-yue"><span class="lang-tag">粵</span><strong>結構清楚。</strong> 三個編號原因加 fact box，最後轉去煮食，讀者一路跟得到。</p>
+        </div>
+        <div class="comment-pair comment-pair-praise">
+          <p class="comment-en"><span class="lang-tag">EN</span><strong>Good use of detail.</strong> Feed percentages, cleaning percentages and the yolk-to-white ratio turn a simple comparison into a real explainer.</p>
+          <p class="comment-yue"><span class="lang-tag">粵</span><strong>細節用得靚。</strong> 飼料百分比、清潔百分比同蛋黃比例，令簡單比較變成真正嘅解釋文章。</p>
+        </div>
+        <div class="comment-pair comment-pair-upgrade">
+          <p class="comment-en"><span class="lang-tag">EN</span><strong>Fragments.</strong> <em>Requires extra labour</em> and <em>Have a higher yolk-to-white ratio</em> are not full sentences. Join each one to the sentence before it.</p>
+          <p class="comment-yue"><span class="lang-tag">粵</span><strong>唔完整句子。</strong> <em>Requires extra labour</em> 同 <em>Have a higher yolk-to-white ratio</em> 都唔係完整句，要駁返上一句。</p>
+        </div>
+        <div class="comment-pair comment-pair-upgrade">
+          <p class="comment-en"><span class="lang-tag">EN</span><strong>Comparisons.</strong> Use <em>three to four times more &hellip; than</em>, <em>compared with</em>, and <em>than a chicken does</em>. These small words carry the logic.</p>
+          <p class="comment-yue"><span class="lang-tag">粵</span><strong>比較句式。</strong> 用 <em>three to four times more &hellip; than</em>、<em>compared with</em>、<em>than a chicken does</em>。呢啲小字承載成個邏輯。</p>
+        </div>
+        <div class="comment-pair comment-pair-upgrade">
+          <p class="comment-en"><span class="lang-tag">EN</span><strong>Evidence and ending.</strong> Add a source for the percentages. Qualify the Runner duck claim, because commercial laying hens can lay over 300 eggs a year. Finish with one line back at the supermarket shelf.</p>
+          <p class="comment-yue"><span class="lang-tag">粵</span><strong>證據同結尾。</strong> 百分比要加來源。Runner duck 嘅講法要保留餘地，因為商業蛋雞一年可以生三百幾隻蛋。最後用一句帶返超市貨架。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+<script>
+(function () {
+  function decode(s) {
+    var t = document.createElement('textarea');
+    t.innerHTML = s;
+    return t.value;
+  }
+
+  function hideComment(wrap) {
+    if (!wrap) return;
+    var flip = wrap.querySelector('.flip');
+    var popup = wrap.querySelector('.flip-popup');
+    if (flip) flip.classList.remove('show-note');
+    if (flip) flip.setAttribute('aria-expanded', 'false');
+    if (popup) popup.classList.remove('show');
+  }
+
+  function hideAllComments(exceptWrap) {
+    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
+      if (wrap === exceptWrap) return;
+      hideComment(wrap);
+    });
+  }
+
+  function openComment(el) {
+    var wrap = el.parentElement;
+    var popup = wrap && wrap.querySelector('.flip-popup');
+    if (!popup) return;
+    hideAllComments(wrap);
+    el.classList.add('show-note');
+    el.setAttribute('aria-expanded', 'true');
+    fillPopup(popup, el);
+    popup.classList.add('show');
+  }
+
+  function fillPopup(popup, el) {
+    var en = decode(el.getAttribute('data-note-en') || '');
+    var yue = decode(el.getAttribute('data-note-yue') || '');
+    popup.innerHTML = '';
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      popup.appendChild(pYue);
+    }
+  }
+
+  function syncClass(el) {
+    var w = el.getAttribute('data-w');
+    var r = el.getAttribute('data-r');
+    if (!w || !r) return;
+    w = decode(w);
+    r = decode(r);
+    el.classList.toggle('show-correct', el.textContent === r);
+  }
+
+  function resetFlip(el) {
+    var w = el.getAttribute('data-w');
+    if (!w) return;
+    el.textContent = decode(w);
+    el.classList.remove('show-note');
+    el.setAttribute('aria-expanded', 'false');
+    syncClass(el);
+    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
+    if (popup) popup.classList.remove('show');
+  }
+
+  function handleFlip(el) {
+    var wrap = el.parentElement;
+    var popup = wrap && wrap.querySelector('.flip-popup');
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+
+    var isGreen = el.textContent === r;
+    var commentOpen = popup && popup.classList.contains('show');
+
+    if (!isGreen) {
+      hideAllComments(wrap);
+      el.textContent = r;
+      syncClass(el);
+      openComment(el);
+      return;
+    }
+
+    if (!commentOpen) {
+      openComment(el);
+      return;
+    }
+
+    resetFlip(el);
+  }
+
+  document.querySelectorAll('.flip').forEach(function (el) {
+    var w = el.getAttribute('data-w');
+    if (w) el.textContent = decode(w);
+    el.setAttribute('aria-expanded', 'false');
+    syncClass(el);
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      handleFlip(el);
+    });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        handleFlip(el);
+      }
+    });
+  });
+
+  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
+    var popup = wrap.querySelector('.flip-popup');
+    if (!popup) return;
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      hideComment(wrap);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.flip-wrap')) return;
+    hideAllComments(null);
+  });
+})();
+  </script>
+</body>
+</html>
