@@ -276,6 +276,13 @@
   <script>
     const topics = [
       {
+        short: "00. Useful structures",
+        category: "Reference",
+        title: "Useful Structures & Quick Prep",
+        prompt: "Use these openers, conclusions and idea prompts for any of the ten tasks.",
+        reference: true
+      },
+      {
         short: "01. Wildlife NGO",
         category: "Environment & Conservation",
         title: "Rally Support for a Local Wildlife Conservation Group",
@@ -364,38 +371,50 @@
       {
         short: "03. Endangered Animal",
         category: "Biodiversity",
-        title: "Save a Threatened Local Animal from Extinction",
-        prompt: "Deliver a two-minute presentation about an endangered local animal and explain how the community can help save it from extinction.",
+        title: "Save the Sea Turtles: Light, Sound and Plastic Pollution",
+        prompt: "Deliver a two-minute presentation about an endangered local animal, the sea turtle, and explain how light, sound and water pollution affect it. End by asking the government to dim beach lights after 9 p.m.",
         ideas: [
-          ["揀邊種動物", "「我想講綠海龜，因為香港嘅海灘係佢哋產卵嘅地方。」", "green turtle, nesting"],
-          ["點解瀕危", "「誤食塑膠、被漁網纏住、沙灘被破壞。」", "plastic, fishing nets, habitat loss"],
-          ["點樣拯救", "「劃保護區、減少即棄塑膠、支持復育計劃。」", "marine park, plastic reduction, conservation"],
-          ["點樣推廣", "「同同學講少用膠飲管，已經幫到好大忙。」", "education, awareness, daily habits"],
-          ["點解要幫", "「研究同介紹瀕危動物，可以練公開演講同資料整理，仲可能啟發你將來讀生物或環保科目。」", "research, presentation, further study"],
+          ["開場數字", "「你知唔知，綠海龜已經係瀕危物種？香港嘅海灘就係佢哋產卵嘅地方。」", "green turtle, endangered, nesting beach"],
+          ["光污染", "「海龜BB靠月光同海面反光搵路落海，霓虹燈會令佢哋迷路，母龜亦唔敢上岸。」", "light pollution, disorientation, nesting"],
+          ["噪音污染", "「船聲、車聲同人聲太嘈，母龜會覺得危險，索性唔上岸產卵。」", "sound pollution, boats, construction"],
+          ["水污染（塑膠）", "「膠袋似水母，海龜誤食之後塞住腸胃，最後餓死或者受傷。」", "plastic waste, jellyfish, digest"],
+          ["可以做咩", "「要求政府立法，晚上九點後調暗海灘附近嘅燈，外國都係咁做。」", "legislation, dim lights, 9 p.m."],
+          ["點解要幫", "「做義工可以親眼睇到保育工作，仲可以識到一班關心海洋嘅朋友。」", "volunteer, friends, conservation"]
         ],
         branches: [
           {
             name: "The Animal & Its Habitat",
-            hint: "Where it lives",
+            hint: "Sea turtle and nesting beach",
             starters: [
-              "The endangered animal I have chosen to highlight is the [Animal Name].",
-              "It relies on clean [coastal waters / mountain forests / streams], especially around..."
+              "The endangered animal I want to highlight is the green sea turtle.",
+              "It depends on quiet, dark beaches such as ... to lay its eggs."
             ]
           },
           {
-            name: "Reasons for Being Endangered",
-            hint: "Root causes",
+            name: "Three Pollution Threats",
+            hint: "Light, sound, water",
             starters: [
-              "Its population has dropped sharply due to..., along with...",
-              "When its habitat is polluted or fragmented, the animal struggles to..."
+              "The first threat is light pollution, because ...",
+              "Sound pollution from boats, traffic and people ...",
+              "Water pollution, especially plastic waste, ..."
             ]
           },
           {
-            name: "Ways to Save It & Your Own Idea (?)",
-            hint: "Conservation & education",
+            name: "Why Mother Turtles Stop Nesting",
+            hint: "Effect on nesting",
             starters: [
-              "Stronger conservation programmes, such as..., are urgently needed to...",
-              "Beyond government rules, public education and... can directly protect this species."
+              "When the beach is too bright, mother turtles ...",
+              "If there is too much noise, they ...",
+              "Plastic bags look like jellyfish, so ..."
+            ]
+          },
+          {
+            name: "What We Can Do",
+            hint: "Legislation and action",
+            starters: [
+              "We should ask the government to legislate ...",
+              "Like other countries, Hong Kong could dim beach lights after 9 p.m.",
+              "Students can also join clean-ups and ..."
             ]
           }
         ]
@@ -695,9 +714,105 @@
       });
     }
 
+    function referenceMarkup() {
+      return `
+        <div class="task-head">
+          <p class="task-tag">Reference</p>
+          <h2 class="task-title">Useful Structures &amp; Quick Prep</h2>
+          <p class="task-prompt">Pick two threats and two actions, and you already have a two-minute talk.</p>
+        </div>
+
+        <section class="ideas">
+          <h2>Starters</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>用途</th><th>English</th><th>廣東話</th></tr></thead>
+              <tbody>
+                <tr><td>開場</td><td>Have you heard of ...?</td><td>你聽過……未？</td></tr>
+                <tr><td>開場</td><td>Do you know ...?</td><td>你知唔知道……？</td></tr>
+                <tr><td>開場</td><td>Today I will be talking about ...</td><td>今日我會講……</td></tr>
+                <tr><td>開場</td><td>I'm here to talk about ...</td><td>我今日嚟講……</td></tr>
+                <tr><td>吸引注意</td><td>Did you know that ...?</td><td>你知唔知……？</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="ideas">
+          <h2>Conclusion</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>用途</th><th>English</th><th>廣東話</th></tr></thead>
+              <tbody>
+                <tr><td>收尾</td><td>So, what can we do?</td><td>咁我哋可以做咩？</td></tr>
+                <tr><td>收尾</td><td>The choice is ours.</td><td>選擇權喺我哋手。</td></tr>
+                <tr><td>呼籲</td><td>Act now before it's too late.</td><td>趁未太遲，即刻行動。</td></tr>
+                <tr><td>多謝</td><td>Thank you for listening.</td><td>多謝大家。</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="ideas">
+          <h2>5-minute prep</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>做法</th><th>Example</th><th>廣東話</th></tr></thead>
+              <tbody>
+                <tr><td>Doodle</td><td>Draw symbols and arrows</td><td>畫符號、箭嘴</td></tr>
+                <tr><td>Short forms</td><td>Abbreviations like NGO, CO2</td><td>用縮寫，寫得快啲</td></tr>
+                <tr><td>Three points</td><td>Only three key points</td><td>只記三個重點</td></tr>
+                <tr><td>Keywords</td><td>One keyword per idea</td><td>每個 idea 一個關鍵字</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="ideas">
+          <h2>Threats: land, air, sound, light, water</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>類型</th><th>Examples</th><th>廣東話</th></tr></thead>
+              <tbody>
+                <tr><td>Land</td><td>waste, landfill, deforestation</td><td>垃圾、堆填、砍伐</td></tr>
+                <tr><td>Air</td><td>smoke, emissions</td><td>煙、廢氣</td></tr>
+                <tr><td>Sound</td><td>traffic, ships, construction</td><td>交通、船隻、地盤</td></tr>
+                <tr><td>Light</td><td>neon lights, night lighting</td><td>霓虹燈、夜間照明</td></tr>
+                <tr><td>Water</td><td>plastic waste, sewage, oil</td><td>塑膠、污水、油污</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="ideas">
+          <h2>Ideas for action</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>類型</th><th>Example</th><th>廣東話</th></tr></thead>
+              <tbody>
+                <tr><td>Campaign</td><td>posters and social media</td><td>宣傳活動</td></tr>
+                <tr><td>App</td><td>a reporting or quiz app</td><td>手機 App</td></tr>
+                <tr><td>Interview</td><td>talk to a volunteer or expert</td><td>訪問義工或專家</td></tr>
+                <tr><td>Challenge</td><td>a 7-day plastic-free challenge</td><td>七日走塑挑戰</td></tr>
+                <tr><td>Competition</td><td>class poster or video contest</td><td>班際海報或短片比賽</td></tr>
+                <tr><td>Rewards</td><td>souvenirs, coupons, discounts, free trips</td><td>紀念品、優惠券、折扣、免費旅行</td></tr>
+                <tr><td>Educational</td><td>talks, workshops, posters</td><td>講座、工作坊、海報</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      `;
+    }
+
     function renderTask() {
       const t = topics[currentIndex];
       const view = document.getElementById("taskView");
+
+      if (t.reference) {
+        view.innerHTML = referenceMarkup();
+        document.getElementById("scratchpad").value = notesStorage[currentIndex] || "";
+        return;
+      }
 
       const rows = t.ideas
         .map(
