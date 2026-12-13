@@ -240,9 +240,46 @@
     }
     .text-btn:hover { color: #111827; text-decoration: underline; text-underline-offset: 4px; }
     .text-btn.primary { color: #111827; font-weight: 600; }
-    @media (max-width: 560px) {
-      td:first-child { white-space: normal; }
-      .bar select { margin-left: 0; }
+    @media (max-width: 640px) {
+      main { padding: 1rem 0.8rem 2.5rem; }
+      .bar { padding: 0.45rem 0.7rem; row-gap: 0.45rem; }
+      .bar h1 { font-size: 0.85rem; }
+      .bar select {
+        width: 100%;
+        margin-left: 0;
+        order: 3;
+        padding: 0.45rem 0.6rem;
+        font-size: 0.95rem;
+      }
+      .task-title { font-size: 1.2rem; }
+      .task-prompt { font-size: 0.95rem; }
+      .ideas h2, .branches h2 { font-size: 0.78rem; }
+      .table-wrap { overflow: visible; }
+      table, thead, tbody, tr, th, td { display: block; width: 100%; }
+      thead { display: none; }
+      tr { border-bottom: 1px solid #e5e7eb; padding: 0.45rem 0; }
+      tr:last-child { border-bottom: none; }
+      td {
+        border: none;
+        padding: 0.12rem 0;
+        min-width: 0;
+        white-space: normal;
+      }
+      td:first-child { font-size: 0.95rem; }
+      td:nth-child(2) { min-width: 0; font-size: 0.95rem; }
+      td:nth-child(3) { min-width: 0; font-size: 0.82rem; }
+      .idea-table tr.idea-row { padding: 0; }
+      .idea-table tr.idea-row td.idea-text,
+      .idea-table tr.idea-row td.idea-words {
+        display: none;
+        padding-left: 0.85rem;
+      }
+      .idea-table tr.idea-row.open td.idea-text,
+      .idea-table tr.idea-row.open td.idea-words { display: block; }
+      .idea-table tr.idea-row.open { padding-bottom: 0.45rem; }
+      .angle-btn { display: block; width: 100%; padding: 0.45rem 0; font-size: 0.98rem; }
+      .starters li { font-size: 0.95rem; }
+      .timer-time { font-size: 1.7rem; }
     }
   </style>
 </head>
@@ -856,7 +893,7 @@
           <h2>Brainstorm first · 廣東話靈感</h2>
           <p class="hint">撳一下角度，估吓可以點講，再揭曉答案。揀兩三個角度，用自己的例子講，唔好照讀。</p>
           <div class="table-wrap">
-            <table>
+            <table class="idea-table">
               <thead>
                 <tr><th>角度</th><th>可以咁講（廣東話）</th><th>Keywords</th></tr>
               </thead>
