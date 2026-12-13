@@ -129,6 +129,27 @@
       font-size: 0.85rem;
       min-width: 130px;
     }
+    .angle-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      font-weight: 700;
+      color: #111827;
+      cursor: pointer;
+      text-align: left;
+    }
+    .angle-btn::before {
+      content: "\25B8 ";
+      color: #9ca3af;
+      font-weight: 400;
+    }
+    tr.idea-row.open .angle-btn::before { content: "\25BE "; }
+    tr.idea-row:hover { background: #f9fafb; }
+    tr.idea-row td.idea-text,
+    tr.idea-row td.idea-words { display: none; }
+    tr.idea-row.open td.idea-text,
+    tr.idea-row.open td.idea-words { display: table-cell; }
     .branches { margin: 0 0 2rem; }
     .branch {
       margin-bottom: 1.15rem;
@@ -263,7 +284,8 @@
           ["開場數字", "「你哋知唔知，中華白海豚喺香港只剩返大約四十條？」", "40 dolphins, endangered"],
           ["佢哋做咩", "「呢個組織會救受傷嘅野生動物，又帶學生去實地考察。」", "rescue, habitat, education"],
           ["最大威脅", "「填海、污染同過度捕魚，令佢哋連搵食都難。」", "reclamation, pollution, overfishing"],
-          ["點樣幫手", "「唔使等大個，今個星期六就可以去做義工，或者小額捐款。」", "volunteer, donate, spread the word"]
+          ["點樣幫手", "「唔使等大個，今個星期六就可以去做義工，或者小額捐款。」", "volunteer, donate, spread the word"],
+          ["點解要幫", "「做義工唔止幫到動物，仲可以學識觀察同記錄，識到一班鍾意大自然嘅朋友，將來想做保育工作都有經驗。」", "skills, friends, career"],
         ],
         branches: [
           {
@@ -301,7 +323,8 @@
           ["揀邊度", "「我會揀米埔濕地，因為嗰度係候鳥嘅重要驛站。」", "Mai Po, wetland, migratory birds"],
           ["有咩威脅", "「垃圾、水質污染同周邊發展，都令濕地越嚟越細。」", "pollution, development, habitat loss"],
           ["計劃做咩", "「先清理垃圾，再種原生植物，最後設觀鳥位。」", "clean-up, native plants, bird hide"],
-          ["有咩好處", "「雀鳥有地方繁殖，市民又多個地方親近大自然。」", "breeding ground, recreation, biodiversity"]
+          ["有咩好處", "「雀鳥有地方繁殖，市民又多個地方親近大自然。」", "breeding ground, recreation, biodiversity"],
+          ["點解要幫", "「親手參與保育計劃，可以練到規劃同團隊合作，仲可以同同學一齊考察，比淨係睇書深刻好多。」", "teamwork, planning, field experience"],
         ],
         branches: [
           {
@@ -347,7 +370,8 @@
           ["揀邊種動物", "「我想講綠海龜，因為香港嘅海灘係佢哋產卵嘅地方。」", "green turtle, nesting"],
           ["點解瀕危", "「誤食塑膠、被漁網纏住、沙灘被破壞。」", "plastic, fishing nets, habitat loss"],
           ["點樣拯救", "「劃保護區、減少即棄塑膠、支持復育計劃。」", "marine park, plastic reduction, conservation"],
-          ["點樣推廣", "「同同學講少用膠飲管，已經幫到好大忙。」", "education, awareness, daily habits"]
+          ["點樣推廣", "「同同學講少用膠飲管，已經幫到好大忙。」", "education, awareness, daily habits"],
+          ["點解要幫", "「研究同介紹瀕危動物，可以練公開演講同資料整理，仲可能啟發你將來讀生物或環保科目。」", "research, presentation, further study"],
         ],
         branches: [
           {
@@ -385,7 +409,8 @@
           ["問題有幾大", "「超市同餐廳每日丟棄大量仍然食得嘅食物。」", "food waste, surplus food"],
           ["同時另一邊", "「但係有啲家庭連三餐都成問題。」", "hunger, low-income families"],
           ["佢哋點運作", "「義工負責收集、分類，再送去長者中心同基層家庭。」", "volunteers, sorting, distribution"],
-          ["學生點參與", "「搞班際食物捐贈，或者週末去幫手包裝。」", "food drive, packing, weekend"]
+          ["學生點參與", "「搞班際食物捐贈，或者週末去幫手包裝。」", "food drive, packing, weekend"],
+          ["點解要幫", "「做食物銀行義工可以學到物流同溝通，仲會明白珍惜食物；同同學一齊做，好快就熟絡。」", "logistics, communication, teamwork"],
         ],
         branches: [
           {
@@ -423,7 +448,8 @@
           ["隱藏問題", "「好多獨居長者一日都冇人同佢哋傾偈。」", "isolated elderly, loneliness"],
           ["有咩影響", "「長期孤獨會令佢哋抑鬱，身體都會差啲。」", "depression, health"],
           ["組織做咩", "「安排探訪、陪診、教用手機，仲會幫手做簡單家居維修。」", "home visits, companionship, errands"],
-          ["青年得著", "「我哋學到耐性同同理心，長者就多個朋友。」", "empathy, patience, mutual benefit"]
+          ["青年得著", "「我哋學到耐性同同理心，長者就多個朋友。」", "empathy, patience, mutual benefit"],
+          ["點解要幫", "「探訪長者可以練同理心同耐性，對將來做醫護、社工或者老師都好有用，仲可以識到好多人生故事。」", "empathy, patience, career"],
         ],
         branches: [
           {
@@ -461,7 +487,8 @@
           ["問題", "「沙灘布滿膠樽、膠袋同發泡膠，睇見都心痛。」", "plastic waste, styrofoam"],
           ["影響", "「海龜同魚類會誤食，微塑膠最後入返食物鏈。」", "microplastics, food chain, marine life"],
           ["計劃", "「同海洋 NGO 合作，星期六搞一次大型清理。」", "partner, clean-up, Saturday"],
-          ["預防", "「校園走塑，自備水樽同飯盒，源頭減廢。」", "single-use plastic, reusable, reduce at source"]
+          ["預防", "「校園走塑，自備水樽同飯盒，源頭減廢。」", "single-use plastic, reusable, reduce at source"],
+          ["點解要幫", "「清理沙灘係好好的團隊活動，可以識新朋友，仲可以累積義工時數，對升學同申請獎學金都有幫助。」", "teamwork, volunteer hours, university"],
         ],
         branches: [
           {
@@ -499,7 +526,8 @@
           ["問題", "「每年都有好多貓狗被棄養，流落街頭。」", "abandoned, stray animals"],
           ["佢哋嘅工作", "「救援、絕育、打針，再幫佢哋搵新主人。」", "rescue, neuter, vaccination, adoption"],
           ["錢用喺邊", "「醫療費、糧食同租金，全靠公開捐款。」", "donations, medical costs, shelter"],
-          ["點樣幫", "「領養、暫托、捐物資，或者去探訪佢哋。」", "adopt, foster, donate supplies"]
+          ["點樣幫", "「領養、暫托、捐物資，或者去探訪佢哋。」", "adopt, foster, donate supplies"],
+          ["點解要幫", "「照顧流浪動物可以學到責任感同細心，仲可以同其他義工交流照顧心得，鍾意動物嘅同學會好開心。」", "responsibility, animal care, friends"],
         ],
         branches: [
           {
@@ -537,7 +565,8 @@
           ["問題", "「石屎森林加上熱島效應，夏天越嚟越熱。」", "urban heat island, concrete"],
           ["好處", "「樹蔭可以降溫、改善空氣，仲有雀鳥棲息。」", "shade, air quality, habitat"],
           ["做法", "「種原生樹、社區花園、天台綠化。」", "native trees, community garden, rooftop"],
-          ["參與", "「植樹日、認養樹木、校園綠化計劃。」", "tree planting, adopt a tree, campus"]
+          ["參與", "「植樹日、認養樹木、校園綠化計劃。」", "tree planting, adopt a tree, campus"],
+          ["點解要幫", "「參加植樹同社區綠化，可以親手改變自己住嘅社區，仲可以學到城市規劃同園藝知識。」", "community, urban planning, gardening"],
         ],
         branches: [
           {
@@ -575,7 +604,8 @@
           ["問題", "「平價衫著幾次就丟，紡織廢料越積越多。」", "fast fashion, textile waste"],
           ["浪費", "「造一件棉 tee 要用幾千公升水。」", "water footprint, cotton"],
           ["解決", "「買二手、修補、同朋友交換衫。」", "second-hand, repair, swap"],
-          ["行動", "「校園換衫日、舊衣回收箱。」", "clothes swap, recycling"]
+          ["行動", "「校園換衫日、舊衣回收箱。」", "clothes swap, recycling"],
+          ["點解要幫", "「搞換衫日同舊衣改造，可以練活動籌劃同創意，仲可以同朋友一齊玩，順便整理衣櫃。」", "event planning, creativity, friends"],
         ],
         branches: [
           {
@@ -613,7 +643,8 @@
           ["危機", "「風暴同洪水令成千上萬家庭無家可歸。」", "displaced, floods, storms"],
           ["急需", "「乾淨食水、食物、藥物同臨時住所。」", "clean water, medicine, shelter"],
           ["為何捐錢", "「救援隊已經喺當地，捐款可以最快買到物資。」", "local teams, fast, supplies"],
-          ["行動", "「校園籌款，一人捐少少已經幫到。」", "fundraiser, donate"]
+          ["行動", "「校園籌款，一人捐少少已經幫到。」", "fundraiser, donate"],
+          ["點解要幫", "「籌款活動可以學到宣傳同說服技巧，仲可以同同學合作搞市集；知道自己的小小行動幫到人，好有滿足感。」", "persuasion, event, satisfaction"],
         ],
         branches: [
           {
@@ -647,6 +678,12 @@
     const notesStorage = {};
     let currentIndex = 0;
 
+    function toggleIdea(btn) {
+      const row = btn.closest("tr");
+      const open = row.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
     function fillSelect() {
       const select = document.getElementById("taskSelect");
       select.innerHTML = topics
@@ -665,10 +702,10 @@
       const rows = t.ideas
         .map(
           (row) => `
-          <tr>
-            <td>${row[0]}</td>
-            <td>${row[1]}</td>
-            <td>${row[2]}</td>
+          <tr class="idea-row">
+            <td><button type="button" class="angle-btn" aria-expanded="false" onclick="toggleIdea(this)">${row[0]}</button></td>
+            <td class="idea-text">${row[1]}</td>
+            <td class="idea-words">${row[2]}</td>
           </tr>`
         )
         .join("");
@@ -694,7 +731,7 @@
 
         <section class="ideas">
           <h2>Brainstorm first · 廣東話靈感</h2>
-          <p class="hint">揀兩三個角度，用自己的例子講，唔好照讀。</p>
+          <p class="hint">撳一下角度，估吓可以點講，再揭曉答案。揀兩三個角度，用自己的例子講，唔好照讀。</p>
           <div class="table-wrap">
             <table>
               <thead>
