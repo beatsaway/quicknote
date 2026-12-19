@@ -155,6 +155,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -200,23 +245,23 @@
 
     <section class="box">
       <div class="letter">
-        <p>Every night our brains take us on an adventure. What are dreams for? <span class="flip" tabindex="0" role="button" data-w="Our science mag explores" data-r="Our science magazine explores">Our science mag explores</span> what we think about in our dreams. REM sleep is when our brains are in a state of high activity <span class="flip" tabindex="0" role="button" data-w="and this is when" data-r=", and this is when">and this is when</span> most of our dreams happen. Scientists still don&rsquo;t know why we dream. <span class="flip" tabindex="0" role="button" data-w="They have some good thoughts." data-r="They have several theories, however.">They have some good thoughts.</span></p>
+        <p>Every night our brains take us on an adventure. What are dreams for? <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Our science mag explores" data-r="Our science magazine explores" data-hint-en="Look at &#x27;mag&#x27;. What should it be?" data-hint-yue="睇下「mag」，諗下應該點改？" data-note-en="Corrected wording: &#x27;Our science magazine explores&#x27;. Compare it with the original." data-note-yue="改正字句：「Our science magazine explores」。同原本對比下，睇下有咩唔同。">Our science mag explores</span><span class="flip-popup" role="tooltip"></span></span> what we think about in our dreams. REM sleep is when our brains are in a state of high activity <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="and this is when" data-r=", and this is when" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;, and this is when&#x27;. Compare it with the original." data-note-yue="改正字句：「, and this is when」。同原本對比下，睇下有咩唔同。">and this is when</span><span class="flip-popup" role="tooltip"></span></span> most of our dreams happen. Scientists still don&rsquo;t know why we dream. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="They have some good thoughts." data-r="They have several theories, however." data-hint-en="Look at &#x27;some&#x27;, &#x27;good&#x27;, &#x27;thoughts&#x27;. What should they be?" data-hint-yue="睇下 &#x27;some&#x27;, &#x27;good&#x27;, &#x27;thoughts&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;They have several theories, however.&#x27;. Compare it with the original." data-note-yue="改正字句：「They have several theories, however.」。同原本對比下，睇下有咩唔同。">They have some good thoughts.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
         <p>Why do we dream? Here are three reasons:</p>
         <ul>
-          <li><strong>Working Through Memories.</strong> <span class="flip" tabindex="0" role="button" data-w="One more theory is that" data-r="One theory is that">One more theory is that</span> dreams help us work through the events of the day. Our brain is a computer that cleans up <span class="flip" tabindex="0" role="button" data-w="all of the information that we got during the day" data-r="all the information we take in during the day">all of the information that we got during the day</span> and keeps only what is important.</li>
+          <li><strong>Working Through Memories.</strong> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="One more theory is that" data-r="One theory is that" data-hint-en="Look at &#x27;more&#x27;. What should it be?" data-hint-yue="睇下「more」，諗下應該點改？" data-note-en="Corrected wording: &#x27;One theory is that&#x27;. Compare it with the original." data-note-yue="改正字句：「One theory is that」。同原本對比下，睇下有咩唔同。">One more theory is that</span><span class="flip-popup" role="tooltip"></span></span> dreams help us work through the events of the day. Our brain is a computer that cleans up <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="all of the information that we got during the day" data-r="all the information we take in during the day" data-hint-en="Look at &#x27;of&#x27;, &#x27;that&#x27;, &#x27;got&#x27;. What should they be?" data-hint-yue="睇下 &#x27;of&#x27;, &#x27;that&#x27;, &#x27;got&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;all the information we take in during the day&#x27;. Compare it with the original." data-note-yue="改正字句：「all the information we take in during the day」。同原本對比下，睇下有咩唔同。">all of the information that we got during the day</span><span class="flip-popup" role="tooltip"></span></span> and keeps only what is important.</li>
           <li><strong>Emotional Therapy.</strong> Dreams also help us with emotions. When we dream about something stressful or exciting, our brain can think about it without getting too upset.</li>
-          <li><strong><span class="flip" tabindex="0" role="button" data-w="The Visual Cortex Defended" data-r="Defending the Visual Cortex">The Visual Cortex Defended</span>.</strong> The theory is that dreams may help us to see better. In the dark, our brains can start to depend on senses like hearing and forget about sight. While we sleep, the part of our brain that helps us to see is still active.</li>
+          <li><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The Visual Cortex Defended" data-r="Defending the Visual Cortex" data-hint-en="Look at &#x27;Defended&#x27;. What should it be?" data-hint-yue="睇下「Defended」，諗下應該點改？" data-note-en="Corrected wording: &#x27;Defending the Visual Cortex&#x27;. Compare it with the original." data-note-yue="改正字句：「Defending the Visual Cortex」。同原本對比下，睇下有咩唔同。">The Visual Cortex Defended</span><span class="flip-popup" role="tooltip"></span></span>.</strong> The theory is that dreams may help us to see better. In the dark, our brains can start to depend on senses like hearing and forget about sight. While we sleep, the part of our brain that helps us to see is still active.</li>
         </ul>
 
-        <p>Dreams are not strange stories made up by <span class="flip" tabindex="0" role="button" data-w="our brain." data-r="our brains.">our brain.</span> Dreams are important for our brains, whether we are remembering things, feeling better, or keeping our brains working. Think of all the cool things your brain does when you fall asleep with your eyes closed.</p>
+        <p>Dreams are not strange stories made up by <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="our brain." data-r="our brains." data-hint-en="Look at &#x27;brain&#x27;. What should it be?" data-hint-yue="睇下「brain」，諗下應該點改？" data-note-en="Corrected wording: &#x27;our brains.&#x27;. Compare it with the original." data-note-yue="改正字句：「our brains.」。同原本對比下，睇下有咩唔同。">our brain.</span><span class="flip-popup" role="tooltip"></span></span> Dreams are important for our brains, whether we are remembering things, feeling better, or keeping our brains working. Think of all the cool things your brain does when you fall asleep with your eyes closed.</p>
       </div>
     </section>
 
     <section class="box">
       <h2>Comments</h2>
       <p class="prompt">This reads like a real science-magazine piece. The REM hook and three theories give classmates something clear to learn. Tighten a few phrases so it sounds polished, not casual (<em>mag</em>, <em>good thoughts</em>).</p>
-      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click to compare. For publication, add a simple <strong>title</strong> at the top and make all three reason headings match in style.</p>
+      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click a yellow phrase to see a hint, then the correction and explanation. For publication, add a simple <strong>title</strong> at the top and make all three reason headings match in style.</p>
       <div class="comment-bilingual">
         <div class="comment-pair comment-pair-praise">
           <p class="comment-en"><span class="lang-tag">EN</span><strong>Strong hook.</strong> <em>Every night our brains take us on an adventure</em> is a lively way to open a science article. Classmates will want to keep reading.</p>
@@ -245,41 +290,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

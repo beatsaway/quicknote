@@ -182,6 +182,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -196,7 +206,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria:</strong> clear agree or disagree; introduction; three reasons; conclusion.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time. Click the comment box, elsewhere, or green again to hide it. Click green with comment open to go back to yellow.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -234,13 +244,13 @@
 
         <p>Many netizens say that Australia is a dangerous place to live, and I absolutely do not agree with that.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Number one," data-r="First of all," data-note-en="Success criteria prefer First of all." data-note-yue="成功準則用 First of all。">Number one,</span><span class="flip-popup" role="tooltip"></span></span> people are aware that the venomous creatures <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="in the might kill them" data-r="in Australia might kill them" data-note-en="The phrase was incomplete — add Australia (or that)." data-note-yue="句子唔完整 — 加 Australia（或 that）。">in the might kill them</span><span class="flip-popup" role="tooltip"></span></span>. But researchers have found that most of the people killed by animals are <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="widely killed by kangaroos, and different mammals" data-r="killed by kangaroos and other mammals" data-note-en="Drop widely killed (awkward double). Other mammals is clearer than different mammals. Add For example + a statistics claim if you can." data-note-yue="唔使 widely killed。other mammals 比 different mammals 清楚。可加 For example + statistics。">widely killed by kangaroos, and different mammals</span><span class="flip-popup" role="tooltip"></span></span>, and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="zero case has been linked up to a venomous spider" data-r="zero cases have been linked to a venomous spider" data-note-en="Plural: zero cases have. Linked to (not linked up to)." data-note-yue="複數：zero cases have。linked to（唔使 up）。">zero case has been linked up to a venomous spider</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Number one," data-r="First of all," data-note-en="Success criteria prefer First of all." data-note-yue="成功準則用 First of all。" data-hint-en="Look at &#x27;Number&#x27;, &#x27;one&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Number&#x27;, &#x27;one&#x27;，諗下應該點改？">Number one,</span><span class="flip-popup" role="tooltip"></span></span> people are aware that the venomous creatures <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="in the might kill them" data-r="in Australia might kill them" data-note-en="The phrase was incomplete — add Australia (or that)." data-note-yue="句子唔完整 — 加 Australia（或 that）。" data-hint-en="Look at &#x27;the&#x27;. What should it be?" data-hint-yue="睇下「the」，諗下應該點改？">in the might kill them</span><span class="flip-popup" role="tooltip"></span></span>. But researchers have found that most of the people killed by animals are <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="widely killed by kangaroos, and different mammals" data-r="killed by kangaroos and other mammals" data-note-en="Drop widely killed (awkward double). Other mammals is clearer than different mammals. Add For example + a statistics claim if you can." data-note-yue="唔使 widely killed。other mammals 比 different mammals 清楚。可加 For example + statistics。" data-hint-en="Look at &#x27;widely&#x27;, &#x27;different&#x27;. What should they be?" data-hint-yue="睇下 &#x27;widely&#x27;, &#x27;different&#x27;，諗下應該點改？">widely killed by kangaroos, and different mammals</span><span class="flip-popup" role="tooltip"></span></span>, and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="zero case has been linked up to a venomous spider" data-r="zero cases have been linked to a venomous spider" data-note-en="Plural: zero cases have. Linked to (not linked up to)." data-note-yue="複數：zero cases have。linked to（唔使 up）。" data-hint-en="Look at &#x27;case&#x27;, &#x27;has&#x27;, &#x27;up&#x27;. What should they be?" data-hint-yue="睇下 &#x27;case&#x27;, &#x27;has&#x27;, &#x27;up&#x27;，諗下應該點改？">zero case has been linked up to a venomous spider</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Number two," data-r="Second," data-note-en="Second / Secondly both work; Second matches many checklists." data-note-yue="Second／Secondly 都得；Second 啱好多 checklist。">Number two,</span><span class="flip-popup" role="tooltip"></span></span> many people in Australia live near the coastal areas, where the sharks and crocodiles are. But they are easy to avoid, since the city areas are near the coast it will make more sense for the government to pay more attention. Since the city is near the coastal areas <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the natural habitats live in the middle of the country" data-r="many wildlife habitats are inland, in the middle of the country" data-note-en="Habitats do not live — animals / wildlife live in habitats. Inland matches the word-bank idea of habitat." data-note-yue="habitats 唔會 live — 動物住喺 habitat。inland 啱字庫 habitat 概念。">the natural habitats live in the middle of the country</span><span class="flip-popup" role="tooltip"></span></span>, not near the people at all.😃</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Number two," data-r="Second," data-note-en="Second / Secondly both work; Second matches many checklists." data-note-yue="Second／Secondly 都得；Second 啱好多 checklist。" data-hint-en="Look at &#x27;Number&#x27;, &#x27;two&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Number&#x27;, &#x27;two&#x27;，諗下應該點改？">Number two,</span><span class="flip-popup" role="tooltip"></span></span> many people in Australia live near the coastal areas, where the sharks and crocodiles are. But they are easy to avoid, since the city areas are near the coast it will make more sense for the government to pay more attention. Since the city is near the coastal areas <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the natural habitats live in the middle of the country" data-r="many wildlife habitats are inland, in the middle of the country" data-note-en="Habitats do not live — animals / wildlife live in habitats. Inland matches the word-bank idea of habitat." data-note-yue="habitats 唔會 live — 動物住喺 habitat。inland 啱字庫 habitat 概念。" data-hint-en="Look at &#x27;natural&#x27;, &#x27;live&#x27;. What should they be?" data-hint-yue="睇下 &#x27;natural&#x27;, &#x27;live&#x27;，諗下應該點改？">the natural habitats live in the middle of the country</span><span class="flip-popup" role="tooltip"></span></span>, not near the people at all.😃</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Number three," data-r="Last but not least," data-note-en="Use Last but not least for the final reason." data-note-yue="最後一點用 Last but not least。">Number three,</span><span class="flip-popup" role="tooltip"></span></span> most of the creatures there are naturally shy, they do their own thing. They don&rsquo;t bother the people. So it made sense for the people to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="no hunt them" data-r="not hunt them" data-note-en="Use not (or not to hunt them)." data-note-yue="用 not（或 not to hunt them）。">no hunt them</span><span class="flip-popup" role="tooltip"></span></span> since they don&rsquo;t disturb them. The creature they should be looking out for is the kangaroo, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="it&amp;apos;s not cause of the au boxing kangaroos" data-r="it&amp;apos;s not because of boxing kangaroos" data-note-en="Because of (not cause of). Drop au — boxing kangaroos is the movie myth." data-note-yue="because of（唔係 cause of）。唔使 au — boxing kangaroos 係電影神話。">it&apos;s not cause of the au boxing kangaroos</span><span class="flip-popup" role="tooltip"></span></span>. But they cross the street when it&rsquo;s night time and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the e drivers" data-r="drivers" data-note-en="Typo: drop the stray e." data-note-yue="打錯字：刪走多餘 e。">the e drivers</span><span class="flip-popup" role="tooltip"></span></span> don&rsquo;t notice them.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Number three," data-r="Last but not least," data-note-en="Use Last but not least for the final reason." data-note-yue="最後一點用 Last but not least。" data-hint-en="Look at &#x27;Number&#x27;, &#x27;three&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Number&#x27;, &#x27;three&#x27;，諗下應該點改？">Number three,</span><span class="flip-popup" role="tooltip"></span></span> most of the creatures there are naturally shy, they do their own thing. They don&rsquo;t bother the people. So it made sense for the people to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="no hunt them" data-r="not hunt them" data-note-en="Use not (or not to hunt them)." data-note-yue="用 not（或 not to hunt them）。" data-hint-en="Look at &#x27;no&#x27;. What should it be?" data-hint-yue="睇下「no」，諗下應該點改？">no hunt them</span><span class="flip-popup" role="tooltip"></span></span> since they don&rsquo;t disturb them. The creature they should be looking out for is the kangaroo, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="it&amp;apos;s not cause of the au boxing kangaroos" data-r="it&amp;apos;s not because of boxing kangaroos" data-note-en="Because of (not cause of). Drop au — boxing kangaroos is the movie myth." data-note-yue="because of（唔係 cause of）。唔使 au — boxing kangaroos 係電影神話。" data-hint-en="Look at &#x27;cause&#x27;, &#x27;the&#x27;, &#x27;au&#x27;. What should they be?" data-hint-yue="睇下 &#x27;cause&#x27;, &#x27;the&#x27;, &#x27;au&#x27;，諗下應該點改？">it&apos;s not cause of the au boxing kangaroos</span><span class="flip-popup" role="tooltip"></span></span>. But they cross the street when it&rsquo;s night time and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the e drivers" data-r="drivers" data-note-en="Typo: drop the stray e." data-note-yue="打錯字：刪走多餘 e。" data-hint-en="Look at &#x27;the&#x27;, &#x27;e&#x27;. What should they be?" data-hint-yue="睇下 &#x27;the&#x27;, &#x27;e&#x27;，諗下應該點改？">the e drivers</span><span class="flip-popup" role="tooltip"></span></span> don&rsquo;t notice them.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="So is Australia really a dangerous place to live in? I don&amp;apos;t think so" data-r="In conclusion, is Australia really a dangerous place to live? I don&amp;apos;t think so." data-note-en="Label the ending In conclusion. Add the full stop." data-note-yue="結尾標 In conclusion。記得句號。">So is Australia really a dangerous place to live in? I don&apos;t think so</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="So is Australia really a dangerous place to live in? I don&amp;apos;t think so" data-r="In conclusion, is Australia really a dangerous place to live? I don&amp;apos;t think so." data-note-en="Label the ending In conclusion. Add the full stop." data-note-yue="結尾標 In conclusion。記得句號。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">So is Australia really a dangerous place to live in? I don&apos;t think so</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -271,7 +281,7 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -279,37 +289,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -319,85 +313,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

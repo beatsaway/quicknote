@@ -14,7 +14,17 @@ How
 ---
 • data-w = student’s original (wrong) wording for that bit only
 • data-r = suggested replacement for that same bit
+• data-hint-en / data-hint-yue = the hint shown in state 2 (still in original wording)
+• data-note-en / data-note-yue = the explanation shown in state 3 (corrected wording)
 • Same click/keyboard script as in easter-holiday-recount.html and letter-to-amy-walled-city-michelle.html
+
+Three-state toggle
+------------------
+Each yellow highlight cycles through states on click (or Enter/Space):
+1. Original wording, yellow, no popup.
+2. Original wording, yellow with an amber outline and a popup titled Hint · 提示.
+3. Corrected wording, green, with a popup titled Explanation · 解釋.
+Click again to return to state 1 (original wording).
 
 Exceptions
 ----------

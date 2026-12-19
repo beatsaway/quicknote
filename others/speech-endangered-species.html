@@ -192,6 +192,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -202,7 +212,7 @@
       <p class="prompt">You are giving a speech at a school assembly about <strong>endangered wildlife</strong>. Explain what an endangered species is, describe the main <strong>threats</strong>, give <strong>three reasons</strong> to protect these animals, and suggest what students can do. End with a clear call to action.</p>
       <ul class="task-bullets">
         <li>The audience is a whole-school assembly. The tone is informative and persuasive.</li>
-        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to flip it and read a short note.</li>
+        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to see a hint, then the correction and explanation. Click again to go back to the original.</li>
       </ul>
       <p class="stats">Draft length (student), about <strong>441 words</strong> &middot; about <strong>2,589 characters</strong> &middot; about <strong>32 sentences</strong> &middot; about <strong>7 paragraphs</strong>.</p>
       <div class="word-list">
@@ -238,26 +248,26 @@
     <section class="box">
       <div class="letter">
         <h3>Speech to the school (draft)</h3>
-        <p>Good morning, Principal, teachers and fellow students. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Do you know that what are endangered wildlife species?" data-r="Do you know what endangered wildlife species are?" data-note-en="Indirect question, so no that. The word order is what ... are, not what are ..." data-note-yue="間接問句唔使 that。詞序係 what ... are，唔係 what are ...">Do you know that what are endangered wildlife species?</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Tigers, pangolin, rhinoceros and orangutans" data-r="Tigers, pangolins, rhinoceroses and orangutans" data-note-en="You are listing several animals, so use plural nouns. rhinoceros becomes rhinoceroses." data-note-yue="列出多過一隻，名詞用複數。rhinoceros 複數係 rhinoceroses。">Tigers, pangolin, rhinoceros and orangutans</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are the common animals that we know" data-r="are animals we all know" data-note-en="the common animals that we know is heavy. animals we all know says it naturally." data-note-yue="the common animals that we know 好累贅，用 animals we all know 自然啲。">are the common animals that we know</span><span class="flip-popup" role="tooltip"></span></span>. Today, I want to talk about <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the threats that species are facing" data-r="the threats these species face" data-note-en="Add these to point to the animals you named, and the simple present face is enough." data-note-yue="加 these 指你頭先講嘅動物，用簡單現在式 face 就夠。">the threats that species are facing</span><span class="flip-popup" role="tooltip"></span></span> and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the reasons for protecting the species" data-r="the reasons we should protect them" data-note-en="them avoids repeating the species twice in one sentence." data-note-yue="用 them 就唔使一句講兩次 the species。">the reasons for protecting the species</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>Good morning, Principal, teachers and fellow students. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Do you know that what are endangered wildlife species?" data-r="Do you know what endangered wildlife species are?" data-note-en="Indirect question, so no that. The word order is what ... are, not what are ..." data-note-yue="間接問句唔使 that。詞序係 what ... are，唔係 what are ..." data-hint-en="Look at &#x27;that&#x27;. What should it be?" data-hint-yue="睇下「that」，諗下應該點改？">Do you know that what are endangered wildlife species?</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Tigers, pangolin, rhinoceros and orangutans" data-r="Tigers, pangolins, rhinoceroses and orangutans" data-note-en="You are listing several animals, so use plural nouns. rhinoceros becomes rhinoceroses." data-note-yue="列出多過一隻，名詞用複數。rhinoceros 複數係 rhinoceroses。" data-hint-en="Look at &#x27;pangolin&#x27;, &#x27;rhinoceros&#x27;. What should they be?" data-hint-yue="睇下 &#x27;pangolin&#x27;, &#x27;rhinoceros&#x27;，諗下應該點改？">Tigers, pangolin, rhinoceros and orangutans</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are the common animals that we know" data-r="are animals we all know" data-note-en="the common animals that we know is heavy. animals we all know says it naturally." data-note-yue="the common animals that we know 好累贅，用 animals we all know 自然啲。" data-hint-en="Look at &#x27;the&#x27;, &#x27;common&#x27;, &#x27;that&#x27;. What should they be?" data-hint-yue="睇下 &#x27;the&#x27;, &#x27;common&#x27;, &#x27;that&#x27;，諗下應該點改？">are the common animals that we know</span><span class="flip-popup" role="tooltip"></span></span>. Today, I want to talk about <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the threats that species are facing" data-r="the threats these species face" data-note-en="Add these to point to the animals you named, and the simple present face is enough." data-note-yue="加 these 指你頭先講嘅動物，用簡單現在式 face 就夠。" data-hint-en="Look at &#x27;that&#x27;, &#x27;are&#x27;, &#x27;facing&#x27;. What should they be?" data-hint-yue="睇下 &#x27;that&#x27;, &#x27;are&#x27;, &#x27;facing&#x27;，諗下應該點改？">the threats that species are facing</span><span class="flip-popup" role="tooltip"></span></span> and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the reasons for protecting the species" data-r="the reasons we should protect them" data-note-en="them avoids repeating the species twice in one sentence." data-note-yue="用 them 就唔使一句講兩次 the species。" data-hint-en="Look at &#x27;for&#x27;, &#x27;protecting&#x27;, &#x27;species&#x27;. What should they be?" data-hint-yue="睇下 &#x27;for&#x27;, &#x27;protecting&#x27;, &#x27;species&#x27;，諗下應該點改？">the reasons for protecting the species</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="What does &#x27;endangered wildlife species&#x27; means?" data-r="What does &#x27;endangered wildlife species&#x27; mean?" data-note-en="After does, use the base verb mean, not means." data-note-yue="does 後面用原形 mean，唔係 means。">What does &#x27;endangered wildlife species&#x27; means?</span><span class="flip-popup" role="tooltip"></span></span> It means <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the number of the species are very low" data-r="the number of a species is very low" data-note-en="The number ... is (singular). a species is clearer than the species." data-note-yue="The number ... is（單數）。用 a species 清楚過 the species。">the number of the species are very low</span><span class="flip-popup" role="tooltip"></span></span> in the world. For example, there are only <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="around 30 golden tiger left" data-r="around 30 golden tigers left" data-note-en="30 is more than one, so tigers." data-note-yue="30 隻唔止一隻，用 tigers。">around 30 golden tiger left</span><span class="flip-popup" role="tooltip"></span></span> in the world and there are only <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="around 30-80 Javan Rhino left in the world." data-r="between 30 and 80 Javan rhinos left." data-note-en="between 30 and 80 for a range, and rhinos in the plural. You already said in the world, so drop it here." data-note-yue="範圍用 between 30 and 80，rhino 用複數。前面講過 in the world，呢度可以刪。">around 30-80 Javan Rhino left in the world.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="What does &#x27;endangered wildlife species&#x27; means?" data-r="What does &#x27;endangered wildlife species&#x27; mean?" data-note-en="After does, use the base verb mean, not means." data-note-yue="does 後面用原形 mean，唔係 means。" data-hint-en="Look at &#x27;means&#x27;. What should it be?" data-hint-yue="睇下「means」，諗下應該點改？">What does &#x27;endangered wildlife species&#x27; means?</span><span class="flip-popup" role="tooltip"></span></span> It means <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the number of the species are very low" data-r="the number of a species is very low" data-note-en="The number ... is (singular). a species is clearer than the species." data-note-yue="The number ... is（單數）。用 a species 清楚過 the species。" data-hint-en="Look at &#x27;are&#x27;. What should it be?" data-hint-yue="睇下「are」，諗下應該點改？">the number of the species are very low</span><span class="flip-popup" role="tooltip"></span></span> in the world. For example, there are only <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="around 30 golden tiger left" data-r="around 30 golden tigers left" data-note-en="30 is more than one, so tigers." data-note-yue="30 隻唔止一隻，用 tigers。" data-hint-en="Look at &#x27;tiger&#x27;. What should it be?" data-hint-yue="睇下「tiger」，諗下應該點改？">around 30 golden tiger left</span><span class="flip-popup" role="tooltip"></span></span> in the world and there are only <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="around 30-80 Javan Rhino left in the world." data-r="between 30 and 80 Javan rhinos left." data-note-en="between 30 and 80 for a range, and rhinos in the plural. You already said in the world, so drop it here." data-note-yue="範圍用 between 30 and 80，rhino 用複數。前面講過 in the world，呢度可以刪。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">around 30-80 Javan Rhino left in the world.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The threats that the species are facing usually are caused by human." data-r="The threats these species face are usually caused by humans." data-note-en="humans is a plural noun. The threats these species face is tighter than that the species are facing." data-note-yue="human 指人類用複數 humans。The threats these species face 簡潔啲。">The threats that the species are facing usually are caused by human.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Deforestation, hunt them for food or medincine, pollutions we made causing global warming" data-r="Deforestation, hunting for food or medicine, and pollution that causes global warming" data-note-en="Keep the list as nouns: deforestation, hunting, pollution. medicine is the spelling, and pollution is uncountable." data-note-yue="清單用名詞：deforestation、hunting、pollution。medicine 串法，pollution 不可數。">Deforestation, hunt them for food or medincine, pollutions we made causing global warming</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are the commom threats that most of the animals are facing." data-r="are common threats that most animals face." data-note-en="common, not commom. most animals, not most of the animals." data-note-yue="串法係 common。用 most animals，唔使 of the。">are the commom threats that most of the animals are facing.</span><span class="flip-popup" role="tooltip"></span></span> For instance, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="in 19 century" data-r="in the 19th century" data-note-en="Use the before a century and the ordinal 19th." data-note-yue="世紀前面加 the，用序數 19th。">in 19 century</span><span class="flip-popup" role="tooltip"></span></span>, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there were around 10 billion passenger pigeon in the world" data-r="there were billions of passenger pigeons in North America" data-note-en="passenger pigeons is plural. Estimates vary, so billions is safer than 10 billion, and the birds lived in North America." data-note-yue="passenger pigeon 要複數。數字有不同估算，用 billions 穩陣啲；佢哋住喺北美洲。">there were around 10 billion passenger pigeon in the world</span><span class="flip-popup" role="tooltip"></span></span> but because of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="industrialization" data-r="industrialisation" data-note-en="Hong Kong English uses -isation." data-note-yue="香港英文用 -isation。">industrialization</span><span class="flip-popup" role="tooltip"></span></span>, people hunted them for food. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore within 10 years" data-r="As a result, within a few decades" data-note-en="As a result fits the cause and effect. The decline took decades, not 10 years." data-note-yue="用 As a result 表因果。數量下跌用咗幾十年，唔係十年。">Therefore within 10 years</span><span class="flip-popup" role="tooltip"></span></span>, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the number of passenger pigeon decreased rapidly" data-r="the number of passenger pigeons fell rapidly" data-note-en="passenger pigeons in the plural. fell is a natural verb for numbers." data-note-yue="用複數 passenger pigeons。講數字下跌用 fell。">the number of passenger pigeon decreased rapidly</span><span class="flip-popup" role="tooltip"></span></span> and the last passenger pigeon died in 1914.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The threats that the species are facing usually are caused by human." data-r="The threats these species face are usually caused by humans." data-note-en="humans is a plural noun. The threats these species face is tighter than that the species are facing." data-note-yue="human 指人類用複數 humans。The threats these species face 簡潔啲。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">The threats that the species are facing usually are caused by human.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Deforestation, hunt them for food or medincine, pollutions we made causing global warming" data-r="Deforestation, hunting for food or medicine, and pollution that causes global warming" data-note-en="Keep the list as nouns: deforestation, hunting, pollution. medicine is the spelling, and pollution is uncountable." data-note-yue="清單用名詞：deforestation、hunting、pollution。medicine 串法，pollution 不可數。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">Deforestation, hunt them for food or medincine, pollutions we made causing global warming</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are the commom threats that most of the animals are facing." data-r="are common threats that most animals face." data-note-en="common, not commom. most animals, not most of the animals." data-note-yue="串法係 common。用 most animals，唔使 of the。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">are the commom threats that most of the animals are facing.</span><span class="flip-popup" role="tooltip"></span></span> For instance, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="in 19 century" data-r="in the 19th century" data-note-en="Use the before a century and the ordinal 19th." data-note-yue="世紀前面加 the，用序數 19th。" data-hint-en="Look at &#x27;19&#x27;. What should it be?" data-hint-yue="睇下「19」，諗下應該點改？">in 19 century</span><span class="flip-popup" role="tooltip"></span></span>, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there were around 10 billion passenger pigeon in the world" data-r="there were billions of passenger pigeons in North America" data-note-en="passenger pigeons is plural. Estimates vary, so billions is safer than 10 billion, and the birds lived in North America." data-note-yue="passenger pigeon 要複數。數字有不同估算，用 billions 穩陣啲；佢哋住喺北美洲。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">there were around 10 billion passenger pigeon in the world</span><span class="flip-popup" role="tooltip"></span></span> but because of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="industrialization" data-r="industrialisation" data-note-en="Hong Kong English uses -isation." data-note-yue="香港英文用 -isation。" data-hint-en="Look at &#x27;industrialization&#x27;. What should it be?" data-hint-yue="睇下「industrialization」，諗下應該點改？">industrialization</span><span class="flip-popup" role="tooltip"></span></span>, people hunted them for food. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore within 10 years" data-r="As a result, within a few decades" data-note-en="As a result fits the cause and effect. The decline took decades, not 10 years." data-note-yue="用 As a result 表因果。數量下跌用咗幾十年，唔係十年。" data-hint-en="Look at &#x27;Therefore&#x27;, &#x27;10&#x27;, &#x27;years&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Therefore&#x27;, &#x27;10&#x27;, &#x27;years&#x27;，諗下應該點改？">Therefore within 10 years</span><span class="flip-popup" role="tooltip"></span></span>, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the number of passenger pigeon decreased rapidly" data-r="the number of passenger pigeons fell rapidly" data-note-en="passenger pigeons in the plural. fell is a natural verb for numbers." data-note-yue="用複數 passenger pigeons。講數字下跌用 fell。" data-hint-en="Look at &#x27;pigeon&#x27;, &#x27;decreased&#x27;. What should they be?" data-hint-yue="睇下 &#x27;pigeon&#x27;, &#x27;decreased&#x27;，諗下應該點改？">the number of passenger pigeon decreased rapidly</span><span class="flip-popup" role="tooltip"></span></span> and the last passenger pigeon died in 1914.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="There are main 3 reasons" data-r="There are three main reasons" data-note-en="Word order: three main reasons. Spell the number in a speech." data-note-yue="詞序係 three main reasons。演講將數字寫成英文。">There are main 3 reasons</span><span class="flip-popup" role="tooltip"></span></span> for protecting the species. The first reason <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="is because" data-r="is that" data-note-en="The reason is that ..., not the reason is because ..." data-note-yue="用 The reason is that ...，唔係 is because ...">is because</span><span class="flip-popup" role="tooltip"></span></span> every species plays a vital role in maintaining healthy ecosystems <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to prevent the Nature became unbalanced or collapse." data-r="and preventing nature from becoming unbalanced or collapsing." data-note-en="nature takes no the. prevent ... from becoming, not prevent ... became, and collapsing matches the pattern." data-note-yue="nature 前面唔使 the。用 prevent ... from becoming，唔係 became，collapsing 配返個句式。">to prevent the Nature became unbalanced or collapse.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The second reason is because it can combat the climate change." data-r="The second reason is that it can fight climate change." data-note-en="climate change takes no the, and fight sounds more natural than combat here." data-note-yue="climate change 前面唔使 the，fight 自然過 combat。">The second reason is because it can combat the climate change.</span><span class="flip-popup" role="tooltip"></span></span> Some large animals help maintain forests and oceans that absorb massive amounts of carbon dioxide<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to balance the carbon dioxide in Nature to prevent climate change or global warming." data-r=", which keeps carbon dioxide in nature in balance and helps prevent climate change and global warming." data-note-en="This clause was carrying too much. which keeps ... in balance is cleaner, and nature is lowercase." data-note-yue="呢個子句太重。用 which keeps ... in balance 清楚啲，nature 細階。">to balance the carbon dioxide in Nature to prevent climate change or global warming.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The third reason is because" data-r="The third reason is that" data-note-en="The third reason is that, not is because." data-note-yue="用 The third reason is that，唔係 is because。">The third reason is because</span><span class="flip-popup" role="tooltip"></span></span> we need <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to let our next generation to see and to know them" data-r="to let our next generation see and know them" data-note-en="let someone do something takes no to: let ... see and know." data-note-yue="let 後面用原形動詞，唔使 to。">to let our next generation to see and to know them</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="If those endangered species extinct," data-r="If those endangered species become extinct," data-note-en="extinct is an adjective. The verb phrase is become extinct." data-note-yue="extinct 係形容詞，動詞詞組係 become extinct。">If those endangered species extinct,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="then they can&#x27;t see anymore what are their real face." data-r="the next generation will never see what they really look like." data-note-en="they is unclear, and what are their real face mixes two clauses. what they really look like is natural." data-note-yue="they 指代唔清，what are their real face 兩句夾埋。用 what they really look like。">then they can&#x27;t see anymore what are their real face.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="There are main 3 reasons" data-r="There are three main reasons" data-note-en="Word order: three main reasons. Spell the number in a speech." data-note-yue="詞序係 three main reasons。演講將數字寫成英文。" data-hint-en="Look at &#x27;3&#x27;. What should it be?" data-hint-yue="睇下「3」，諗下應該點改？">There are main 3 reasons</span><span class="flip-popup" role="tooltip"></span></span> for protecting the species. The first reason <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="is because" data-r="is that" data-note-en="The reason is that ..., not the reason is because ..." data-note-yue="用 The reason is that ...，唔係 is because ..." data-hint-en="Look at &#x27;because&#x27;. What should it be?" data-hint-yue="睇下「because」，諗下應該點改？">is because</span><span class="flip-popup" role="tooltip"></span></span> every species plays a vital role in maintaining healthy ecosystems <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to prevent the Nature became unbalanced or collapse." data-r="and preventing nature from becoming unbalanced or collapsing." data-note-en="nature takes no the. prevent ... from becoming, not prevent ... became, and collapsing matches the pattern." data-note-yue="nature 前面唔使 the。用 prevent ... from becoming，唔係 became，collapsing 配返個句式。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">to prevent the Nature became unbalanced or collapse.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The second reason is because it can combat the climate change." data-r="The second reason is that it can fight climate change." data-note-en="climate change takes no the, and fight sounds more natural than combat here." data-note-yue="climate change 前面唔使 the，fight 自然過 combat。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">The second reason is because it can combat the climate change.</span><span class="flip-popup" role="tooltip"></span></span> Some large animals help maintain forests and oceans that absorb massive amounts of carbon dioxide<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to balance the carbon dioxide in Nature to prevent climate change or global warming." data-r=", which keeps carbon dioxide in nature in balance and helps prevent climate change and global warming." data-note-en="This clause was carrying too much. which keeps ... in balance is cleaner, and nature is lowercase." data-note-yue="呢個子句太重。用 which keeps ... in balance 清楚啲，nature 細階。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">to balance the carbon dioxide in Nature to prevent climate change or global warming.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The third reason is because" data-r="The third reason is that" data-note-en="The third reason is that, not is because." data-note-yue="用 The third reason is that，唔係 is because。" data-hint-en="Look at &#x27;because&#x27;. What should it be?" data-hint-yue="睇下「because」，諗下應該點改？">The third reason is because</span><span class="flip-popup" role="tooltip"></span></span> we need <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to let our next generation to see and to know them" data-r="to let our next generation see and know them" data-note-en="let someone do something takes no to: let ... see and know." data-note-yue="let 後面用原形動詞，唔使 to。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">to let our next generation to see and to know them</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="If those endangered species extinct," data-r="If those endangered species become extinct," data-note-en="extinct is an adjective. The verb phrase is become extinct." data-note-yue="extinct 係形容詞，動詞詞組係 become extinct。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">If those endangered species extinct,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="then they can&#x27;t see anymore what are their real face." data-r="the next generation will never see what they really look like." data-note-en="they is unclear, and what are their real face mixes two clauses. what they really look like is natural." data-note-yue="they 指代唔清，what are their real face 兩句夾埋。用 what they really look like。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">then they can&#x27;t see anymore what are their real face.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>There are so many ways to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="protect the endangered species." data-r="protect endangered species." data-note-en="When you mean the whole group, no the." data-note-yue="講整體保育對象，唔使 the。">protect the endangered species.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I&#x27;ll list the 3 most common and easiest way" data-r="I will list the three most common and easiest ways" data-note-en="three, and ways in the plural." data-note-yue="用 three，ways 複數。">I&#x27;ll list the 3 most common and easiest way</span><span class="flip-popup" role="tooltip"></span></span> to protect them. The first way is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to refuse to use single-use plastics, try to use more reusable water bottle and lunchbox." data-r="to avoid single-use plastics and to use reusable water bottles and lunchboxes." data-note-en="Keep the two actions parallel with and to. bottles and lunchboxes are plural." data-note-yue="兩個做法用 and to 並列。bottles、lunchboxes 用複數。">to refuse to use single-use plastics, try to use more reusable water bottle and lunchbox.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="This way there are less plastic waste from reaching oceans and harming marine life." data-r="This way, less plastic waste reaches the oceans and harms marine life." data-note-en="less waste + reaches. from reaching does not fit here, and oceans takes the." data-note-yue="less waste 後面用 reaches。呢度唔用 from reaching，oceans 前面加 the。">This way there are less plastic waste from reaching oceans and harming marine life.</span><span class="flip-popup" role="tooltip"></span></span> The second way is to save energy and water. We can turn off the lights, computers and air-cons <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="before we leaving" data-r="before we leave" data-note-en="before + subject + present verb, not -ing." data-note-yue="before 後面用主語加現在式，唔用 -ing。">before we leaving</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore there are less carbon dioxide produced to reduce the global warming." data-r="This means less carbon dioxide is produced, which helps reduce global warming." data-note-en="carbon dioxide is uncountable, so less ... is produced. No the before global warming." data-note-yue="carbon dioxide 不可數，用 less ... is produced。global warming 前面唔使 the。">Therefore there are less carbon dioxide produced to reduce the global warming.</span><span class="flip-popup" role="tooltip"></span></span> The third way is to join beach or country park clean-ups. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore the local wildlife won&#x27;t eat it or get tangled in it." data-r="Then local wildlife will not eat the rubbish or get tangled in it." data-note-en="it is vague. Name the rubbish, and Then fits the result better than Therefore." data-note-yue="it 指代唔清，講明 the rubbish。用 Then 表結果好過 Therefore。">Therefore the local wildlife won&#x27;t eat it or get tangled in it.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>There are so many ways to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="protect the endangered species." data-r="protect endangered species." data-note-en="When you mean the whole group, no the." data-note-yue="講整體保育對象，唔使 the。" data-hint-en="Look at &#x27;the&#x27;. What should it be?" data-hint-yue="睇下「the」，諗下應該點改？">protect the endangered species.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I&#x27;ll list the 3 most common and easiest way" data-r="I will list the three most common and easiest ways" data-note-en="three, and ways in the plural." data-note-yue="用 three，ways 複數。" data-hint-en="Look at &#x27;I&#x27;ll&#x27;, &#x27;3&#x27;, &#x27;way&#x27;. What should they be?" data-hint-yue="睇下 &#x27;I&#x27;ll&#x27;, &#x27;3&#x27;, &#x27;way&#x27;，諗下應該點改？">I&#x27;ll list the 3 most common and easiest way</span><span class="flip-popup" role="tooltip"></span></span> to protect them. The first way is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to refuse to use single-use plastics, try to use more reusable water bottle and lunchbox." data-r="to avoid single-use plastics and to use reusable water bottles and lunchboxes." data-note-en="Keep the two actions parallel with and to. bottles and lunchboxes are plural." data-note-yue="兩個做法用 and to 並列。bottles、lunchboxes 用複數。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">to refuse to use single-use plastics, try to use more reusable water bottle and lunchbox.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="This way there are less plastic waste from reaching oceans and harming marine life." data-r="This way, less plastic waste reaches the oceans and harms marine life." data-note-en="less waste + reaches. from reaching does not fit here, and oceans takes the." data-note-yue="less waste 後面用 reaches。呢度唔用 from reaching，oceans 前面加 the。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">This way there are less plastic waste from reaching oceans and harming marine life.</span><span class="flip-popup" role="tooltip"></span></span> The second way is to save energy and water. We can turn off the lights, computers and air-cons <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="before we leaving" data-r="before we leave" data-note-en="before + subject + present verb, not -ing." data-note-yue="before 後面用主語加現在式，唔用 -ing。" data-hint-en="Look at &#x27;leaving&#x27;. What should it be?" data-hint-yue="睇下「leaving」，諗下應該點改？">before we leaving</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore there are less carbon dioxide produced to reduce the global warming." data-r="This means less carbon dioxide is produced, which helps reduce global warming." data-note-en="carbon dioxide is uncountable, so less ... is produced. No the before global warming." data-note-yue="carbon dioxide 不可數，用 less ... is produced。global warming 前面唔使 the。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">Therefore there are less carbon dioxide produced to reduce the global warming.</span><span class="flip-popup" role="tooltip"></span></span> The third way is to join beach or country park clean-ups. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore the local wildlife won&#x27;t eat it or get tangled in it." data-r="Then local wildlife will not eat the rubbish or get tangled in it." data-note-en="it is vague. Name the rubbish, and Then fits the result better than Therefore." data-note-yue="it 指代唔清，講明 the rubbish。用 Then 表結果好過 Therefore。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">Therefore the local wildlife won&#x27;t eat it or get tangled in it.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Wow! You really pay a lot of to my presentation!" data-r="Thank you! You really paid a lot of attention to my presentation!" data-note-en="pay a lot of needs attention. paid, because the speech is finishing." data-note-yue="pay a lot of 後面要 attention。用 paid，因為演講就完。">Wow! You really pay a lot of to my presentation!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Should you have any further question" data-r="Should you have any further questions" data-note-en="any further questions is plural." data-note-yue="用 any further questions，複數。">Should you have any further question</span><span class="flip-popup" role="tooltip"></span></span>, feel free to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="go to 2D classroom to find me" data-r="come to the 2D classroom to find me" data-note-en="the before 2D classroom, and come is friendlier when you invite people." data-note-yue="2D classroom 前加 the，邀請人用 come 親切啲。">go to 2D classroom to find me</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Wow! You really pay a lot of to my presentation!" data-r="Thank you! You really paid a lot of attention to my presentation!" data-note-en="pay a lot of needs attention. paid, because the speech is finishing." data-note-yue="pay a lot of 後面要 attention。用 paid，因為演講就完。" data-hint-en="Look at &#x27;Wow&#x27;, &#x27;pay&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Wow&#x27;, &#x27;pay&#x27;，諗下應該點改？">Wow! You really pay a lot of to my presentation!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Should you have any further question" data-r="Should you have any further questions" data-note-en="any further questions is plural." data-note-yue="用 any further questions，複數。" data-hint-en="Look at &#x27;question&#x27;. What should it be?" data-hint-yue="睇下「question」，諗下應該點改？">Should you have any further question</span><span class="flip-popup" role="tooltip"></span></span>, feel free to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="go to 2D classroom to find me" data-r="come to the 2D classroom to find me" data-note-en="the before 2D classroom, and come is friendlier when you invite people." data-note-yue="2D classroom 前加 the，邀請人用 come 親切啲。" data-hint-en="Look at &#x27;go&#x27;. What should it be?" data-hint-yue="睇下「go」，諗下應該點改？">go to 2D classroom to find me</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p>Last but not least, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="let&#x27;s start to buy less single-use-plastic, join more clean-ups and open lights" data-r="let&#x27;s buy less single-use plastic, join more clean-ups and turn on lights" data-note-en="start to buy ... join ... open does not fit together. buy, join and turn on are parallel, and single-use plastic has no hyphen here." data-note-yue="start to buy ... join ... open 唔並列。buy、join、turn on 三個並列，single-use plastic 唔加 hyphen。">let&#x27;s start to buy less single-use-plastic, join more clean-ups and open lights</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="when it&#x27;s necessary from now on!" data-r="only when necessary from now on!" data-note-en="only when necessary is tighter, and it&#x27;s is unnecessary." data-note-yue="用 only when necessary 簡潔啲，唔使 it&#x27;s。">when it&#x27;s necessary from now on!</span><span class="flip-popup" role="tooltip"></span></span> That's the end of my presentation! Thank you!</p>
+        <p>Last but not least, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="let&#x27;s start to buy less single-use-plastic, join more clean-ups and open lights" data-r="let&#x27;s buy less single-use plastic, join more clean-ups and turn on lights" data-note-en="start to buy ... join ... open does not fit together. buy, join and turn on are parallel, and single-use plastic has no hyphen here." data-note-yue="start to buy ... join ... open 唔並列。buy、join、turn on 三個並列，single-use plastic 唔加 hyphen。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">let&#x27;s start to buy less single-use-plastic, join more clean-ups and open lights</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="when it&#x27;s necessary from now on!" data-r="only when necessary from now on!" data-note-en="only when necessary is tighter, and it&#x27;s is unnecessary." data-note-yue="用 only when necessary 簡潔啲，唔使 it&#x27;s。" data-hint-en="Look at &#x27;it&#x27;s&#x27;. What should it be?" data-hint-yue="睇下「it&#x27;s」，諗下應該點改？">when it&#x27;s necessary from now on!</span><span class="flip-popup" role="tooltip"></span></span> That's the end of my presentation! Thank you!</p>
       </div>
     </section>
 
     <section class="box">
       <h2>Comments</h2>
       <p class="prompt">This is a full, well-organised speech. The passenger pigeon example does a lot of work, and your three solutions are realistic for a school audience. Tighten the long sentences, watch articles and plurals, and check the figures before you present.</p>
-      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to flip it and read the note. The rest is your draft as written.</p>
+      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to see a hint, then the correction and explanation. Click again to go back to the original. The rest is your draft as written.</p>
       <div class="comment-bilingual">
         <div class="comment-pair comment-pair-praise">
           <p class="comment-en"><span class="lang-tag">EN</span><strong>Complete structure.</strong> You define the problem, explain the threats, give three reasons and end with three actions. Nothing is missing.</p>
@@ -287,7 +297,7 @@
     </section>
   </main>
   
-<script>
+  <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -295,37 +305,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -335,86 +329,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
+    el.setAttribute('data-state', '0');
     el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

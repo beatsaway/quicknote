@@ -98,6 +98,51 @@
       margin: 0 0 0.5rem;
       font-size: 0.88rem;
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -145,13 +190,13 @@
 
     <section class="box">
       <div class="letter">
-        <h3>Commentary videos: <span class="flip" tabindex="0" role="button" data-w="be careful" data-r="what to watch for">be careful</span></h3>
+        <h3>Commentary videos: <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="be careful" data-r="what to watch for" data-hint-en="Look at &#x27;be&#x27;, &#x27;careful&#x27;. What should they be?" data-hint-yue="睇下 &#x27;be&#x27;, &#x27;careful&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;what to watch for&#x27;. Compare it with the original." data-note-yue="改正字句：「what to watch for」。同原本對比下，睇下有咩唔同。">be careful</span><span class="flip-popup" role="tooltip"></span></span></h3>
 
-        <p>Nowadays, commentary videos are very popular on <span class="flip" tabindex="0" role="button" data-w="Youtube" data-r="YouTube">Youtube</span>, but <span class="flip" tabindex="0" role="button" data-w="there are something" data-r="there is something">there are something</span> you <span class="flip" tabindex="0" role="button" data-w="need to know before believing those videos." data-r="should know before believing everything you watch.">need to know before believing those videos.</span></p>
+        <p>Nowadays, commentary videos are very popular on <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Youtube" data-r="YouTube" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。" data-note-en="Corrected wording: &#x27;YouTube&#x27;. Compare it with the original." data-note-yue="改正字句：「YouTube」。同原本對比下，睇下有咩唔同。">Youtube</span><span class="flip-popup" role="tooltip"></span></span>, but <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there are something" data-r="there is something" data-hint-en="Look at &#x27;are&#x27;. What should it be?" data-hint-yue="睇下「are」，諗下應該點改？" data-note-en="Corrected wording: &#x27;there is something&#x27;. Compare it with the original." data-note-yue="改正字句：「there is something」。同原本對比下，睇下有咩唔同。">there are something</span><span class="flip-popup" role="tooltip"></span></span> you <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="need to know before believing those videos." data-r="should know before believing everything you watch." data-hint-en="Look at &#x27;need&#x27;, &#x27;to&#x27;, &#x27;those&#x27;, &#x27;videos&#x27;. What should they be?" data-hint-yue="睇下 &#x27;need&#x27;, &#x27;to&#x27;, &#x27;those&#x27;, &#x27;videos&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;should know before believing everything you watch.&#x27;. Compare it with the original." data-note-yue="改正字句：「should know before believing everything you watch.」。同原本對比下，睇下有咩唔同。">need to know before believing those videos.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="At first" data-r="First,">At first</span> <span class="flip" tabindex="0" role="button" data-w="there might be some videos that just copy others and put it on Youtube with nothing different." data-r="some videos simply reuse other people&amp;rsquo;s clips and add almost nothing new.">there might be some videos that just copy others and put it on Youtube with nothing different.</span> I think <span class="flip" tabindex="0" role="button" data-w="those people" data-r="those creators">those people</span> <span class="flip" tabindex="0" role="button" data-w="want to &amp;ldquo;success &amp;rdquo; without any effort." data-r="want success without putting in real effort.">want to &ldquo;success &rdquo; without any effort.</span> So <span class="flip" tabindex="0" role="button" data-w="next time if you see a translation" data-r="if you see a rehash">next time if you see a translation</span> of anything you&rsquo;ve seen before<span class="flip" tabindex="0" role="button" data-w=" ," data-r=","> ,</span> <span class="flip" tabindex="0" role="button" data-w="we can report it and delete it" data-r="you can report it so YouTube can review or remove it">we can report it and delete it</span> <span class="flip" tabindex="0" role="button" data-w="and you have prevented another copycat Youtube." data-r="and you will have helped stop another copycat channel.">and you have prevented another copycat Youtube.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="At first" data-r="First," data-hint-en="Look at &#x27;At&#x27;. What should it be?" data-hint-yue="睇下「At」，諗下應該點改？" data-note-en="Corrected wording: &#x27;First,&#x27;. Compare it with the original." data-note-yue="改正字句：「First,」。同原本對比下，睇下有咩唔同。">At first</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there might be some videos that just copy others and put it on Youtube with nothing different." data-r="some videos simply reuse other people&amp;rsquo;s clips and add almost nothing new." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;some videos simply reuse other people’s clips and add almost nothing new.&#x27;. Compare it with the original." data-note-yue="改正字句：「some videos simply reuse other people’s clips and add almost nothing new.」。同原本對比下，睇下有咩唔同。">there might be some videos that just copy others and put it on Youtube with nothing different.</span><span class="flip-popup" role="tooltip"></span></span> I think <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="those people" data-r="those creators" data-hint-en="Look at &#x27;people&#x27;. What should it be?" data-hint-yue="睇下「people」，諗下應該點改？" data-note-en="Corrected wording: &#x27;those creators&#x27;. Compare it with the original." data-note-yue="改正字句：「those creators」。同原本對比下，睇下有咩唔同。">those people</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="want to &amp;ldquo;success &amp;rdquo; without any effort." data-r="want success without putting in real effort." data-hint-en="Look at &#x27;to&#x27;, &#x27;any&#x27;. What should they be?" data-hint-yue="睇下 &#x27;to&#x27;, &#x27;any&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;want success without putting in real effort.&#x27;. Compare it with the original." data-note-yue="改正字句：「want success without putting in real effort.」。同原本對比下，睇下有咩唔同。">want to &ldquo;success &rdquo; without any effort.</span><span class="flip-popup" role="tooltip"></span></span> So <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="next time if you see a translation" data-r="if you see a rehash" data-hint-en="Look at &#x27;next&#x27;, &#x27;time&#x27;, &#x27;translation&#x27;. What should they be?" data-hint-yue="睇下 &#x27;next&#x27;, &#x27;time&#x27;, &#x27;translation&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;if you see a rehash&#x27;. Compare it with the original." data-note-yue="改正字句：「if you see a rehash」。同原本對比下，睇下有咩唔同。">next time if you see a translation</span><span class="flip-popup" role="tooltip"></span></span> of anything you&rsquo;ve seen before<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w=" ," data-r="," data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;,&#x27;. Compare it with the original." data-note-yue="改正字句：「,」。同原本對比下，睇下有咩唔同。"> ,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="we can report it and delete it" data-r="you can report it so YouTube can review or remove it" data-hint-en="Look at &#x27;we&#x27;, &#x27;and&#x27;, &#x27;delete&#x27;. What should they be?" data-hint-yue="睇下 &#x27;we&#x27;, &#x27;and&#x27;, &#x27;delete&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;you can report it so YouTube can review or remove it&#x27;. Compare it with the original." data-note-yue="改正字句：「you can report it so YouTube can review or remove it」。同原本對比下，睇下有咩唔同。">we can report it and delete it</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="and you have prevented another copycat Youtube." data-r="and you will have helped stop another copycat channel." data-hint-en="Look at &#x27;prevented&#x27;, &#x27;Youtube&#x27;. What should they be?" data-hint-yue="睇下 &#x27;prevented&#x27;, &#x27;Youtube&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;and you will have helped stop another copycat channel.&#x27;. Compare it with the original." data-note-yue="改正字句：「and you will have helped stop another copycat channel.」。同原本對比下，睇下有咩唔同。">and you have prevented another copycat Youtube.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="If you want to know some more information, read this paragraph." data-r="Secondly,">If you want to know some more information, read this paragraph.</span> <span class="flip" tabindex="0" role="button" data-w="Some" data-r="Some commentators">Some</span> <span class="flip" tabindex="0" role="button" data-w="may make it into whole chaos or making it funny in a bad way" data-r="may turn the source into chaos or make fun of it in a mean way">may make it into whole chaos or making it funny in a bad way</span> just to get more views and subscribers. <span class="flip" tabindex="0" role="button" data-w="It will" data-r="That can feel">It will</span> be disrespectful to the person who created <span class="flip" tabindex="0" role="button" data-w="and put out the video." data-r="the original video.">and put out the video.</span> <span class="flip" tabindex="0" role="button" data-w="It is the same as" data-r="It is a bit like">It is the same as</span> <span class="flip" tabindex="0" role="button" data-w="humiliating others with bad words." data-r="publicly humiliating someone with harsh words.">humiliating others with bad words.</span> We should be careful and <span class="flip" tabindex="0" role="button" data-w="find out the &amp;ldquo;fake&amp;rdquo; video which give" data-r="spot misleading videos that give">find out the &ldquo;fake&rdquo; video which give</span> us wrong information. <span class="flip" tabindex="0" role="button" data-w="Remember these two things and you have nailed it." data-r="If you keep these two concerns in mind, you will be a smarter viewer.">Remember these two things and you have nailed it.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="If you want to know some more information, read this paragraph." data-r="Secondly," data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Secondly,&#x27;. Compare it with the original." data-note-yue="改正字句：「Secondly,」。同原本對比下，睇下有咩唔同。">If you want to know some more information, read this paragraph.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Some" data-r="Some commentators" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;Some commentators&#x27;. Compare it with the original." data-note-yue="改正字句：「Some commentators」。同原本對比下，睇下有咩唔同。">Some</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="may make it into whole chaos or making it funny in a bad way" data-r="may turn the source into chaos or make fun of it in a mean way" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;may turn the source into chaos or make fun of it in a mean way&#x27;. Compare it with the original." data-note-yue="改正字句：「may turn the source into chaos or make fun of it in a mean way」。同原本對比下，睇下有咩唔同。">may make it into whole chaos or making it funny in a bad way</span><span class="flip-popup" role="tooltip"></span></span> just to get more views and subscribers. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It will" data-r="That can feel" data-hint-en="Look at &#x27;It&#x27;, &#x27;will&#x27;. What should they be?" data-hint-yue="睇下 &#x27;It&#x27;, &#x27;will&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;That can feel&#x27;. Compare it with the original." data-note-yue="改正字句：「That can feel」。同原本對比下，睇下有咩唔同。">It will</span><span class="flip-popup" role="tooltip"></span></span> be disrespectful to the person who created <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="and put out the video." data-r="the original video." data-hint-en="Look at &#x27;and&#x27;, &#x27;put&#x27;, &#x27;out&#x27;. What should they be?" data-hint-yue="睇下 &#x27;and&#x27;, &#x27;put&#x27;, &#x27;out&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;the original video.&#x27;. Compare it with the original." data-note-yue="改正字句：「the original video.」。同原本對比下，睇下有咩唔同。">and put out the video.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It is the same as" data-r="It is a bit like" data-hint-en="Look at &#x27;the&#x27;, &#x27;same&#x27;, &#x27;as&#x27;. What should they be?" data-hint-yue="睇下 &#x27;the&#x27;, &#x27;same&#x27;, &#x27;as&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;It is a bit like&#x27;. Compare it with the original." data-note-yue="改正字句：「It is a bit like」。同原本對比下，睇下有咩唔同。">It is the same as</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="humiliating others with bad words." data-r="publicly humiliating someone with harsh words." data-hint-en="Look at &#x27;others&#x27;, &#x27;bad&#x27;. What should they be?" data-hint-yue="睇下 &#x27;others&#x27;, &#x27;bad&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;publicly humiliating someone with harsh words.&#x27;. Compare it with the original." data-note-yue="改正字句：「publicly humiliating someone with harsh words.」。同原本對比下，睇下有咩唔同。">humiliating others with bad words.</span><span class="flip-popup" role="tooltip"></span></span> We should be careful and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="find out the &amp;ldquo;fake&amp;rdquo; video which give" data-r="spot misleading videos that give" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;spot misleading videos that give&#x27;. Compare it with the original." data-note-yue="改正字句：「spot misleading videos that give」。同原本對比下，睇下有咩唔同。">find out the &ldquo;fake&rdquo; video which give</span><span class="flip-popup" role="tooltip"></span></span> us wrong information. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Remember these two things and you have nailed it." data-r="If you keep these two concerns in mind, you will be a smarter viewer." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;If you keep these two concerns in mind, you will be a smarter viewer.&#x27;. Compare it with the original." data-note-yue="改正字句：「If you keep these two concerns in mind, you will be a smarter viewer.」。同原本對比下，睇下有咩唔同。">Remember these two things and you have nailed it.</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -161,41 +206,129 @@
       <p class="prompt">The task also asks for <strong>platform-level</strong> ideas. Reporting alone puts the burden on viewers; policies such as stricter limits on reused footage without commentary, or down-ranking proven misinformation, are the kind of &ldquo;two improvements&rdquo; examiners like to see named clearly. The yellow highlights keep your ideas; they mainly tighten English and newsletter tone.</p>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

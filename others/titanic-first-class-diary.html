@@ -109,6 +109,51 @@
       margin: 0 0 0.5rem;
       font-size: 0.88rem;
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -156,56 +201,144 @@
     <section class="box">
       <div class="letter">
         <h3>Diary / reflection (draft)</h3>
-        <p>April 14, 1912. The air is very still on A-Deck, the ocean calm. I am waiting for 11:40 p.m.<span class="flip" tabindex="0" role="button" data-w=" And I am getting more and more nervous." data-r=" I grow more nervous with every minute."> And I am getting more and more nervous.</span> I know what the Titanic is going to do. <span class="flip" tabindex="0" role="button" data-w="As a first-class passenger on the Titanic I have no tools but want to try to save people." data-r="As a first-class passenger on the Titanic, I have no modern gadgets&mdash;only what fits 1912&mdash;but I want to try to save people.">As a first-class passenger on the Titanic I have no tools but want to try to save people.</span></p>
+        <p>April 14, 1912. The air is very still on A-Deck, the ocean calm. I am waiting for 11:40 p.m.<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w=" And I am getting more and more nervous." data-r=" I grow more nervous with every minute." data-hint-en="Look at &#x27;And&#x27;, &#x27;am&#x27;, &#x27;getting&#x27;. What should they be?" data-hint-yue="睇下 &#x27;And&#x27;, &#x27;am&#x27;, &#x27;getting&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27; I grow more nervous with every minute.&#x27;. Compare it with the original." data-note-yue="改正字句：「 I grow more nervous with every minute.」。同原本對比下，睇下有咩唔同。"> And I am getting more and more nervous.</span><span class="flip-popup" role="tooltip"></span></span> I know what the Titanic is going to do. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="As a first-class passenger on the Titanic I have no tools but want to try to save people." data-r="As a first-class passenger on the Titanic, I have no modern gadgets&mdash;only what fits 1912&mdash;but I want to try to save people." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;As a first-class passenger on the Titanic, I have no modern gadgets—only what fits 1912—but I want to try to save people.&#x27;. Compare it with the original." data-note-yue="改正字句：「As a first-class passenger on the Titanic, I have no modern gadgets—only what fits 1912—but I want to try to save people.」。同原本對比下，睇下有咩唔同。">As a first-class passenger on the Titanic I have no tools but want to try to save people.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="First I want to get the ten forty P. M. Bridge ice advisory." data-r="First, I want the iceberg warnings from the Marconi wireless room to reach the bridge in good time.">First I want to get the ten forty P. M. Bridge ice advisory.</span> I&#39;ll go down to the Marconi wireless room and make sure the captain gets the word about the ice ahead. Maybe the captain can change the direction of the ship.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="First I want to get the ten forty P. M. Bridge ice advisory." data-r="First, I want the iceberg warnings from the Marconi wireless room to reach the bridge in good time." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;First, I want the iceberg warnings from the Marconi wireless room to reach the bridge in good time.&#x27;. Compare it with the original." data-note-yue="改正字句：「First, I want the iceberg warnings from the Marconi wireless room to reach the bridge in good time.」。同原本對比下，睇下有咩唔同。">First I want to get the ten forty P. M. Bridge ice advisory.</span><span class="flip-popup" role="tooltip"></span></span> I&#39;ll go down to the Marconi wireless room and make sure the captain gets the word about the ice ahead. Maybe the captain can change the direction of the ship.</p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="Next time we are being evacuated from the ship I will find Second Officer Lightoller." data-r="When evacuation begins, I will find Second Officer Lightoller.">Next time we are being evacuated from the ship I will find Second Officer Lightoller.</span> I want to make sure the lifeboats are filled with as many people as they can carry. Each lifeboat can safely hold 65 people. If we fill them up we can save 468 more lives.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Next time we are being evacuated from the ship I will find Second Officer Lightoller." data-r="When evacuation begins, I will find Second Officer Lightoller." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;When evacuation begins, I will find Second Officer Lightoller.&#x27;. Compare it with the original." data-note-yue="改正字句：「When evacuation begins, I will find Second Officer Lightoller.」。同原本對比下，睇下有咩唔同。">Next time we are being evacuated from the ship I will find Second Officer Lightoller.</span><span class="flip-popup" role="tooltip"></span></span> I want to make sure the lifeboats are filled with as many people as they can carry. Each lifeboat can safely hold 65 people. If we fill them up we can save 468 more lives.</p>
 
-        <p>Then I&#39;ll use my resources to get the stewards to open the gates to the steerage area. <span class="flip" tabindex="0" role="button" data-w="This will assist the third class passengers to reach the boat deck faster." data-r="This will help third-class passengers reach the boat deck faster.">This will assist the third class passengers to reach the boat deck faster.</span> The beautiful stars in the sky are a reminder of the many lives that are at risk. <span class="flip" tabindex="0" role="button" data-w="I must seek Captain Smith elsewhere." data-r="If I can, I will urge Captain Smith to call for a full evacuation sooner rather than later.">I must seek Captain Smith elsewhere.</span> <span class="flip" tabindex="0" role="button" data-w="The Titanic is in trouble and I want to help save the people on the Titanic." data-r="The ship is in trouble, and I want to save as many people as I can.">The Titanic is in trouble and I want to help save the people on the Titanic.</span></p>
+        <p>Then I&#39;ll use my resources to get the stewards to open the gates to the steerage area. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="This will assist the third class passengers to reach the boat deck faster." data-r="This will help third-class passengers reach the boat deck faster." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;This will help third-class passengers reach the boat deck faster.&#x27;. Compare it with the original." data-note-yue="改正字句：「This will help third-class passengers reach the boat deck faster.」。同原本對比下，睇下有咩唔同。">This will assist the third class passengers to reach the boat deck faster.</span><span class="flip-popup" role="tooltip"></span></span> The beautiful stars in the sky are a reminder of the many lives that are at risk. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I must seek Captain Smith elsewhere." data-r="If I can, I will urge Captain Smith to call for a full evacuation sooner rather than later." data-hint-en="Look at &#x27;must&#x27;, &#x27;seek&#x27;, &#x27;elsewhere&#x27;. What should they be?" data-hint-yue="睇下 &#x27;must&#x27;, &#x27;seek&#x27;, &#x27;elsewhere&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;If I can, I will urge Captain Smith to call for a full evacuation sooner rather than later.&#x27;. Compare it with the original." data-note-yue="改正字句：「If I can, I will urge Captain Smith to call for a full evacuation sooner rather than later.」。同原本對比下，睇下有咩唔同。">I must seek Captain Smith elsewhere.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="The Titanic is in trouble and I want to help save the people on the Titanic." data-r="The ship is in trouble, and I want to save as many people as I can." data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。" data-note-en="Corrected wording: &#x27;The ship is in trouble, and I want to save as many people as I can.&#x27;. Compare it with the original." data-note-yue="改正字句：「The ship is in trouble, and I want to save as many people as I can.」。同原本對比下，睇下有咩唔同。">The Titanic is in trouble and I want to help save the people on the Titanic.</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
     <section class="box">
       <h2>Comments</h2>
-      <p class="prompt">Strong structure: three survival steps with motives, plus atmosphere. Tighten a few phrases so time-travel is singular (&ldquo;when evacuation begins&rdquo;), sharpen the wireless / bridge idea, and smooth the last paragraph so Captain Smith and the stars feel part of one plan. Only the <strong>yellow</strong> bits are optional upgrades&mdash;click or press Enter/Space to compare.</p>
+      <p class="prompt">Strong structure: three survival steps with motives, plus atmosphere. Tighten a few phrases so time-travel is singular (&ldquo;when evacuation begins&rdquo;), sharpen the wireless / bridge idea, and smooth the last paragraph so Captain Smith and the stars feel part of one plan. Only the <strong>yellow</strong> bits are optional upgrades&mdash;click or press Enter/Space to see a hint, then the correction and explanation.</p>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

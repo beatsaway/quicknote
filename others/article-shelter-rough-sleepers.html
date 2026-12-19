@@ -111,6 +111,51 @@
     }
     .post-lead { font-weight: 600; margin-bottom: 0.65rem; }
     .issue-label { font-weight: 600; margin: 0.65rem 0 0.35rem; font-size: 0.95rem; color: var(--text); }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -155,12 +200,12 @@
     <section class="box">
       <div class="letter">
         <h3>Original draft (student)</h3>
-        <p>If I were one of <span class="flip" tabindex="0" role="button" data-w="the volunteer" data-r="the volunteers">the volunteer</span>, I would make 3 suggestions for the homeless people.</p>
-        <p>First of all, I would build a shelter for the homeless without paying <span class="flip" tabindex="0" role="button" data-w="large amount" data-r="a large amount">large amount</span> of money. Inside, there is <span class="flip" tabindex="0" role="button" data-w="free-wifi" data-r="free Wi-Fi">free-wifi</span>, bed, bathroom and kitchen. Therefore they can choose to stay in a comfortable shelter rather than staying on the street.</p>
-        <p>Besides, I would offer them a job to work to earn money. <span class="flip" tabindex="0" role="button" data-w="When, they" data-r="When they">When, they</span> get a job, they can have income so they have money to spend on their needs or wants in the daily life.</p>
-        <p>Last but not least, education is also important for children too! Therefore I would <span class="flip" tabindex="0" role="button" data-w="hired" data-r="hire">hired</span> some teachers, provide them with books and stationery to let them learn.</p>
-        <p><span class="flip" tabindex="0" role="button" data-w="Hoping them they can congulate in some universitys" data-r="I hope they can graduate from university">Hoping them they can congulate in some universitys</span> and have a good job in the future.</p>
-        <p>I hope these suggestions will <span class="flip" tabindex="0" role="button" data-w="be appear" data-r="appear">be appear</span> in the future to help the homeless people who are in need.</p>
+        <p>If I were one of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the volunteer" data-r="the volunteers" data-hint-en="Look at &#x27;volunteer&#x27;. What should it be?" data-hint-yue="睇下「volunteer」，諗下應該點改？" data-note-en="Corrected wording: &#x27;the volunteers&#x27;. Compare it with the original." data-note-yue="改正字句：「the volunteers」。同原本對比下，睇下有咩唔同。">the volunteer</span><span class="flip-popup" role="tooltip"></span></span>, I would make 3 suggestions for the homeless people.</p>
+        <p>First of all, I would build a shelter for the homeless without paying <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="large amount" data-r="a large amount" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;a large amount&#x27;. Compare it with the original." data-note-yue="改正字句：「a large amount」。同原本對比下，睇下有咩唔同。">large amount</span><span class="flip-popup" role="tooltip"></span></span> of money. Inside, there is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="free-wifi" data-r="free Wi-Fi" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;free Wi-Fi&#x27;. Compare it with the original." data-note-yue="改正字句：「free Wi-Fi」。同原本對比下，睇下有咩唔同。">free-wifi</span><span class="flip-popup" role="tooltip"></span></span>, bed, bathroom and kitchen. Therefore they can choose to stay in a comfortable shelter rather than staying on the street.</p>
+        <p>Besides, I would offer them a job to work to earn money. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="When, they" data-r="When they" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;When they&#x27;. Compare it with the original." data-note-yue="改正字句：「When they」。同原本對比下，睇下有咩唔同。">When, they</span><span class="flip-popup" role="tooltip"></span></span> get a job, they can have income so they have money to spend on their needs or wants in the daily life.</p>
+        <p>Last but not least, education is also important for children too! Therefore I would <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="hired" data-r="hire" data-hint-en="Look at &#x27;hired&#x27;. What should it be?" data-hint-yue="睇下「hired」，諗下應該點改？" data-note-en="Corrected wording: &#x27;hire&#x27;. Compare it with the original." data-note-yue="改正字句：「hire」。同原本對比下，睇下有咩唔同。">hired</span><span class="flip-popup" role="tooltip"></span></span> some teachers, provide them with books and stationery to let them learn.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Hoping them they can congulate in some universitys" data-r="I hope they can graduate from university" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;I hope they can graduate from university&#x27;. Compare it with the original." data-note-yue="改正字句：「I hope they can graduate from university」。同原本對比下，睇下有咩唔同。">Hoping them they can congulate in some universitys</span><span class="flip-popup" role="tooltip"></span></span> and have a good job in the future.</p>
+        <p>I hope these suggestions will <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="be appear" data-r="appear" data-hint-en="Look at &#x27;be&#x27;. What should it be?" data-hint-yue="睇下「be」，諗下應該點改？" data-note-en="Corrected wording: &#x27;appear&#x27;. Compare it with the original." data-note-yue="改正字句：「appear」。同原本對比下，睇下有咩唔同。">be appear</span><span class="flip-popup" role="tooltip"></span></span> in the future to help the homeless people who are in need.</p>
       </div>
     </section>
 
@@ -181,44 +226,132 @@
 
     <section class="box">
       <h2>Comments</h2>
-      <p class="prompt">The website post follows the brief: three widespread difficulties for rough sleepers, each paired with what this shelter does. Only the <strong>yellow</strong> spans in the original draft are optional edits&mdash;click or press Enter/Space to compare.</p>
+      <p class="prompt">The website post follows the brief: three widespread difficulties for rough sleepers, each paired with what this shelter does. Only the <strong>yellow</strong> spans in the original draft are optional edits&mdash;click or press Enter/Space to see a hint, then the correction and explanation.</p>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

@@ -149,6 +149,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -195,17 +240,17 @@
 
     <section class="box">
       <div class="letter">
-        <p><span class="flip" tabindex="0" role="button" data-w="As the Earth gets hotter Antarctica is going to change in ways that will affect a lot of other places too." data-r="As global warming continues, Antarctica is changing in ways that will affect the whole planet.">As the Earth gets hotter Antarctica is going to change in ways that will affect a lot of other places too.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="As the Earth gets hotter Antarctica is going to change in ways that will affect a lot of other places too." data-r="As global warming continues, Antarctica is changing in ways that will affect the whole planet." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;As global warming continues, Antarctica is changing in ways that will affect the whole planet.&#x27;. Compare it with the original." data-note-yue="改正字句：「As global warming continues, Antarctica is changing in ways that will affect the whole planet.」。同原本對比下，睇下有咩唔同。">As the Earth gets hotter Antarctica is going to change in ways that will affect a lot of other places too.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
         <p><span class="effect-label">Political Effect:</span> When the ice in Antarctica melts it will be easier for ships to travel through and we will find resources but this will also cause problems between countries that want to control the land and make decisions about it under the Antarctic Treaty.</p>
 
-        <p><span class="effect-label">Ecological Effect:</span> The ice in the ocean around Antarctica is getting smaller and this is <span class="flip" tabindex="0" role="button" data-w="hurting the homes of animals called krill, which is a big problem for all the other animals that live in the ocean like penguins and whales." data-r="damaging krill habitats in the ecosystem, which threatens penguins, whales and other ocean life.">hurting the homes of animals called krill, which is a big problem for all the other animals that live in the ocean like penguins and whales.</span></p>
+        <p><span class="effect-label">Ecological Effect:</span> The ice in the ocean around Antarctica is getting smaller and this is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="hurting the homes of animals called krill, which is a big problem for all the other animals that live in the ocean like penguins and whales." data-r="damaging krill habitats in the ecosystem, which threatens penguins, whales and other ocean life." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;damaging krill habitats in the ecosystem, which threatens penguins, whales and other ocean life.&#x27;. Compare it with the original." data-note-yue="改正字句：「damaging krill habitats in the ecosystem, which threatens penguins, whales and other ocean life.」。同原本對比下，睇下有咩唔同。">hurting the homes of animals called krill, which is a big problem for all the other animals that live in the ocean like penguins and whales.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="effect-label">Economic Effect:</span> <span class="flip" tabindex="0" role="button" data-w="Antarctica melting is causing the sea to rise." data-r="Melting ice sheets are raising sea levels.">Antarctica melting is causing the sea to rise.</span> This is a threat to cities and towns near the ocean all around the world but at the same time more people will want to visit Antarctica because the weather will be warmer and they can travel there for a longer time.</p>
+        <p><span class="effect-label">Economic Effect:</span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Antarctica melting is causing the sea to rise." data-r="Melting ice sheets are raising sea levels." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Melting ice sheets are raising sea levels.&#x27;. Compare it with the original." data-note-yue="改正字句：「Melting ice sheets are raising sea levels.」。同原本對比下，睇下有咩唔同。">Antarctica melting is causing the sea to rise.</span><span class="flip-popup" role="tooltip"></span></span> This is a threat to cities and towns near the ocean all around the world but at the same time more people will want to visit Antarctica because the weather will be warmer and they can travel there for a longer time.</p>
 
-        <p><span class="effect-label">Scientific Effect:</span> The big pieces of ice in Antarctica are melting fast and this is <span class="flip" tabindex="0" role="button" data-w="destroying old ice that had important information about the climate, which is bad for scientists who want to learn about the past." data-r="destroying ancient ice that holds vital climate data, which makes past climate research harder.">destroying old ice that had important information about the climate, which is bad for scientists who want to learn about the past.</span></p>
+        <p><span class="effect-label">Scientific Effect:</span> The big pieces of ice in Antarctica are melting fast and this is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="destroying old ice that had important information about the climate, which is bad for scientists who want to learn about the past." data-r="destroying ancient ice that holds vital climate data, which makes past climate research harder." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;destroying ancient ice that holds vital climate data, which makes past climate research harder.&#x27;. Compare it with the original." data-note-yue="改正字句：「destroying ancient ice that holds vital climate data, which makes past climate research harder.」。同原本對比下，睇下有咩唔同。">destroying old ice that had important information about the climate, which is bad for scientists who want to learn about the past.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="All these changes show that Antarctica is in trouble and it is very important, for the future of our planet, Antarctica. Antarctica plays a role in the future of the Earth." data-r="These changes show that a vulnerable Antarctica matters for the whole planet&amp;apos;s future.">All these changes show that Antarctica is in trouble and it is very important, for the future of our planet, Antarctica. Antarctica plays a role in the future of the Earth.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="All these changes show that Antarctica is in trouble and it is very important, for the future of our planet, Antarctica. Antarctica plays a role in the future of the Earth." data-r="These changes show that a vulnerable Antarctica matters for the whole planet&amp;apos;s future." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;These changes show that a vulnerable Antarctica matters for the whole planet&#x27;s future.&#x27;. Compare it with the original." data-note-yue="改正字句：「These changes show that a vulnerable Antarctica matters for the whole planet&#x27;s future.」。同原本對比下，睇下有咩唔同。">All these changes show that Antarctica is in trouble and it is very important, for the future of our planet, Antarctica. Antarctica plays a role in the future of the Earth.</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -240,41 +285,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

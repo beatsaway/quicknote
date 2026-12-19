@@ -200,6 +200,16 @@
       line-height: 1.35;
     }
     .letter h4:first-of-type { margin-top: 0.75rem; }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -210,7 +220,7 @@
       <p class="prompt">Write a short magazine-style article explaining <strong>why GTA 6 took 13 years</strong>. Give clear reasons, support them with dates and examples, and finish with your own opinion. The audience is young readers who play games.</p>
       <ul class="task-bullets">
         <li>The tone is informative and personal. A first-person timeline is welcome.</li>
-        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to flip it and read a short note.</li>
+        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to see a hint, then the correction and explanation. Click again to go back to the original.</li>
       </ul>
       <p class="stats">Draft length (student), about <strong>301 words</strong> &middot; about <strong>1,614 characters</strong> &middot; about <strong>22 sentences</strong> &middot; about <strong>6 paragraphs</strong>.</p>
       <div class="word-list">
@@ -247,24 +257,24 @@
       <div class="letter">
         <h3>Article (draft)</h3>
         <h4>Why Did GTA 6 Take 13 Years?</h4>
-        <p>When GTA 5 came out in 2013, I was not even born yet. I was born in 2016, so GTA 5 was already three years old when I arrived. Now I am <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="10," data-r="ten," data-note-en="Spell out small numbers in running text: ten." data-note-yue="正文細數字用英文拼出：ten。">10,</span><span class="flip-popup" role="tooltip"></span></span> and GTA 6 has finally come out. So why did fans have to wait <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="13 years" data-r="thirteen years" data-note-en="For consistency, spell out thirteen in the opening question. The title keeps numerals." data-note-yue="開場問題統一拼出 thirteen，標題保留數字。">13 years</span><span class="flip-popup" role="tooltip"></span></span>?</p>
+        <p>When GTA 5 came out in 2013, I was not even born yet. I was born in 2016, so GTA 5 was already three years old when I arrived. Now I am <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="10," data-r="ten," data-note-en="Spell out small numbers in running text: ten." data-note-yue="正文細數字用英文拼出：ten。" data-hint-en="Look at &#x27;10&#x27;. What should it be?" data-hint-yue="睇下「10」，諗下應該點改？">10,</span><span class="flip-popup" role="tooltip"></span></span> and GTA 6 has finally come out. So why did fans have to wait <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="13 years" data-r="thirteen years" data-note-en="For consistency, spell out thirteen in the opening question. The title keeps numerals." data-note-yue="開場問題統一拼出 thirteen，標題保留數字。" data-hint-en="Look at &#x27;13&#x27;. What should it be?" data-hint-yue="睇下「13」，諗下應該點改？">13 years</span><span class="flip-popup" role="tooltip"></span></span>?</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="First, Rockstar was busy with other things." data-r="First, Rockstar was busy with other games." data-note-en="things is vague. other games names the real reason." data-note-yue="things 太模糊，用 other games 講清楚係其他遊戲。">First, Rockstar was busy with other things.</span><span class="flip-popup" role="tooltip"></span></span> GTA Online became hugely popular, so the company kept updating it for years. Rockstar also made Red Dead Redemption 2, which came out in 2018, when I was only two. Reports say <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="most of the studio only moved onto GTA 6" data-r="most of the studio&#x27;s team only moved onto GTA 6" data-note-en="a studio is a company, not the people. the studio&#x27;s team is the people who moved." data-note-yue="studio 係公司，唔係人。用 the studio&#x27;s team 指班員工。">most of the studio only moved onto GTA 6</span><span class="flip-popup" role="tooltip"></span></span> after that game was finished.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="First, Rockstar was busy with other things." data-r="First, Rockstar was busy with other games." data-note-en="things is vague. other games names the real reason." data-note-yue="things 太模糊，用 other games 講清楚係其他遊戲。" data-hint-en="Look at &#x27;things&#x27;. What should it be?" data-hint-yue="睇下「things」，諗下應該點改？">First, Rockstar was busy with other things.</span><span class="flip-popup" role="tooltip"></span></span> GTA Online became hugely popular, so the company kept updating it for years. Rockstar also made Red Dead Redemption 2, which came out in 2018, when I was only two. Reports say <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="most of the studio only moved onto GTA 6" data-r="most of the studio&#x27;s team only moved onto GTA 6" data-note-en="a studio is a company, not the people. the studio&#x27;s team is the people who moved." data-note-yue="studio 係公司，唔係人。用 the studio&#x27;s team 指班員工。" data-hint-en="Look at &#x27;studio&#x27;. What should it be?" data-hint-yue="睇下「studio」，諗下應該點改？">most of the studio only moved onto GTA 6</span><span class="flip-popup" role="tooltip"></span></span> after that game was finished.</p>
 
-        <p>Second, GTA 6 was delayed twice. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It was first planned for 2025, then May 2026, and finally November 19, 2026." data-r="Its release was first planned for 2025, then pushed to May 2026, and finally to November 19, 2026." data-note-en="It is unclear what was planned and the dates do not run in parallel. pushed to ... and finally to ... fixes both." data-note-yue="It 指代唔清，日期亦唔並列。用 pushed to ... and finally to ... 順啲。">It was first planned for 2025, then May 2026, and finally November 19, 2026.</span><span class="flip-popup" role="tooltip"></span></span> Rockstar said the team needed more time to polish the game and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="reach the quality players expect" data-r="meet the quality players expect" data-note-en="You meet a standard or quality, you do not reach it." data-note-yue="quality 要配 meet，唔係 reach。">reach the quality players expect</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>Second, GTA 6 was delayed twice. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It was first planned for 2025, then May 2026, and finally November 19, 2026." data-r="Its release was first planned for 2025, then pushed to May 2026, and finally to November 19, 2026." data-note-en="It is unclear what was planned and the dates do not run in parallel. pushed to ... and finally to ... fixes both." data-note-yue="It 指代唔清，日期亦唔並列。用 pushed to ... and finally to ... 順啲。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">It was first planned for 2025, then May 2026, and finally November 19, 2026.</span><span class="flip-popup" role="tooltip"></span></span> Rockstar said the team needed more time to polish the game and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="reach the quality players expect" data-r="meet the quality players expect" data-note-en="You meet a standard or quality, you do not reach it." data-note-yue="quality 要配 meet，唔係 reach。" data-hint-en="Look at &#x27;reach&#x27;. What should it be?" data-hint-yue="睇下「reach」，諗下應該點改？">reach the quality players expect</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Take-Two CEO Strauss Zelnick" data-r="Take-Two&#x27;s CEO, Strauss Zelnick," data-note-en="Possessive Take-Two&#x27;s, and two commas around the name." data-note-yue="Take-Two 要用所有格 &#x27;s，名字前後加逗號。">Take-Two CEO Strauss Zelnick</span><span class="flip-popup" role="tooltip"></span></span> gave a similar explanation. He said Rockstar tries to do something that has never been done before, and that takes a long time. In other words, they did not want to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="make just a slightly better GTA 5" data-r="make just a slightly better version of GTA 5" data-note-en="You make a version of a game, not make a GTA 5." data-note-yue="係做一個 version of GTA 5，唔係 make a GTA 5。">make just a slightly better GTA 5</span><span class="flip-popup" role="tooltip"></span></span>. They wanted a much bigger and more realistic world.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Take-Two CEO Strauss Zelnick" data-r="Take-Two&#x27;s CEO, Strauss Zelnick," data-note-en="Possessive Take-Two&#x27;s, and two commas around the name." data-note-yue="Take-Two 要用所有格 &#x27;s，名字前後加逗號。" data-hint-en="Look at &#x27;Two&#x27;. What should it be?" data-hint-yue="睇下「Two」，諗下應該點改？">Take-Two CEO Strauss Zelnick</span><span class="flip-popup" role="tooltip"></span></span> gave a similar explanation. He said Rockstar tries to do something that has never been done before, and that takes a long time. In other words, they did not want to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="make just a slightly better GTA 5" data-r="make just a slightly better version of GTA 5" data-note-en="You make a version of a game, not make a GTA 5." data-note-yue="係做一個 version of GTA 5，唔係 make a GTA 5。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">make just a slightly better GTA 5</span><span class="flip-popup" role="tooltip"></span></span>. They wanted a much bigger and more realistic world.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Gaming also changed a lot during the wait." data-r="Gaming changed a lot during the wait." data-note-en="also is not needed here. The paragraph already makes the contrast with 2013." data-note-yue="呢度唔使 also，段落已經對比 2013 年。">Gaming also changed a lot during the wait.</span><span class="flip-popup" role="tooltip"></span></span> In 2013, most people played on PS3 and Xbox 360. Since then, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="we have had the PS4, PS5" data-r="we have seen the PS4 and PS5" data-note-en="we have seen reads better for consoles arriving. Add and before the last item in the list." data-note-yue="用 we have seen 講新主機出現更順。清單最後一項前加 and。">we have had the PS4, PS5</span><span class="flip-popup" role="tooltip"></span></span>, better graphics, live-service games, battle royale games like Fortnite, and gaming videos on YouTube and TikTok. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="A game made today has to look amazing and work smoothly online" data-r="A game released today has to look amazing and run smoothly online" data-note-en="released today matches today, and games run smoothly, they do not work smoothly." data-note-yue="用 released today 配 today，遊戲係 run smoothly，唔係 work smoothly。">A game made today has to look amazing and work smoothly online</span><span class="flip-popup" role="tooltip"></span></span>, or players will complain immediately.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Gaming also changed a lot during the wait." data-r="Gaming changed a lot during the wait." data-note-en="also is not needed here. The paragraph already makes the contrast with 2013." data-note-yue="呢度唔使 also，段落已經對比 2013 年。" data-hint-en="Look at &#x27;also&#x27;. What should it be?" data-hint-yue="睇下「also」，諗下應該點改？">Gaming also changed a lot during the wait.</span><span class="flip-popup" role="tooltip"></span></span> In 2013, most people played on PS3 and Xbox 360. Since then, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="we have had the PS4, PS5" data-r="we have seen the PS4 and PS5" data-note-en="we have seen reads better for consoles arriving. Add and before the last item in the list." data-note-yue="用 we have seen 講新主機出現更順。清單最後一項前加 and。" data-hint-en="Look at &#x27;had&#x27;. What should it be?" data-hint-yue="睇下「had」，諗下應該點改？">we have had the PS4, PS5</span><span class="flip-popup" role="tooltip"></span></span>, better graphics, live-service games, battle royale games like Fortnite, and gaming videos on YouTube and TikTok. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="A game made today has to look amazing and work smoothly online" data-r="A game released today has to look amazing and run smoothly online" data-note-en="released today matches today, and games run smoothly, they do not work smoothly." data-note-yue="用 released today 配 today，遊戲係 run smoothly，唔係 work smoothly。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">A game made today has to look amazing and work smoothly online</span><span class="flip-popup" role="tooltip"></span></span>, or players will complain immediately.</p>
 
-        <p>In my opinion, the wait was frustrating, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="especially when the release date changed again" data-r="especially when the release date was pushed back again" data-note-en="A release date does not change by itself. was pushed back is the phrase for a delay." data-note-yue="發售日唔會自己 change。delay 用 was pushed back。">especially when the release date changed again</span><span class="flip-popup" role="tooltip"></span></span>. However, I would rather wait for a finished game than play a broken one full of bugs. Thirteen years is longer than my whole life, but if GTA 6 is truly special, maybe the wait was worth it.</p>
+        <p>In my opinion, the wait was frustrating, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="especially when the release date changed again" data-r="especially when the release date was pushed back again" data-note-en="A release date does not change by itself. was pushed back is the phrase for a delay." data-note-yue="發售日唔會自己 change。delay 用 was pushed back。" data-hint-en="Look at &#x27;changed&#x27;. What should it be?" data-hint-yue="睇下「changed」，諗下應該點改？">especially when the release date changed again</span><span class="flip-popup" role="tooltip"></span></span>. However, I would rather wait for a finished game than play a broken one full of bugs. Thirteen years is longer than my whole life, but if GTA 6 is truly special, maybe the wait was worth it.</p>
       </div>
     </section>
 
     <section class="box">
       <h2>Comments</h2>
       <p class="prompt">This reads like a real magazine explainer. The personal timeline is a strong hook and your reasons are clear and supported. Polish the word choices and sentence flow and it will sound even sharper.</p>
-      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to flip it and read the note. The rest is your draft as written.</p>
+      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to see a hint, then the correction and explanation. Click again to go back to the original. The rest is your draft as written.</p>
       <div class="comment-bilingual">
         <div class="comment-pair comment-pair-praise">
           <p class="comment-en"><span class="lang-tag">EN</span><strong>Personal hook.</strong> Starting with &ldquo;I was not even born yet&rdquo; turns a release history into your own story. Readers immediately feel how long 13 years is.</p>
@@ -294,7 +304,7 @@
     </section>
   </main>
   
-<script>
+  <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -302,37 +312,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -342,86 +336,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
+    el.setAttribute('data-state', '0');
     el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

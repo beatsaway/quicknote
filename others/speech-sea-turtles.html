@@ -192,6 +192,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -202,7 +212,7 @@
       <p class="prompt">You are giving a speech at a school assembly about <strong>endangered sea turtles</strong>. Explain the threats they face, give clear examples, and suggest what your audience can do to protect them. End with a memorable line.</p>
       <ul class="task-bullets">
         <li>The audience is a whole-school assembly. The tone is urgent but hopeful.</li>
-        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to flip it and read a short note.</li>
+        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to see a hint, then the correction and explanation. Click again to go back to the original.</li>
       </ul>
       <p class="stats">Draft length (student), about <strong>215 words</strong> &middot; about <strong>1,281 characters</strong> &middot; about <strong>17 sentences</strong> &middot; about <strong>6 paragraphs</strong>.</p>
       <div class="word-list">
@@ -240,22 +250,22 @@
         <h3>Speech to the school (draft)</h3>
         <p>Good morning, Principal, teachers and fellow students. I&rsquo;m Michelle Luk. Today I want to talk about protecting endangered sea turtles.</p>
 
-        <p>Sea turtles <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are listed in endangered species" data-r="are listed as an endangered species" data-note-en="listed as, not listed in. One species, so an endangered species." data-note-yue="用 listed as，唔係 in。一個 species，所以 an endangered species。">are listed in endangered species</span><span class="flip-popup" role="tooltip"></span></span> as they are facing <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="a lot of threats" data-r="many threats" data-note-en="a lot of is casual. many threats sounds more formal in a speech." data-note-yue="a lot of 太口語，演講用 many threats 正式啲。">a lot of threats</span><span class="flip-popup" role="tooltip"></span></span>, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="such as, light pollution, soild waste pollution and which make sea turtles hard to survive." data-r="such as light pollution and solid waste pollution, which make it hard for them to survive." data-note-en="No comma after such as. solid waste is the spelling, and which make it hard for them to survive finishes the sentence." data-note-yue="such as 後面唔加逗號。串法係 solid waste，用 which make it hard for them to survive 收尾。">such as, light pollution, soild waste pollution and which make sea turtles hard to survive.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>Sea turtles <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="are listed in endangered species" data-r="are listed as an endangered species" data-note-en="listed as, not listed in. One species, so an endangered species." data-note-yue="用 listed as，唔係 in。一個 species，所以 an endangered species。" data-hint-en="Look at &#x27;in&#x27;. What should it be?" data-hint-yue="睇下「in」，諗下應該點改？">are listed in endangered species</span><span class="flip-popup" role="tooltip"></span></span> as they are facing <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="a lot of threats" data-r="many threats" data-note-en="a lot of is casual. many threats sounds more formal in a speech." data-note-yue="a lot of 太口語，演講用 many threats 正式啲。" data-hint-en="Look at &#x27;a&#x27;, &#x27;lot&#x27;, &#x27;of&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;lot&#x27;, &#x27;of&#x27;，諗下應該點改？">a lot of threats</span><span class="flip-popup" role="tooltip"></span></span>, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="such as, light pollution, soild waste pollution and which make sea turtles hard to survive." data-r="such as light pollution and solid waste pollution, which make it hard for them to survive." data-note-en="No comma after such as. solid waste is the spelling, and which make it hard for them to survive finishes the sentence." data-note-yue="such as 後面唔加逗號。串法係 solid waste，用 which make it hard for them to survive 收尾。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">such as, light pollution, soild waste pollution and which make sea turtles hard to survive.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="First threat that sea turtles are facing light pollution." data-r="The first threat sea turtles face is light pollution." data-note-en="The sentence needs a main verb. Use The first threat sea turtles face is ..." data-note-yue="句子要有主要動詞。用 The first threat sea turtles face is ...">First threat that sea turtles are facing light pollution.</span><span class="flip-popup" role="tooltip"></span></span> Sea turtles <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="need find a dark and quiet places" data-r="need to find dark, quiet places" data-note-en="need to find. a dark and quiet places mixes singular and plural, so dark, quiet places." data-note-yue="用 need to find。a ... places 單複數唔夾，改成 dark, quiet places。">need find a dark and quiet places</span><span class="flip-popup" role="tooltip"></span></span> to lay eggs. However, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="neon light often disturb them which mother turtles feel threatened." data-r="neon lights often disturb them, making mother turtles feel threatened." data-note-en="neon lights is plural. which mother turtles feel threatened is not a clause; making ... feel threatened joins it." data-note-yue="neon lights 用複數。which mother turtles feel threatened 唔係子句，用 making ... feel threatened 連埋。">neon light often disturb them which mother turtles feel threatened.</span><span class="flip-popup" role="tooltip"></span></span> Sometimes they are forced to lay eggs in unsuitable spots<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w=". for example," data-r=", for example," data-note-en="Keep for example inside the sentence with commas." data-note-yue="for example 用逗號連住同一句。">. for example,</span><span class="flip-popup" role="tooltip"></span></span> too close to the water where the eggs get washed away by the tide<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w=", which will reduce hatching rates so their numbers will decrease." data-r=". This reduces hatching rates, so their numbers fall." data-note-en="Start a new sentence at This. will decrease becomes fall, which is more natural for numbers." data-note-yue="用 This 開新句。will decrease 改成 fall，講數字更自然。">, which will reduce hatching rates so their numbers will decrease.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="First threat that sea turtles are facing light pollution." data-r="The first threat sea turtles face is light pollution." data-note-en="The sentence needs a main verb. Use The first threat sea turtles face is ..." data-note-yue="句子要有主要動詞。用 The first threat sea turtles face is ..." data-hint-en="Look at &#x27;that&#x27;, &#x27;are&#x27;, &#x27;facing&#x27;. What should they be?" data-hint-yue="睇下 &#x27;that&#x27;, &#x27;are&#x27;, &#x27;facing&#x27;，諗下應該點改？">First threat that sea turtles are facing light pollution.</span><span class="flip-popup" role="tooltip"></span></span> Sea turtles <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="need find a dark and quiet places" data-r="need to find dark, quiet places" data-note-en="need to find. a dark and quiet places mixes singular and plural, so dark, quiet places." data-note-yue="用 need to find。a ... places 單複數唔夾，改成 dark, quiet places。" data-hint-en="Look at &#x27;a&#x27;, &#x27;and&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;and&#x27;，諗下應該點改？">need find a dark and quiet places</span><span class="flip-popup" role="tooltip"></span></span> to lay eggs. However, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="neon light often disturb them which mother turtles feel threatened." data-r="neon lights often disturb them, making mother turtles feel threatened." data-note-en="neon lights is plural. which mother turtles feel threatened is not a clause; making ... feel threatened joins it." data-note-yue="neon lights 用複數。which mother turtles feel threatened 唔係子句，用 making ... feel threatened 連埋。" data-hint-en="Look at &#x27;light&#x27;, &#x27;which&#x27;. What should they be?" data-hint-yue="睇下 &#x27;light&#x27;, &#x27;which&#x27;，諗下應該點改？">neon light often disturb them which mother turtles feel threatened.</span><span class="flip-popup" role="tooltip"></span></span> Sometimes they are forced to lay eggs in unsuitable spots<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w=". for example," data-r=", for example," data-note-en="Keep for example inside the sentence with commas." data-note-yue="for example 用逗號連住同一句。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">. for example,</span><span class="flip-popup" role="tooltip"></span></span> too close to the water where the eggs get washed away by the tide<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w=", which will reduce hatching rates so their numbers will decrease." data-r=". This reduces hatching rates, so their numbers fall." data-note-en="Start a new sentence at This. will decrease becomes fall, which is more natural for numbers." data-note-yue="用 This 開新句。will decrease 改成 fall，講數字更自然。" data-hint-en="Look at &#x27;which&#x27;, &#x27;will&#x27;, &#x27;reduce&#x27;, &#x27;decrease&#x27;. What should they be?" data-hint-yue="睇下 &#x27;which&#x27;, &#x27;will&#x27;, &#x27;reduce&#x27;, &#x27;decrease&#x27;，諗下應該點改？">, which will reduce hatching rates so their numbers will decrease.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Second threat is soild pollution." data-r="The second threat is solid waste pollution." data-note-en="Use The second threat is ... and the spelling solid, not soild." data-note-yue="用 The second threat is ...，串法係 solid，唔係 soild。">Second threat is soild pollution.</span><span class="flip-popup" role="tooltip"></span></span> Sea turtles <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="like to eat jellyfishes but" data-r="like to eat jellyfish, but" data-note-en="jellyfish is the same in the singular and plural. Add a comma before but." data-note-yue="jellyfish 複數不變。but 前面加逗號。">like to eat jellyfishes but</span><span class="flip-popup" role="tooltip"></span></span> plastic bags <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="look simliar to jellyfishes so they will" data-r="look similar to jellyfish, so they will" data-note-en="similar is the spelling, jellyfish is the same in the plural, and so needs a comma before it." data-note-yue="串法係 similar，jellyfish 已經係複數，so 前面加逗號。">look simliar to jellyfishes so they will</span><span class="flip-popup" role="tooltip"></span></span> accidentally <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="swallow them which are hard to digest for them and they will create" data-r="swallow them. Plastic is hard for them to digest and creates" data-note-en="which are hard to digest for them mixes two ideas. Start a new sentence with Plastic." data-note-yue="which are hard to digest for them 兩句夾埋，用 Plastic 開新句。">swallow them which are hard to digest for them and they will create</span><span class="flip-popup" role="tooltip"></span></span> a &lsquo;false sense of fullness&rsquo;. This causes them to stop eating and eventually <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="stave to death" data-r="starve to death" data-note-en="starve, not stave." data-note-yue="串法係 starve，唔係 stave。">stave to death</span><span class="flip-popup" role="tooltip"></span></span> or die from injuries.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Second threat is soild pollution." data-r="The second threat is solid waste pollution." data-note-en="Use The second threat is ... and the spelling solid, not soild." data-note-yue="用 The second threat is ...，串法係 solid，唔係 soild。" data-hint-en="Look at &#x27;soild&#x27;. What should it be?" data-hint-yue="睇下「soild」，諗下應該點改？">Second threat is soild pollution.</span><span class="flip-popup" role="tooltip"></span></span> Sea turtles <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="like to eat jellyfishes but" data-r="like to eat jellyfish, but" data-note-en="jellyfish is the same in the singular and plural. Add a comma before but." data-note-yue="jellyfish 複數不變。but 前面加逗號。" data-hint-en="Look at &#x27;jellyfishes&#x27;. What should it be?" data-hint-yue="睇下「jellyfishes」，諗下應該點改？">like to eat jellyfishes but</span><span class="flip-popup" role="tooltip"></span></span> plastic bags <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="look simliar to jellyfishes so they will" data-r="look similar to jellyfish, so they will" data-note-en="similar is the spelling, jellyfish is the same in the plural, and so needs a comma before it." data-note-yue="串法係 similar，jellyfish 已經係複數，so 前面加逗號。" data-hint-en="Look at &#x27;simliar&#x27;, &#x27;jellyfishes&#x27;. What should they be?" data-hint-yue="睇下 &#x27;simliar&#x27;, &#x27;jellyfishes&#x27;，諗下應該點改？">look simliar to jellyfishes so they will</span><span class="flip-popup" role="tooltip"></span></span> accidentally <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="swallow them which are hard to digest for them and they will create" data-r="swallow them. Plastic is hard for them to digest and creates" data-note-en="which are hard to digest for them mixes two ideas. Start a new sentence with Plastic." data-note-yue="which are hard to digest for them 兩句夾埋，用 Plastic 開新句。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">swallow them which are hard to digest for them and they will create</span><span class="flip-popup" role="tooltip"></span></span> a &lsquo;false sense of fullness&rsquo;. This causes them to stop eating and eventually <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="stave to death" data-r="starve to death" data-note-en="starve, not stave." data-note-yue="串法係 starve，唔係 stave。" data-hint-en="Look at &#x27;stave&#x27;. What should it be?" data-hint-yue="睇下「stave」，諗下應該點改？">stave to death</span><span class="flip-popup" role="tooltip"></span></span> or die from injuries.</p>
 
-        <p>To protect sea turtles, we must reduce ocean plastic, minimize <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="costial" data-r="coastal" data-note-en="The word is coastal." data-note-yue="串法係 coastal。">costial</span><span class="flip-popup" role="tooltip"></span></span> light pollution and safeguard their nesting beaches.</p>
+        <p>To protect sea turtles, we must reduce ocean plastic, minimize <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="costial" data-r="coastal" data-note-en="The word is coastal." data-note-yue="串法係 coastal。" data-hint-en="Look at &#x27;costial&#x27;. What should it be?" data-hint-yue="睇下「costial」，諗下應該點改？">costial</span><span class="flip-popup" role="tooltip"></span></span> light pollution and safeguard their nesting beaches.</p>
 
-        <p>&lsquo;Save Our Seas, Save Sea Turtles&rsquo;. If you have further questions, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="feel free to find me" data-r="feel free to come and find me" data-note-en="come and find me needs the verb come, and it sounds friendlier." data-note-yue="come and find me 要加動詞 come，聽落親切啲。">feel free to find me</span><span class="flip-popup" role="tooltip"></span></span>. Act now before it&rsquo;s too late. Thank you!</p>
+        <p>&lsquo;Save Our Seas, Save Sea Turtles&rsquo;. If you have further questions, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="feel free to find me" data-r="feel free to come and find me" data-note-en="come and find me needs the verb come, and it sounds friendlier." data-note-yue="come and find me 要加動詞 come，聽落親切啲。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">feel free to find me</span><span class="flip-popup" role="tooltip"></span></span>. Act now before it&rsquo;s too late. Thank you!</p>
       </div>
     </section>
 
     <section class="box">
       <h2>Comments</h2>
       <p class="prompt">This speech has a clear job: name the threats, show what they do, and ask for action. The tide and jellyfish examples do that well. Fix the fragments and spelling, smooth the punctuation, and the speech will sound confident.</p>
-      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to flip it and read the note. The rest is your draft as written.</p>
+      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to see a hint, then the correction and explanation. Click again to go back to the original. The rest is your draft as written.</p>
       <div class="comment-bilingual">
         <div class="comment-pair comment-pair-praise">
           <p class="comment-en"><span class="lang-tag">EN</span><strong>Clear structure.</strong> Two threats, three solutions and a slogan. Your audience can follow the argument from start to finish.</p>
@@ -285,7 +295,7 @@
     </section>
   </main>
   
-<script>
+  <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -293,37 +303,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -333,86 +327,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
+    el.setAttribute('data-state', '0');
     el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

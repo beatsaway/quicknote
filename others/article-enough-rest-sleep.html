@@ -163,6 +163,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -216,19 +261,19 @@
       <div class="letter">
         <h3>The importance of having enough rest</h3>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="In these few days, many students in the school are always sleepy in lessons." data-r="Recently, many students at our school have been sleepy in lessons.">In these few days, many students in the school are always sleepy in lessons.</span> How can we improve this situation? Let&rsquo;s explore together.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="In these few days, many students in the school are always sleepy in lessons." data-r="Recently, many students at our school have been sleepy in lessons." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Recently, many students at our school have been sleepy in lessons.&#x27;. Compare it with the original." data-note-yue="改正字句：「Recently, many students at our school have been sleepy in lessons.」。同原本對比下，睇下有咩唔同。">In these few days, many students in the school are always sleepy in lessons.</span><span class="flip-popup" role="tooltip"></span></span> How can we improve this situation? Let&rsquo;s explore together.</p>
 
-        <p>First of all, getting enough rest can help you <span class="flip" tabindex="0" role="button" data-w="stay more focus in the next day." data-r="stay more focused the next day.">stay more focus in the next day.</span> You will pay more attention during the lessons. Therefore you won&rsquo;t find it difficult to complete the exams, tests and quizzes.</p>
+        <p>First of all, getting enough rest can help you <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="stay more focus in the next day." data-r="stay more focused the next day." data-hint-en="Look at &#x27;focus&#x27;, &#x27;in&#x27;. What should they be?" data-hint-yue="睇下 &#x27;focus&#x27;, &#x27;in&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;stay more focused the next day.&#x27;. Compare it with the original." data-note-yue="改正字句：「stay more focused the next day.」。同原本對比下，睇下有咩唔同。">stay more focus in the next day.</span><span class="flip-popup" role="tooltip"></span></span> You will pay more attention during the lessons. Therefore you won&rsquo;t find it difficult to complete the exams, tests and quizzes.</p>
 
-        <p>Besides, getting enough sleep can also maintain your health. <span class="flip" tabindex="0" role="button" data-w="Staying up late will be more easy to catch a cold and lower your immunity." data-r="Staying up late makes it easier to catch a cold and weakens your immunity.">Staying up late will be more easy to catch a cold and lower your immunity.</span> <span class="flip" tabindex="0" role="button" data-w="Therefore it&amp;apos;s important to not staying up late." data-r="Therefore, it is important not to stay up late.">Therefore it&apos;s important to not staying up late.</span></p>
+        <p>Besides, getting enough sleep can also maintain your health. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Staying up late will be more easy to catch a cold and lower your immunity." data-r="Staying up late makes it easier to catch a cold and weakens your immunity." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Staying up late makes it easier to catch a cold and weakens your immunity.&#x27;. Compare it with the original." data-note-yue="改正字句：「Staying up late makes it easier to catch a cold and weakens your immunity.」。同原本對比下，睇下有咩唔同。">Staying up late will be more easy to catch a cold and lower your immunity.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Therefore it&amp;apos;s important to not staying up late." data-r="Therefore, it is important not to stay up late." data-hint-en="Look at &#x27;it&#x27;s&#x27;, &#x27;staying&#x27;. What should they be?" data-hint-yue="睇下 &#x27;it&#x27;s&#x27;, &#x27;staying&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;Therefore, it is important not to stay up late.&#x27;. Compare it with the original." data-note-yue="改正字句：「Therefore, it is important not to stay up late.」。同原本對比下，睇下有咩唔同。">Therefore it&apos;s important to not staying up late.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="After we explore the importance of having enough rest. Let&amp;apos;s find out how can we get rid of these problem." data-r="Now that we have looked at why rest matters, let&amp;apos;s find out how we can solve this problem.">After we explore the importance of having enough rest. Let&apos;s find out how can we get rid of these problem.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="After we explore the importance of having enough rest. Let&amp;apos;s find out how can we get rid of these problem." data-r="Now that we have looked at why rest matters, let&amp;apos;s find out how we can solve this problem." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Now that we have looked at why rest matters, let&#x27;s find out how we can solve this problem.&#x27;. Compare it with the original." data-note-yue="改正字句：「Now that we have looked at why rest matters, let&#x27;s find out how we can solve this problem.」。同原本對比下，睇下有咩唔同。">After we explore the importance of having enough rest. Let&apos;s find out how can we get rid of these problem.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>One way to improve is to not drink coffee before you sleep. This is because <span class="flip" tabindex="0" role="button" data-w="there are some cocaine in coffee which makes you felt excited and can&amp;apos;t sleep easily." data-r="coffee contains caffeine, which makes you feel excited and stops you from falling asleep easily.">there are some cocaine in coffee which makes you felt excited and can&apos;t sleep easily.</span> To fall asleep easily, you can drink a cup of warm water or milk to help you. This way, you can improve your sleeping habits.</p>
+        <p>One way to improve is to not drink coffee before you sleep. This is because <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there are some cocaine in coffee which makes you felt excited and can&amp;apos;t sleep easily." data-r="coffee contains caffeine, which makes you feel excited and stops you from falling asleep easily." data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。" data-note-en="Corrected wording: &#x27;coffee contains caffeine, which makes you feel excited and stops you from falling asleep easily.&#x27;. Compare it with the original." data-note-yue="改正字句：「coffee contains caffeine, which makes you feel excited and stops you from falling asleep easily.」。同原本對比下，睇下有咩唔同。">there are some cocaine in coffee which makes you felt excited and can&apos;t sleep easily.</span><span class="flip-popup" role="tooltip"></span></span> To fall asleep easily, you can drink a cup of warm water or milk to help you. This way, you can improve your sleeping habits.</p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="Another suggestions is to not using phone or eletrical devices before you sleep." data-r="Another suggestion is to avoid using phones or electronic devices before bed.">Another suggestions is to not using phone or eletrical devices before you sleep.</span> It&rsquo;s because <span class="flip" tabindex="0" role="button" data-w="phone will have blu-ray which you can&amp;apos;t have a good sleep quality." data-r="phones give off blue light, which reduces your sleep quality.">phone will have blu-ray which you can&apos;t have a good sleep quality.</span> To have a better sleeping quality, I suggest you can <span class="flip" tabindex="0" role="button" data-w="put away phone and turn it into &amp;quot;Don&amp;apos;t disturb&amp;quot; mode" data-r="put away your phone and turn on Do Not Disturb mode">put away phone and turn it into &quot;Don&apos;t disturb&quot; mode</span> before you sleep so it can help you get rid of it.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Another suggestions is to not using phone or eletrical devices before you sleep." data-r="Another suggestion is to avoid using phones or electronic devices before bed." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Another suggestion is to avoid using phones or electronic devices before bed.&#x27;. Compare it with the original." data-note-yue="改正字句：「Another suggestion is to avoid using phones or electronic devices before bed.」。同原本對比下，睇下有咩唔同。">Another suggestions is to not using phone or eletrical devices before you sleep.</span><span class="flip-popup" role="tooltip"></span></span> It&rsquo;s because <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="phone will have blu-ray which you can&amp;apos;t have a good sleep quality." data-r="phones give off blue light, which reduces your sleep quality." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;phones give off blue light, which reduces your sleep quality.&#x27;. Compare it with the original." data-note-yue="改正字句：「phones give off blue light, which reduces your sleep quality.」。同原本對比下，睇下有咩唔同。">phone will have blu-ray which you can&apos;t have a good sleep quality.</span><span class="flip-popup" role="tooltip"></span></span> To have a better sleeping quality, I suggest you can <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="put away phone and turn it into &amp;quot;Don&amp;apos;t disturb&amp;quot; mode" data-r="put away your phone and turn on Do Not Disturb mode" data-hint-en="Look at &#x27;it&#x27;, &#x27;into&#x27;, &#x27;Don&#x27;t&#x27;. What should they be?" data-hint-yue="睇下 &#x27;it&#x27;, &#x27;into&#x27;, &#x27;Don&#x27;t&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;put away your phone and turn on Do Not Disturb mode&#x27;. Compare it with the original." data-note-yue="改正字句：「put away your phone and turn on Do Not Disturb mode」。同原本對比下，睇下有咩唔同。">put away phone and turn it into &quot;Don&apos;t disturb&quot; mode</span><span class="flip-popup" role="tooltip"></span></span> before you sleep so it can help you get rid of it.</p>
 
-        <p>It&rsquo;s important to have enough rest. Let&rsquo;s get started today to help you <span class="flip" tabindex="0" role="button" data-w="reduce your sleepy to have better sleep quality and rest!" data-r="feel less sleepy and build better sleep habits!">reduce your sleepy to have better sleep quality and rest!</span></p>
+        <p>It&rsquo;s important to have enough rest. Let&rsquo;s get started today to help you <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="reduce your sleepy to have better sleep quality and rest!" data-r="feel less sleepy and build better sleep habits!" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;feel less sleepy and build better sleep habits!&#x27;. Compare it with the original." data-note-yue="改正字句：「feel less sleepy and build better sleep habits!」。同原本對比下，睇下有咩唔同。">reduce your sleepy to have better sleep quality and rest!</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -263,41 +308,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

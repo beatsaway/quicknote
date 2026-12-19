@@ -182,6 +182,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -196,7 +206,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria:</strong> answer both questions; three pieces of evidence with examples (myth or science); end with <em>In conclusion</em> or <em>In summary</em>.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time. Click the comment box, elsewhere, or green again to hide it. Click green with comment open to go back to yellow.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -233,17 +243,17 @@
       <div class="letter">
         <h3>Was there ever a global flood?</h3>
 
-        <p>There are stories about a flood in almost every old culture. The Greeks talk about Zeus sinking Atlantis, the Bible talks about <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Noahs Ark" data-r="Noah&amp;apos;s Ark" data-note-en="Use the possessive: Noah&apos;s Ark." data-note-yue="所有格：Noah&apos;s Ark。">Noahs Ark</span><span class="flip-popup" role="tooltip"></span></span> and the Chinese have legends about a war between the gods Gong Gong and N&uuml;wa that flooded the earth. Did a big flood really happen all over the world and was it because the gods were angry?</p>
+        <p>There are stories about a flood in almost every old culture. The Greeks talk about Zeus sinking Atlantis, the Bible talks about <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Noahs Ark" data-r="Noah&amp;apos;s Ark" data-note-en="Use the possessive: Noah&apos;s Ark." data-note-yue="所有格：Noah&apos;s Ark。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">Noahs Ark</span><span class="flip-popup" role="tooltip"></span></span> and the Chinese have legends about a war between the gods Gong Gong and N&uuml;wa that flooded the earth. Did a big flood really happen all over the world and was it because the gods were angry?</p>
 
-        <p>No. The history of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the earth" data-r="the Earth" data-note-en="Capital Earth when you mean the planet." data-note-yue="指星球時用大階 Earth。">the earth</span><span class="flip-popup" role="tooltip"></span></span> shows us that there was not one flood that covered the whole planet at the same time. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="It was not a punishment from God." data-r="It was not divine punishment." data-note-en="Divine matches the task word bank." data-note-yue="divine 啱字庫。">It was not a punishment from God.</span><span class="flip-popup" role="tooltip"></span></span> The stories below are real stories of natural disasters from around the world that happened a long time ago. Here are <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="3 things" data-r="three pieces of evidence" data-note-en="three pieces of evidence matches the success criteria." data-note-yue="three pieces of evidence 啱成功準則。">3 things</span><span class="flip-popup" role="tooltip"></span></span> that help us understand what really <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="happened ." data-r="happened." data-note-en="No space before the full stop." data-note-yue="句號前唔使空格。">happened .</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>No. The history of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the earth" data-r="the Earth" data-note-en="Capital Earth when you mean the planet." data-note-yue="指星球時用大階 Earth。" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。">the earth</span><span class="flip-popup" role="tooltip"></span></span> shows us that there was not one flood that covered the whole planet at the same time. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="It was not a punishment from God." data-r="It was not divine punishment." data-note-en="Divine matches the task word bank." data-note-yue="divine 啱字庫。" data-hint-en="Look at &#x27;a&#x27;, &#x27;from&#x27;, &#x27;God&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;from&#x27;, &#x27;God&#x27;，諗下應該點改？">It was not a punishment from God.</span><span class="flip-popup" role="tooltip"></span></span> The stories below are real stories of natural disasters from around the world that happened a long time ago. Here are <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="3 things" data-r="three pieces of evidence" data-note-en="three pieces of evidence matches the success criteria." data-note-yue="three pieces of evidence 啱成功準則。" data-hint-en="Look at &#x27;3&#x27;, &#x27;things&#x27;. What should they be?" data-hint-yue="睇下 &#x27;3&#x27;, &#x27;things&#x27;，諗下應該點改？">3 things</span><span class="flip-popup" role="tooltip"></span></span> that help us understand what really <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="happened ." data-r="happened." data-note-en="No space before the full stop." data-note-yue="句號前唔使空格。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">happened .</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="The earth" data-r="First of all, the Earth" data-note-en="Start evidence 1 with First of all. Capital Earth." data-note-yue="第一點用 First of all。地球用 Earth。">The earth</span><span class="flip-popup" role="tooltip"></span></span> underwent a major change <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="some time ago when" data-r="when" data-note-en="Drop vague some time ago — the next sentence already gives the date." data-note-yue="唔使 some time ago — 下一句已有年份。">some time ago when</span><span class="flip-popup" role="tooltip"></span></span> the last Ice Age came to an end. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="A meltwater pulse called 1B" data-r="For example, Meltwater Pulse 1B" data-note-en="Capitalise the science name. Add for example to mark the evidence." data-note-yue="科學名稱要大階。加 for example 標示證據。">A meltwater pulse called 1B</span><span class="flip-popup" role="tooltip"></span></span> took place 11,500 years ago. This caused the great glaciers to collapse and the sea level to rise rapidly. It would have looked like the whole world flooding to the people living near the coast.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="The earth" data-r="First of all, the Earth" data-note-en="Start evidence 1 with First of all. Capital Earth." data-note-yue="第一點用 First of all。地球用 Earth。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">The earth</span><span class="flip-popup" role="tooltip"></span></span> underwent a major change <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="some time ago when" data-r="when" data-note-en="Drop vague some time ago — the next sentence already gives the date." data-note-yue="唔使 some time ago — 下一句已有年份。" data-hint-en="Look at &#x27;some&#x27;, &#x27;time&#x27;, &#x27;ago&#x27;. What should they be?" data-hint-yue="睇下 &#x27;some&#x27;, &#x27;time&#x27;, &#x27;ago&#x27;，諗下應該點改？">some time ago when</span><span class="flip-popup" role="tooltip"></span></span> the last Ice Age came to an end. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="A meltwater pulse called 1B" data-r="For example, Meltwater Pulse 1B" data-note-en="Capitalise the science name. Add for example to mark the evidence." data-note-yue="科學名稱要大階。加 for example 標示證據。" data-hint-en="Look at &#x27;A&#x27;, &#x27;called&#x27;. What should they be?" data-hint-yue="睇下 &#x27;A&#x27;, &#x27;called&#x27;，諗下應該點改？">A meltwater pulse called 1B</span><span class="flip-popup" role="tooltip"></span></span> took place 11,500 years ago. This caused the great glaciers to collapse and the sea level to rise rapidly. It would have looked like the whole world flooding to the people living near the coast.</p>
 
-        <p>Second, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="when we look at buildings and things we see that" data-r="archaeology shows that" data-note-en="Buildings and things is vague. Archaeology is clearer." data-note-yue="buildings and things 太籠統。用 archaeology 清楚啲。">when we look at buildings and things we see that</span><span class="flip-popup" role="tooltip"></span></span> there were big floods in the Middle East that might have inspired stories like <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Noahs Ark" data-r="Noah&amp;apos;s Ark" data-note-en="Possessive again: Noah&apos;s Ark." data-note-yue="所有格：Noah&apos;s Ark。">Noahs Ark</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Now we can see" data-r="For example, we can still see" data-note-en="For example helps the marker see your evidence." data-note-yue="加 for example 標示證據。">Now we can see</span><span class="flip-popup" role="tooltip"></span></span> thick layers of mud from the rivers in a place called Mesopotamia <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="which&amp;apos;s" data-r="which is" data-note-en="Which&apos;s is wrong — use which is." data-note-yue="which&apos;s 錯 — 用 which is。">which&apos;s</span><span class="flip-popup" role="tooltip"></span></span> now Iraq. This means that the floods of the Tigris and Euphrates rivers were very hard to predict. To the people living there<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w=" it would have looked like all the world" data-r=", it would have looked like the whole world" data-note-en="Add a comma after there. the whole world sounds more natural." data-note-yue="there 後加逗號。the whole world 自然啲。"> it would have looked like all the world</span><span class="flip-popup" role="tooltip"></span></span> was flooding, because they did not know about the rest of the world.</p>
+        <p>Second, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="when we look at buildings and things we see that" data-r="archaeology shows that" data-note-en="Buildings and things is vague. Archaeology is clearer." data-note-yue="buildings and things 太籠統。用 archaeology 清楚啲。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">when we look at buildings and things we see that</span><span class="flip-popup" role="tooltip"></span></span> there were big floods in the Middle East that might have inspired stories like <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Noahs Ark" data-r="Noah&amp;apos;s Ark" data-note-en="Possessive again: Noah&apos;s Ark." data-note-yue="所有格：Noah&apos;s Ark。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">Noahs Ark</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Now we can see" data-r="For example, we can still see" data-note-en="For example helps the marker see your evidence." data-note-yue="加 for example 標示證據。" data-hint-en="Look at &#x27;Now&#x27;. What should it be?" data-hint-yue="睇下「Now」，諗下應該點改？">Now we can see</span><span class="flip-popup" role="tooltip"></span></span> thick layers of mud from the rivers in a place called Mesopotamia <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="which&amp;apos;s" data-r="which is" data-note-en="Which&apos;s is wrong — use which is." data-note-yue="which&apos;s 錯 — 用 which is。" data-hint-en="Look at &#x27;which&#x27;s&#x27;. What should it be?" data-hint-yue="睇下「which&#x27;s」，諗下應該點改？">which&apos;s</span><span class="flip-popup" role="tooltip"></span></span> now Iraq. This means that the floods of the Tigris and Euphrates rivers were very hard to predict. To the people living there<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w=" it would have looked like all the world" data-r=", it would have looked like the whole world" data-note-en="Add a comma after there. the whole world sounds more natural." data-note-yue="there 後加逗號。the whole world 自然啲。" data-hint-en="Look at &#x27;all&#x27;. What should it be?" data-hint-yue="睇下「all」，諗下應該點改？"> it would have looked like all the world</span><span class="flip-popup" role="tooltip"></span></span> was flooding, because they did not know about the rest of the world.</p>
 
-        <p>Third, the ancient Chinese <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="stories of floods" data-r="flood legends" data-note-en="Legends fits the word bank." data-note-yue="legends 啱字庫。">stories of floods</span><span class="flip-popup" role="tooltip"></span></span> match real events in <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the history of the earth" data-r="Earth&amp;apos;s history" data-note-en="Earth&apos;s history is tighter." data-note-yue="Earth&apos;s history 更簡潔。">the history of the earth</span><span class="flip-popup" role="tooltip"></span></span>. They speak of a goddess called N&uuml;wa who repaired the sky after a flood, and of a later king called Emperor Yu who spent much time making the rivers less dangerous. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Scientists have recently discovered there was a flood" data-r="For example, scientists have found evidence of a major flood" data-note-en="For example + evidence makes the science link clearer." data-note-yue="加 for example 同 evidence，科學聯繫更清楚。">Scientists have recently discovered there was a flood</span><span class="flip-popup" role="tooltip"></span></span> on the Yellow River in China about 1920 BCE. This big event <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="is passed down" data-r="has been passed down" data-note-en="Use has been passed down for something that continues to the present." data-note-yue="用 has been passed down（到而家都仲有）。">is passed down</span><span class="flip-popup" role="tooltip"></span></span> from generation to generation. It turned into a legend about a war between the <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="gods.&rdquo;" data-r="gods." data-note-en="Drop the stray quotation mark at the end." data-note-yue="刪走句尾多餘引號。">gods.&rdquo;</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>Third, the ancient Chinese <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="stories of floods" data-r="flood legends" data-note-en="Legends fits the word bank." data-note-yue="legends 啱字庫。" data-hint-en="Look at &#x27;stories&#x27;, &#x27;of&#x27;, &#x27;floods&#x27;. What should they be?" data-hint-yue="睇下 &#x27;stories&#x27;, &#x27;of&#x27;, &#x27;floods&#x27;，諗下應該點改？">stories of floods</span><span class="flip-popup" role="tooltip"></span></span> match real events in <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the history of the earth" data-r="Earth&amp;apos;s history" data-note-en="Earth&apos;s history is tighter." data-note-yue="Earth&apos;s history 更簡潔。" data-hint-en="Look at &#x27;the&#x27;, &#x27;of&#x27;, &#x27;earth&#x27;. What should they be?" data-hint-yue="睇下 &#x27;the&#x27;, &#x27;of&#x27;, &#x27;earth&#x27;，諗下應該點改？">the history of the earth</span><span class="flip-popup" role="tooltip"></span></span>. They speak of a goddess called N&uuml;wa who repaired the sky after a flood, and of a later king called Emperor Yu who spent much time making the rivers less dangerous. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Scientists have recently discovered there was a flood" data-r="For example, scientists have found evidence of a major flood" data-note-en="For example + evidence makes the science link clearer." data-note-yue="加 for example 同 evidence，科學聯繫更清楚。" data-hint-en="Look at &#x27;recently&#x27;, &#x27;discovered&#x27;, &#x27;there&#x27;, &#x27;was&#x27;. What should they be?" data-hint-yue="睇下 &#x27;recently&#x27;, &#x27;discovered&#x27;, &#x27;there&#x27;, &#x27;was&#x27;，諗下應該點改？">Scientists have recently discovered there was a flood</span><span class="flip-popup" role="tooltip"></span></span> on the Yellow River in China about 1920 BCE. This big event <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="is passed down" data-r="has been passed down" data-note-en="Use has been passed down for something that continues to the present." data-note-yue="用 has been passed down（到而家都仲有）。" data-hint-en="Look at &#x27;is&#x27;. What should it be?" data-hint-yue="睇下「is」，諗下應該點改？">is passed down</span><span class="flip-popup" role="tooltip"></span></span> from generation to generation. It turned into a legend about a war between the <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="gods.&rdquo;" data-r="gods." data-note-en="Drop the stray quotation mark at the end." data-note-yue="刪走句尾多餘引號。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">gods.&rdquo;</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="But" data-r="In summary," data-note-en="Start with In summary for the success criteria." data-note-yue="用 In summary 達標。">But</span><span class="flip-popup" role="tooltip"></span></span> there was not <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="one flood over the whole world as a punishment from the gods" data-r="one global flood as divine punishment" data-note-en="global flood / divine match the word bank." data-note-yue="global flood／divine 啱字庫。">one flood over the whole world as a punishment from the gods</span><span class="flip-popup" role="tooltip"></span></span>, and the old stories about floods are not just made-up stories. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Finally, They" data-r="Finally, they" data-note-en="They needs a small t mid-sentence." data-note-yue="句中 They 要用細階 t。">Finally, They</span><span class="flip-popup" role="tooltip"></span></span> are memories of terrifying natural disasters such as melting ice and overflowing rivers that changed the old world and left a mark on human history that we can still see today.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="But" data-r="In summary," data-note-en="Start with In summary for the success criteria." data-note-yue="用 In summary 達標。" data-hint-en="Look at &#x27;But&#x27;. What should it be?" data-hint-yue="睇下「But」，諗下應該點改？">But</span><span class="flip-popup" role="tooltip"></span></span> there was not <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="one flood over the whole world as a punishment from the gods" data-r="one global flood as divine punishment" data-note-en="global flood / divine match the word bank." data-note-yue="global flood／divine 啱字庫。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">one flood over the whole world as a punishment from the gods</span><span class="flip-popup" role="tooltip"></span></span>, and the old stories about floods are not just made-up stories. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Finally, They" data-r="Finally, they" data-note-en="They needs a small t mid-sentence." data-note-yue="句中 They 要用細階 t。" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。">Finally, They</span><span class="flip-popup" role="tooltip"></span></span> are memories of terrifying natural disasters such as melting ice and overflowing rivers that changed the old world and left a mark on human history that we can still see today.</p>
       </div>
     </section>
 
@@ -274,7 +284,7 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -282,37 +292,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -322,85 +316,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

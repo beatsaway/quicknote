@@ -90,6 +90,51 @@
     .fb-block h3 { margin: 0 0 0.4rem; font-size: 0.9rem; color: var(--accent); }
     .fb-block ul { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; }
     .fb-block li { margin: 0.25rem 0; }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -133,13 +178,13 @@
         <p>Easter is here! School is out, and this is the perfect time to stay connected with your friends. One of the best ways to do this is Roblox. Roblox is an amazing platform to virtually hang out with your friends. Here are two top Roblox games that you can play with your friends this Easter:</p>
 
         <h3>Adopt Me!</h3>
-        <p><strong>Shared Goals:</strong> Play together and <span class="flip" tabindex="0" role="button" data-w="help each other in raising cute pets" data-r="help each other raise cute pets">help each other in raising cute pets</span>, earning Bucks by completing tasks, and exploring this <span class="flip" tabindex="0" role="button" data-w="colorful" data-r="colourful">colorful</span> world. Playing together is super fun!</p>
+        <p><strong>Shared Goals:</strong> Play together and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="help each other in raising cute pets" data-r="help each other raise cute pets" data-hint-en="Look at &#x27;in&#x27;, &#x27;raising&#x27;. What should they be?" data-hint-yue="睇下 &#x27;in&#x27;, &#x27;raising&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;help each other raise cute pets&#x27;. Compare it with the original." data-note-yue="改正字句：「help each other raise cute pets」。同原本對比下，睇下有咩唔同。">help each other in raising cute pets</span><span class="flip-popup" role="tooltip"></span></span>, earning Bucks by completing tasks, and exploring this <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="colorful" data-r="colourful" data-hint-en="Look at &#x27;colorful&#x27;. What should it be?" data-hint-yue="睇下「colorful」，諗下應該點改？" data-note-en="Corrected wording: &#x27;colourful&#x27;. Compare it with the original." data-note-yue="改正字句：「colourful」。同原本對比下，睇下有咩唔同。">colorful</span><span class="flip-popup" role="tooltip"></span></span> world. Playing together is super fun!</p>
         <p><strong>Creative Hangout:</strong> Build and decorate your dream home together. You can let your imagination run wild and create your own space to virtually hang out together!</p>
         <p><strong>Mini Games and Events:</strong> Play various mini-games like Egg Hunt and enjoy events. These mini-games and events are constantly updated with new and exciting content.</p>
 
         <h3>Brookhaven RP</h3>
-        <p><strong>Endless Roleplay:</strong> You can make up any story you want in this huge open world! You can be <span class="flip" tabindex="0" role="button" data-w="neighbors" data-r="neighbours">neighbors</span>, detectives, or explorers with your friends. The options are endless.</p>
-        <p><strong>In Interactive World,</strong> you can drive cool cars, fly helicopters, cook in houses, or visit different places like the police station or hospital. <span class="flip" tabindex="0" role="button" data-w="We can always find" data-r="You can always find">We can always find</span> something to do together.</p>
+        <p><strong>Endless Roleplay:</strong> You can make up any story you want in this huge open world! You can be <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="neighbors" data-r="neighbours" data-hint-en="Look at &#x27;neighbors&#x27;. What should it be?" data-hint-yue="睇下「neighbors」，諗下應該點改？" data-note-en="Corrected wording: &#x27;neighbours&#x27;. Compare it with the original." data-note-yue="改正字句：「neighbours」。同原本對比下，睇下有咩唔同。">neighbors</span><span class="flip-popup" role="tooltip"></span></span>, detectives, or explorers with your friends. The options are endless.</p>
+        <p><strong>In Interactive World,</strong> you can drive cool cars, fly helicopters, cook in houses, or visit different places like the police station or hospital. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="We can always find" data-r="You can always find" data-hint-en="Look at &#x27;We&#x27;. What should it be?" data-hint-yue="睇下「We」，諗下應該點改？" data-note-en="Corrected wording: &#x27;You can always find&#x27;. Compare it with the original." data-note-yue="改正字句：「You can always find」。同原本對比下，睇下有咩唔同。">We can always find</span><span class="flip-popup" role="tooltip"></span></span> something to do together.</p>
         <p><strong>Collaborative Building:</strong> Work together to build and furnish your own house plot in Brookhaven. This will help you be creative and work together with others.</p>
 
         <p>Get your friends together and play Adopt Me! or Brookhaven RP to make some great memories over Easter break!</p>
@@ -162,41 +207,129 @@ Happy Easter!
 Chris Wong</div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

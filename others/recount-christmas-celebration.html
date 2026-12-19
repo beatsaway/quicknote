@@ -200,6 +200,16 @@
       line-height: 1.35;
     }
     .letter h4:first-of-type { margin-top: 0.75rem; }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -210,7 +220,7 @@
       <p class="prompt">Write a recount of your school&rsquo;s <strong>Christmas celebration</strong> on the last day of term. Tell the events in time order, include details that bring the day to life, and end with how you felt.</p>
       <ul class="task-bullets">
         <li>The audience is classmates. The tone is personal, happy and informal but clear.</li>
-        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to flip it and read a short note.</li>
+        <li>Only the <strong>yellow</strong> word groups are suggested edits; the rest is the student&rsquo;s draft as written. Click a yellow phrase to see a hint, then the correction and explanation. Click again to go back to the original.</li>
       </ul>
       <p class="stats">Draft length (student), about <strong>218 words</strong> &middot; about <strong>1,128 characters</strong> &middot; about <strong>18 sentences</strong> &middot; about <strong>6 paragraphs</strong>.</p>
       <div class="word-list">
@@ -247,22 +257,22 @@
       <div class="letter">
         <h3>Recount (draft)</h3>
         <h4>19/12 &mdash; Christmas celebration</h4>
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Yesterday, it was our school christmas celebration" data-r="Yesterday was our school Christmas celebration" data-note-en="Yesterday was ... is a complete sentence. Christmas needs a capital C." data-note-yue="用 Yesterday was ... 做完整句子。Christmas 要大階 C。">Yesterday, it was our school christmas celebration</span><span class="flip-popup" role="tooltip"></span></span> and it was <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the last day in the school in this year" data-r="the last day of school this year" data-note-en="of school, not in the school. this year, not in this year." data-note-yue="用 the last day of school this year，唔係 in the school in this year。">the last day in the school in this year</span><span class="flip-popup" role="tooltip"></span></span>. It was an unforgettable day!</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Yesterday, it was our school christmas celebration" data-r="Yesterday was our school Christmas celebration" data-note-en="Yesterday was ... is a complete sentence. Christmas needs a capital C." data-note-yue="用 Yesterday was ... 做完整句子。Christmas 要大階 C。" data-hint-en="Look at &#x27;it&#x27;. What should it be?" data-hint-yue="睇下「it」，諗下應該點改？">Yesterday, it was our school christmas celebration</span><span class="flip-popup" role="tooltip"></span></span> and it was <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the last day in the school in this year" data-r="the last day of school this year" data-note-en="of school, not in the school. this year, not in this year." data-note-yue="用 the last day of school this year，唔係 in the school in this year。" data-hint-en="Look at &#x27;in&#x27;. What should it be?" data-hint-yue="睇下「in」，諗下應該點改？">the last day in the school in this year</span><span class="flip-popup" role="tooltip"></span></span>. It was an unforgettable day!</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="We can go to school at 9:30 a.m. but I still woke up" data-r="We could go to school at 9:30 a.m., but I still woke up" data-note-en="Past tense: could. Add a comma before but." data-note-yue="用過去式 could，but 前面加逗號。">We can go to school at 9:30 a.m. but I still woke up</span><span class="flip-popup" role="tooltip"></span></span> very early to pack the gifts for my friends. Then, I went back to school. When I arrived and stepped into the classroom, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="my friends immediately give me" data-r="my friends immediately gave me" data-note-en="Past tense: gave." data-note-yue="用過去式 gave。">my friends immediately give me</span><span class="flip-popup" role="tooltip"></span></span> a lot of gifts on my desk. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I was so surprised and moved so I also gifted them the gifts too!" data-r="I was so surprised and moved that I also gave them my gifts!" data-note-en="so ... that joins the reason and the result. gave them my gifts avoids repeating gifts twice." data-note-yue="用 so ... that 連接原因同結果。gave them my gifts 唔使重覆兩次 gifts。">I was so surprised and moved so I also gifted them the gifts too!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I hope they will like it!" data-r="I hope they will like them!" data-note-en="gifts is plural, so them." data-note-yue="gifts 係複數，所以用 them。">I hope they will like it!</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="We can go to school at 9:30 a.m. but I still woke up" data-r="We could go to school at 9:30 a.m., but I still woke up" data-note-en="Past tense: could. Add a comma before but." data-note-yue="用過去式 could，but 前面加逗號。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">We can go to school at 9:30 a.m. but I still woke up</span><span class="flip-popup" role="tooltip"></span></span> very early to pack the gifts for my friends. Then, I went back to school. When I arrived and stepped into the classroom, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="my friends immediately give me" data-r="my friends immediately gave me" data-note-en="Past tense: gave." data-note-yue="用過去式 gave。" data-hint-en="Look at &#x27;give&#x27;. What should it be?" data-hint-yue="睇下「give」，諗下應該點改？">my friends immediately give me</span><span class="flip-popup" role="tooltip"></span></span> a lot of gifts on my desk. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I was so surprised and moved so I also gifted them the gifts too!" data-r="I was so surprised and moved that I also gave them my gifts!" data-note-en="so ... that joins the reason and the result. gave them my gifts avoids repeating gifts twice." data-note-yue="用 so ... that 連接原因同結果。gave them my gifts 唔使重覆兩次 gifts。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">I was so surprised and moved so I also gifted them the gifts too!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I hope they will like it!" data-r="I hope they will like them!" data-note-en="gifts is plural, so them." data-note-yue="gifts 係複數，所以用 them。" data-hint-en="Look at &#x27;it&#x27;. What should it be?" data-hint-yue="睇下「it」，諗下應該點改？">I hope they will like it!</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>Around 11:00 a.m., my class teacher ordered KFC for us to feast on. It was really scrumptious! <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="However after the hoilday, I need to pay back $50 to the class teacher." data-r="However, after the holiday, I will need to pay the class teacher back $50." data-note-en="Comma after However. holiday is the spelling. It has not happened yet, so will need." data-note-yue="However 後面加逗號。串法係 holiday。件事未發生，用 will need。">However after the hoilday, I need to pay back $50 to the class teacher.</span><span class="flip-popup" role="tooltip"></span></span> While we were eating, my class teacher played a lot of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="christmas song," data-r="Christmas songs," data-note-en="a lot of + plural, and Christmas needs a capital C." data-note-yue="a lot of 後面用複數 songs，Christmas 要大階 C。">christmas song,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="one of my favourite song is" data-r="one of my favourite songs is" data-note-en="one of + plural: songs." data-note-yue="one of 後面用複數 songs。">one of my favourite song is</span><span class="flip-popup" role="tooltip"></span></span> &ldquo;<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Santa tell me" data-r="Santa Tell Me" data-note-en="Song titles capitalise the main words." data-note-yue="歌名主要字要大階。">Santa tell me</span><span class="flip-popup" role="tooltip"></span></span>&rdquo; by Ariana Grande.</p>
+        <p>Around 11:00 a.m., my class teacher ordered KFC for us to feast on. It was really scrumptious! <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="However after the hoilday, I need to pay back $50 to the class teacher." data-r="However, after the holiday, I will need to pay the class teacher back $50." data-note-en="Comma after However. holiday is the spelling. It has not happened yet, so will need." data-note-yue="However 後面加逗號。串法係 holiday。件事未發生，用 will need。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">However after the hoilday, I need to pay back $50 to the class teacher.</span><span class="flip-popup" role="tooltip"></span></span> While we were eating, my class teacher played a lot of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="christmas song," data-r="Christmas songs," data-note-en="a lot of + plural, and Christmas needs a capital C." data-note-yue="a lot of 後面用複數 songs，Christmas 要大階 C。" data-hint-en="Look at &#x27;song&#x27;. What should it be?" data-hint-yue="睇下「song」，諗下應該點改？">christmas song,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="one of my favourite song is" data-r="one of my favourite songs is" data-note-en="one of + plural: songs." data-note-yue="one of 後面用複數 songs。" data-hint-en="Look at &#x27;song&#x27;. What should it be?" data-hint-yue="睇下「song」，諗下應該點改？">one of my favourite song is</span><span class="flip-popup" role="tooltip"></span></span> &ldquo;<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Santa tell me" data-r="Santa Tell Me" data-note-en="Song titles capitalise the main words." data-note-yue="歌名主要字要大階。" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。">Santa tell me</span><span class="flip-popup" role="tooltip"></span></span>&rdquo; by Ariana Grande.</p>
 
-        <p>After eating, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="we started to have a lucky draw and play &#x27;Guess the leader&#x27;," data-r="we had a lucky draw and played &#x27;Guess the Leader&#x27;." data-note-en="Simple past had and played. A comma comma splice. Use a full stop, and capitalise the game title." data-note-yue="用過去式 had 同 played。唔好逗號連句，用句號；遊戲名要大階。">we started to have a lucky draw and play &#x27;Guess the leader&#x27;,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I think this year is better than last year" data-r="I think this year&#x27;s celebration was better than last year&#x27;s" data-note-en="Compare this year&#x27;s celebration with last year&#x27;s, not the whole year with last year." data-note-yue="比較今年嘅慶祝活動同舊年嘅，唔係成個年度同舊年比。">I think this year is better than last year</span><span class="flip-popup" role="tooltip"></span></span> because <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="my class teachers last year spoke a lot of things and we can&#x27;t play any games at all." data-r="our class teacher last year talked a lot, and we could not play any games at all." data-note-en="One class teacher, so singular. talk a lot, not speak a lot of things. Past tense could not." data-note-yue="一個班主任用單數。用 talk a lot，唔係 speak a lot of things。過去式用 could not。">my class teachers last year spoke a lot of things and we can&#x27;t play any games at all.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>After eating, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="we started to have a lucky draw and play &#x27;Guess the leader&#x27;," data-r="we had a lucky draw and played &#x27;Guess the Leader&#x27;." data-note-en="Simple past had and played. A comma comma splice. Use a full stop, and capitalise the game title." data-note-yue="用過去式 had 同 played。唔好逗號連句，用句號；遊戲名要大階。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">we started to have a lucky draw and play &#x27;Guess the leader&#x27;,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I think this year is better than last year" data-r="I think this year&#x27;s celebration was better than last year&#x27;s" data-note-en="Compare this year&#x27;s celebration with last year&#x27;s, not the whole year with last year." data-note-yue="比較今年嘅慶祝活動同舊年嘅，唔係成個年度同舊年比。" data-hint-en="Look at &#x27;year&#x27;, &#x27;is&#x27;. What should they be?" data-hint-yue="睇下 &#x27;year&#x27;, &#x27;is&#x27;，諗下應該點改？">I think this year is better than last year</span><span class="flip-popup" role="tooltip"></span></span> because <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="my class teachers last year spoke a lot of things and we can&#x27;t play any games at all." data-r="our class teacher last year talked a lot, and we could not play any games at all." data-note-en="One class teacher, so singular. talk a lot, not speak a lot of things. Past tense could not." data-note-yue="一個班主任用單數。用 talk a lot，唔係 speak a lot of things。過去式用 could not。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">my class teachers last year spoke a lot of things and we can&#x27;t play any games at all.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>This year, I received <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="a lot of matcha and kuromi" data-r="lots of matcha and Kuromi items," data-note-en="Kuromi is a name, so capital K. Add items so the sentence says what you received." data-note-yue="Kuromi 係名，要大階 K。加 items 講清楚收到咩。">a lot of matcha and kuromi</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="which I love them a lot!" data-r="which I love so much!" data-note-en="which already replaces them. love them is double subject." data-note-yue="which 已經代替 them，再寫 them 重覆咗。">which I love them a lot!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I really love Christmas celebration and my friends." data-r="I really love Christmas celebrations and my friends." data-note-en="celebrations is countable and plural when you mean the events in general." data-note-yue="泛指慶祝活動，celebrations 用複數。">I really love Christmas celebration and my friends.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>This year, I received <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="a lot of matcha and kuromi" data-r="lots of matcha and Kuromi items," data-note-en="Kuromi is a name, so capital K. Add items so the sentence says what you received." data-note-yue="Kuromi 係名，要大階 K。加 items 講清楚收到咩。" data-hint-en="Look at &#x27;a&#x27;, &#x27;lot&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;lot&#x27;，諗下應該點改？">a lot of matcha and kuromi</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="which I love them a lot!" data-r="which I love so much!" data-note-en="which already replaces them. love them is double subject." data-note-yue="which 已經代替 them，再寫 them 重覆咗。" data-hint-en="Look at &#x27;them&#x27;, &#x27;a&#x27;, &#x27;lot&#x27;. What should they be?" data-hint-yue="睇下 &#x27;them&#x27;, &#x27;a&#x27;, &#x27;lot&#x27;，諗下應該點改？">which I love them a lot!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I really love Christmas celebration and my friends." data-r="I really love Christmas celebrations and my friends." data-note-en="celebrations is countable and plural when you mean the events in general." data-note-yue="泛指慶祝活動，celebrations 用複數。" data-hint-en="Look at &#x27;celebration&#x27;. What should it be?" data-hint-yue="睇下「celebration」，諗下應該點改？">I really love Christmas celebration and my friends.</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
     <section class="box">
       <h2>Comments</h2>
       <p class="prompt">This is a cheerful, specific recount. You remember the little things (gifts, KFC, the song, the lucky draw) and you tell the reader how you felt. Fix the past-tense verbs and plurals and the piece will read smoothly.</p>
-      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to flip it and read the note. The rest is your draft as written.</p>
+      <p class="prompt">Yellow spans are optional <strong>upgrades</strong>. Click one to see a hint, then the correction and explanation. Click again to go back to the original. The rest is your draft as written.</p>
       <div class="comment-bilingual">
         <div class="comment-pair comment-pair-praise">
           <p class="comment-en"><span class="lang-tag">EN</span><strong>Clear timeline.</strong> Morning, 11 a.m., after eating. The reader follows your day without getting lost.</p>
@@ -292,7 +302,7 @@
     </section>
   </main>
   
-<script>
+  <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -300,37 +310,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -340,86 +334,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
+    el.setAttribute('data-state', '0');
     el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

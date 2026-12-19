@@ -148,6 +148,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -196,15 +241,15 @@
 
     <section class="box">
       <div class="letter">
-        <p><span class="flip" tabindex="0" role="button" data-w="I think gene editing shouldn&amp;apos;t be legal for professional athletes even though some people might like the point of gene editing. I will give some viewings for this topic." data-r="Gene editing for professional athletes is a hot debate. This answer will look at two advantages and two disadvantages of legalising it. Personally, I believe it should stay banned in top-level sport.">I think gene editing shouldn&apos;t be legal for professional athletes even though some people might like the point of gene editing. I will give some viewings for this topic.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I think gene editing shouldn&amp;apos;t be legal for professional athletes even though some people might like the point of gene editing. I will give some viewings for this topic." data-r="Gene editing for professional athletes is a hot debate. This answer will look at two advantages and two disadvantages of legalising it. Personally, I believe it should stay banned in top-level sport." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;Gene editing for professional athletes is a hot debate. This answer will look at two advantages and two disadvantages of legalising it. Personally, I believe it should stay banned in top-level sport.&#x27;. Compare it with the original." data-note-yue="改正字句：「Gene editing for professional athletes is a hot debate. This answer will look at two advantages and two disadvantages of legalising it. Personally, I believe it should stay banned in top-level sport.」。同原本對比下，睇下有咩唔同。">I think gene editing shouldn&apos;t be legal for professional athletes even though some people might like the point of gene editing. I will give some viewings for this topic.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="For a heading, some people think it is good because it can lower the chances of serious or even fatal injuries for athletes." data-r="One advantage is that gene editing could reduce the risk of serious injury for athletes.">For a heading, some people think it is good because it can lower the chances of serious or even fatal injuries for athletes.</span> They think they can also <span class="flip" tabindex="0" role="button" data-w="make the time standing on a stadium longer than usual people who retire at their twenties." data-r="extend athletes&amp;apos; careers beyond the age when many retire in their twenties.">make the time standing on a stadium longer than usual people who retire at their twenties.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="For a heading, some people think it is good because it can lower the chances of serious or even fatal injuries for athletes." data-r="One advantage is that gene editing could reduce the risk of serious injury for athletes." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;One advantage is that gene editing could reduce the risk of serious injury for athletes.&#x27;. Compare it with the original." data-note-yue="改正字句：「One advantage is that gene editing could reduce the risk of serious injury for athletes.」。同原本對比下，睇下有咩唔同。">For a heading, some people think it is good because it can lower the chances of serious or even fatal injuries for athletes.</span><span class="flip-popup" role="tooltip"></span></span> They think they can also <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="make the time standing on a stadium longer than usual people who retire at their twenties." data-r="extend athletes&amp;apos; careers beyond the age when many retire in their twenties." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;extend athletes&#x27; careers beyond the age when many retire in their twenties.&#x27;. Compare it with the original." data-note-yue="改正字句：「extend athletes&#x27; careers beyond the age when many retire in their twenties.」。同原本對比下，睇下有咩唔同。">make the time standing on a stadium longer than usual people who retire at their twenties.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="In other cases, other people will reject it, like me. At first, only rich people can afford for it." data-r="However, there are serious disadvantages. First, only wealthy athletes could afford gene editing.">In other cases, other people will reject it, like me. At first, only rich people can afford for it.</span> That means <span class="flip" tabindex="0" role="button" data-w="their chance of winning is higher than other people." data-r="they could gain an unfair advantage over athletes who rely on natural talent.">their chance of winning is higher than other people.</span> Also, in some worldwide competitions, like the Olympics, winners may be rewarded with money. <span class="flip" tabindex="0" role="button" data-w="I think it is almost no use if they have a lot of money." data-r="This would make competition less fair and could feel like cheating.">I think it is almost no use if they have a lot of money.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="In other cases, other people will reject it, like me. At first, only rich people can afford for it." data-r="However, there are serious disadvantages. First, only wealthy athletes could afford gene editing." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;However, there are serious disadvantages. First, only wealthy athletes could afford gene editing.&#x27;. Compare it with the original." data-note-yue="改正字句：「However, there are serious disadvantages. First, only wealthy athletes could afford gene editing.」。同原本對比下，睇下有咩唔同。">In other cases, other people will reject it, like me. At first, only rich people can afford for it.</span><span class="flip-popup" role="tooltip"></span></span> That means <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="their chance of winning is higher than other people." data-r="they could gain an unfair advantage over athletes who rely on natural talent." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;they could gain an unfair advantage over athletes who rely on natural talent.&#x27;. Compare it with the original." data-note-yue="改正字句：「they could gain an unfair advantage over athletes who rely on natural talent.」。同原本對比下，睇下有咩唔同。">their chance of winning is higher than other people.</span><span class="flip-popup" role="tooltip"></span></span> Also, in some worldwide competitions, like the Olympics, winners may be rewarded with money. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I think it is almost no use if they have a lot of money." data-r="This would make competition less fair and could feel like cheating." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;This would make competition less fair and could feel like cheating.&#x27;. Compare it with the original." data-note-yue="改正字句：「This would make competition less fair and could feel like cheating.」。同原本對比下，睇下有咩唔同。">I think it is almost no use if they have a lot of money.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="Secondly, if the Cas-9 the scientists use accidentally cut the wrong DNA, it would make him or her lose something important and make them couldn&amp;apos;t go onto the sports field anymore." data-r="Secondly, if CRISPR-Cas9 accidentally cuts the wrong DNA, an athlete could suffer serious side effects and never compete again.">Secondly, if the Cas-9 the scientists use accidentally cut the wrong DNA, it would make him or her lose something important and make them couldn&apos;t go onto the sports field anymore.</span> <span class="flip" tabindex="0" role="button" data-w="It might be doomed for the athlete in the whole lifetime." data-r="The health risks could end a career permanently.">It might be doomed for the athlete in the whole lifetime.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Secondly, if the Cas-9 the scientists use accidentally cut the wrong DNA, it would make him or her lose something important and make them couldn&amp;apos;t go onto the sports field anymore." data-r="Secondly, if CRISPR-Cas9 accidentally cuts the wrong DNA, an athlete could suffer serious side effects and never compete again." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Secondly, if CRISPR-Cas9 accidentally cuts the wrong DNA, an athlete could suffer serious side effects and never compete again.&#x27;. Compare it with the original." data-note-yue="改正字句：「Secondly, if CRISPR-Cas9 accidentally cuts the wrong DNA, an athlete could suffer serious side effects and never compete again.」。同原本對比下，睇下有咩唔同。">Secondly, if the Cas-9 the scientists use accidentally cut the wrong DNA, it would make him or her lose something important and make them couldn&apos;t go onto the sports field anymore.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It might be doomed for the athlete in the whole lifetime." data-r="The health risks could end a career permanently." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;The health risks could end a career permanently.&#x27;. Compare it with the original." data-note-yue="改正字句：「The health risks could end a career permanently.」。同原本對比下，睇下有咩唔同。">It might be doomed for the athlete in the whole lifetime.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="In a whole, I suppose it will be better if we don&amp;apos;t use gene editing." data-r="In conclusion, gene editing should stay banned in professional sport until it is safe, fair and properly regulated.">In a whole, I suppose it will be better if we don&apos;t use gene editing.</span> Just do your best and be careful <span class="flip" tabindex="0" role="button" data-w="not to take it too serious." data-r="not to treat performance shortcuts as the only path to success.">not to take it too serious.</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="In a whole, I suppose it will be better if we don&amp;apos;t use gene editing." data-r="In conclusion, gene editing should stay banned in professional sport until it is safe, fair and properly regulated." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;In conclusion, gene editing should stay banned in professional sport until it is safe, fair and properly regulated.&#x27;. Compare it with the original." data-note-yue="改正字句：「In conclusion, gene editing should stay banned in professional sport until it is safe, fair and properly regulated.」。同原本對比下，睇下有咩唔同。">In a whole, I suppose it will be better if we don&apos;t use gene editing.</span><span class="flip-popup" role="tooltip"></span></span> Just do your best and be careful <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="not to take it too serious." data-r="not to treat performance shortcuts as the only path to success." data-hint-en="Look at &#x27;take&#x27;, &#x27;it&#x27;, &#x27;too&#x27;, &#x27;serious&#x27;. What should they be?" data-hint-yue="睇下 &#x27;take&#x27;, &#x27;it&#x27;, &#x27;too&#x27;, &#x27;serious&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;not to treat performance shortcuts as the only path to success.&#x27;. Compare it with the original." data-note-yue="改正字句：「not to treat performance shortcuts as the only path to success.」。同原本對比下，睇下有咩唔同。">not to take it too serious.</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -239,41 +284,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

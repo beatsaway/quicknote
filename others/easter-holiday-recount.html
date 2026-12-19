@@ -101,6 +101,51 @@
       margin: 0 0 0.5rem;
       font-size: 0.88rem;
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -142,17 +187,17 @@
 
     <section class="box">
       <div class="letter">
-        <h3><span class="flip" tabindex="0" role="button" data-w="5/4 = Things I did in Easter Holiday" data-r="Things I did in the Easter holidays">5/4 = Things I did in Easter Holiday</span></h3>
+        <h3><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="5/4 = Things I did in Easter Holiday" data-r="Things I did in the Easter holidays" data-hint-en="Look at &#x27;5&#x27;, &#x27;4&#x27;, &#x27;Holiday&#x27;. What should they be?" data-hint-yue="睇下 &#x27;5&#x27;, &#x27;4&#x27;, &#x27;Holiday&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;Things I did in the Easter holidays&#x27;. Compare it with the original." data-note-yue="改正字句：「Things I did in the Easter holidays」。同原本對比下，睇下有咩唔同。">5/4 = Things I did in Easter Holiday</span><span class="flip-popup" role="tooltip"></span></span></h3>
 
-        <p>I had a lot of memorable experiences in <span class="flip" tabindex="0" role="button" data-w="this Easter Holiday" data-r="the Easter holidays">this Easter Holiday</span>. <span class="flip" tabindex="0" role="button" data-w="It made me feel extremely thrilled!" data-r="I was really excited!">It made me feel extremely thrilled!</span></p>
+        <p>I had a lot of memorable experiences in <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="this Easter Holiday" data-r="the Easter holidays" data-hint-en="Look at &#x27;this&#x27;, &#x27;Holiday&#x27;. What should they be?" data-hint-yue="睇下 &#x27;this&#x27;, &#x27;Holiday&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;the Easter holidays&#x27;. Compare it with the original." data-note-yue="改正字句：「the Easter holidays」。同原本對比下，睇下有咩唔同。">this Easter Holiday</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It made me feel extremely thrilled!" data-r="I was really excited!" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;I was really excited!&#x27;. Compare it with the original." data-note-yue="改正字句：「I was really excited!」。同原本對比下，睇下有咩唔同。">It made me feel extremely thrilled!</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="Yesterday morning. my family" data-r="Yesterday morning, my family">Yesterday morning. my family</span> and I went to Tin Shui Wai <span class="flip" tabindex="0" role="button" data-w="to Chinese restuarant" data-r="to a Chinese restaurant">to Chinese restuarant</span> to have <span class="flip" tabindex="0" role="button" data-w="hunch" data-r="lunch">hunch</span> with my grandfather. We ordered some dim sum, for example, siu mai, <span class="flip" tabindex="0" role="button" data-w="ha gau" data-r="har gow">ha gau</span>. It was really delicious!</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Yesterday morning. my family" data-r="Yesterday morning, my family" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;Yesterday morning, my family&#x27;. Compare it with the original." data-note-yue="改正字句：「Yesterday morning, my family」。同原本對比下，睇下有咩唔同。">Yesterday morning. my family</span><span class="flip-popup" role="tooltip"></span></span> and I went to Tin Shui Wai <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to Chinese restuarant" data-r="to a Chinese restaurant" data-hint-en="Look at &#x27;restuarant&#x27;. What should it be?" data-hint-yue="睇下「restuarant」，諗下應該點改？" data-note-en="Corrected wording: &#x27;to a Chinese restaurant&#x27;. Compare it with the original." data-note-yue="改正字句：「to a Chinese restaurant」。同原本對比下，睇下有咩唔同。">to Chinese restuarant</span><span class="flip-popup" role="tooltip"></span></span> to have <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="hunch" data-r="lunch" data-hint-en="Look at &#x27;hunch&#x27;. What should it be?" data-hint-yue="睇下「hunch」，諗下應該點改？" data-note-en="Corrected wording: &#x27;lunch&#x27;. Compare it with the original." data-note-yue="改正字句：「lunch」。同原本對比下，睇下有咩唔同。">hunch</span><span class="flip-popup" role="tooltip"></span></span> with my grandfather. We ordered some dim sum, for example, siu mai, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="ha gau" data-r="har gow" data-hint-en="Look at &#x27;ha&#x27;, &#x27;gau&#x27;. What should they be?" data-hint-yue="睇下 &#x27;ha&#x27;, &#x27;gau&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;har gow&#x27;. Compare it with the original." data-note-yue="改正字句：「har gow」。同原本對比下，睇下有咩唔同。">ha gau</span><span class="flip-popup" role="tooltip"></span></span>. It was really delicious!</p>
 
-        <p>After that, we used our phones to <span class="flip" tabindex="0" role="button" data-w="borrow some bicycles" data-r="hire some shared bicycles">borrow some bicycles</span> to spend family time. We rode for around 2 hours <span class="flip" tabindex="0" role="button" data-w="to cycle whole of the Tin Shui Wai" data-r="cycling around the whole of Tin Shui Wai">to cycle whole of the Tin Shui Wai</span>. <span class="flip" tabindex="0" role="button" data-w="Although it was tiring, still we enjoyed a lot" data-r="Although tiring, we still enjoyed it a lot">Although it was tiring, still we enjoyed a lot</span> and we took a lot of beautiful photos!</p>
+        <p>After that, we used our phones to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="borrow some bicycles" data-r="hire some shared bicycles" data-hint-en="Look at &#x27;borrow&#x27;. What should it be?" data-hint-yue="睇下「borrow」，諗下應該點改？" data-note-en="Corrected wording: &#x27;hire some shared bicycles&#x27;. Compare it with the original." data-note-yue="改正字句：「hire some shared bicycles」。同原本對比下，睇下有咩唔同。">borrow some bicycles</span><span class="flip-popup" role="tooltip"></span></span> to spend family time. We rode for around 2 hours <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to cycle whole of the Tin Shui Wai" data-r="cycling around the whole of Tin Shui Wai" data-hint-en="Look at &#x27;to&#x27;, &#x27;cycle&#x27;. What should they be?" data-hint-yue="睇下 &#x27;to&#x27;, &#x27;cycle&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;cycling around the whole of Tin Shui Wai&#x27;. Compare it with the original." data-note-yue="改正字句：「cycling around the whole of Tin Shui Wai」。同原本對比下，睇下有咩唔同。">to cycle whole of the Tin Shui Wai</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Although it was tiring, still we enjoyed a lot" data-r="Although tiring, we still enjoyed it a lot" data-hint-en="Look at &#x27;was&#x27;. What should it be?" data-hint-yue="睇下「was」，諗下應該點改？" data-note-en="Corrected wording: &#x27;Although tiring, we still enjoyed it a lot&#x27;. Compare it with the original." data-note-yue="改正字句：「Although tiring, we still enjoyed it a lot」。同原本對比下，睇下有咩唔同。">Although it was tiring, still we enjoyed a lot</span><span class="flip-popup" role="tooltip"></span></span> and we took a lot of beautiful photos!</p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="In a blink of an eye, it was already around 5p.m." data-r="In the blink of an eye, it was already around 5 p.m.">In a blink of an eye, it was already around 5p.m.</span> My aunt and <span class="flip" tabindex="0" role="button" data-w="unele" data-r="uncle">unele</span> <span class="flip" tabindex="0" role="button" data-w="ate pizza Hut with us" data-r="joined us at Pizza Hut for dinner">ate pizza Hut with us</span>. The pizzas were crispy and tasty!</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="In a blink of an eye, it was already around 5p.m." data-r="In the blink of an eye, it was already around 5 p.m." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;In the blink of an eye, it was already around 5 p.m.&#x27;. Compare it with the original." data-note-yue="改正字句：「In the blink of an eye, it was already around 5 p.m.」。同原本對比下，睇下有咩唔同。">In a blink of an eye, it was already around 5p.m.</span><span class="flip-popup" role="tooltip"></span></span> My aunt and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="unele" data-r="uncle" data-hint-en="Look at &#x27;unele&#x27;. What should it be?" data-hint-yue="睇下「unele」，諗下應該點改？" data-note-en="Corrected wording: &#x27;uncle&#x27;. Compare it with the original." data-note-yue="改正字句：「uncle」。同原本對比下，睇下有咩唔同。">unele</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="ate pizza Hut with us" data-r="joined us at Pizza Hut for dinner" data-hint-en="Look at &#x27;ate&#x27;, &#x27;with&#x27;. What should they be?" data-hint-yue="睇下 &#x27;ate&#x27;, &#x27;with&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;joined us at Pizza Hut for dinner&#x27;. Compare it with the original." data-note-yue="改正字句：「joined us at Pizza Hut for dinner」。同原本對比下，睇下有咩唔同。">ate pizza Hut with us</span><span class="flip-popup" role="tooltip"></span></span>. The pizzas were crispy and tasty!</p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="But finally," data-r="Finally,">But finally,</span> we got back home <span class="flip" tabindex="0" role="button" data-w="with tiring but happy feelings" data-r="tired but happy">with tiring but happy feelings</span>. <span class="flip" tabindex="0" role="button" data-w="Holiday is a time" data-r="Holidays are a time">Holiday is a time</span> for family to spend quality time with each other so we need to treasure it!</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="But finally," data-r="Finally," data-hint-en="Look at &#x27;But&#x27;. What should it be?" data-hint-yue="睇下「But」，諗下應該點改？" data-note-en="Corrected wording: &#x27;Finally,&#x27;. Compare it with the original." data-note-yue="改正字句：「Finally,」。同原本對比下，睇下有咩唔同。">But finally,</span><span class="flip-popup" role="tooltip"></span></span> we got back home <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="with tiring but happy feelings" data-r="tired but happy" data-hint-en="Look at &#x27;with&#x27;, &#x27;tiring&#x27;, &#x27;feelings&#x27;. What should they be?" data-hint-yue="睇下 &#x27;with&#x27;, &#x27;tiring&#x27;, &#x27;feelings&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;tired but happy&#x27;. Compare it with the original." data-note-yue="改正字句：「tired but happy」。同原本對比下，睇下有咩唔同。">with tiring but happy feelings</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Holiday is a time" data-r="Holidays are a time" data-hint-en="Look at &#x27;Holiday&#x27;, &#x27;is&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Holiday&#x27;, &#x27;is&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;Holidays are a time&#x27;. Compare it with the original." data-note-yue="改正字句：「Holidays are a time」。同原本對比下，睇下有咩唔同。">Holiday is a time</span><span class="flip-popup" role="tooltip"></span></span> for family to spend quality time with each other so we need to treasure it!</p>
       </div>
     </section>
 
@@ -162,41 +207,129 @@
       <p class="prompt">The yellow highlights are optional <strong>upgrades</strong>&mdash;your ideas stay yours. For publication, a simple line about <em>why</em> the cycling or the meal mattered (one extra sentence) would deepen the ending without making it long.</p>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

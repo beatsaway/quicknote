@@ -152,6 +152,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -201,13 +246,13 @@
       <div class="letter">
         <p>Dear Amy,</p>
 
-        <p>It seems like you&rsquo;re feeling a bit discouraged <span class="flip" tabindex="0" role="button" data-w="in this few time." data-r="lately.">in this few time.</span> Here are <span class="flip" tabindex="0" role="button" data-w="my some suggestions" data-r="some suggestions">my some suggestions</span> to help you <span class="flip" tabindex="0" role="button" data-w="solve your problems." data-r="with these problems.">solve your problems.</span></p>
+        <p>It seems like you&rsquo;re feeling a bit discouraged <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="in this few time." data-r="lately." data-hint-en="Look at &#x27;in&#x27;, &#x27;this&#x27;, &#x27;few&#x27;, &#x27;time&#x27;. What should they be?" data-hint-yue="睇下 &#x27;in&#x27;, &#x27;this&#x27;, &#x27;few&#x27;, &#x27;time&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;lately.&#x27;. Compare it with the original." data-note-yue="改正字句：「lately.」。同原本對比下，睇下有咩唔同。">in this few time.</span><span class="flip-popup" role="tooltip"></span></span> Here are <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="my some suggestions" data-r="some suggestions" data-hint-en="Look at &#x27;my&#x27;. What should it be?" data-hint-yue="睇下「my」，諗下應該點改？" data-note-en="Corrected wording: &#x27;some suggestions&#x27;. Compare it with the original." data-note-yue="改正字句：「some suggestions」。同原本對比下，睇下有咩唔同。">my some suggestions</span><span class="flip-popup" role="tooltip"></span></span> to help you <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="solve your problems." data-r="with these problems." data-hint-en="Look at &#x27;solve&#x27;, &#x27;your&#x27;. What should they be?" data-hint-yue="睇下 &#x27;solve&#x27;, &#x27;your&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;with these problems.&#x27;. Compare it with the original." data-note-yue="改正字句：「with these problems.」。同原本對比下，睇下有咩唔同。">solve your problems.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>First of all, <span class="flip" tabindex="0" role="button" data-w="it seems like less friends that you can talk to is one of your stress that you are facing." data-r="not having many friends to talk to seems to be one source of stress for you.">it seems like less friends that you can talk to is one of your stress that you are facing.</span> <span class="flip" tabindex="0" role="button" data-w="I suggest you can be more outgoing by participanting more extra-curricular activties," data-r="I suggest you try to be more outgoing by participating in more extracurricular activities,">I suggest you can be more outgoing by participanting more extra-curricular activties,</span> for example, dance club, chess club and school band. Therefore you can have some friends who have <span class="flip" tabindex="0" role="button" data-w="same interests with you" data-r="the same interests as you">same interests with you</span> so you can have <span class="flip" tabindex="0" role="button" data-w="topic to chat with" data-r="things to talk about">topic to chat with</span></p>
+        <p>First of all, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="it seems like less friends that you can talk to is one of your stress that you are facing." data-r="not having many friends to talk to seems to be one source of stress for you." data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;not having many friends to talk to seems to be one source of stress for you.&#x27;. Compare it with the original." data-note-yue="改正字句：「not having many friends to talk to seems to be one source of stress for you.」。同原本對比下，睇下有咩唔同。">it seems like less friends that you can talk to is one of your stress that you are facing.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I suggest you can be more outgoing by participanting more extra-curricular activties," data-r="I suggest you try to be more outgoing by participating in more extracurricular activities," data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;I suggest you try to be more outgoing by participating in more extracurricular activities,&#x27;. Compare it with the original." data-note-yue="改正字句：「I suggest you try to be more outgoing by participating in more extracurricular activities,」。同原本對比下，睇下有咩唔同。">I suggest you can be more outgoing by participanting more extra-curricular activties,</span><span class="flip-popup" role="tooltip"></span></span> for example, dance club, chess club and school band. Therefore you can have some friends who have <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="same interests with you" data-r="the same interests as you" data-hint-en="Look at &#x27;with&#x27;. What should it be?" data-hint-yue="睇下「with」，諗下應該點改？" data-note-en="Corrected wording: &#x27;the same interests as you&#x27;. Compare it with the original." data-note-yue="改正字句：「the same interests as you」。同原本對比下，睇下有咩唔同。">same interests with you</span><span class="flip-popup" role="tooltip"></span></span> so you can have <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="topic to chat with" data-r="things to talk about" data-hint-en="Look at &#x27;topic&#x27;, &#x27;chat&#x27;, &#x27;with&#x27;. What should they be?" data-hint-yue="睇下 &#x27;topic&#x27;, &#x27;chat&#x27;, &#x27;with&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;things to talk about&#x27;. Compare it with the original." data-note-yue="改正字句：「things to talk about」。同原本對比下，睇下有咩唔同。">topic to chat with</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>Secondly, I understand that your exam results <span class="flip" tabindex="0" role="button" data-w="is one of the thing that makes you struggled That is my suggestion," data-r="are one of the things that make you struggle. My suggestion is,">is one of the thing that makes you struggled That is my suggestion,</span> you can ask me, senior students or even teachers! <span class="flip" tabindex="0" role="button" data-w="Don&amp;apos;t think that it&amp;apos;s shy to ask them." data-r="Don&amp;apos;t worry about feeling shy when you ask them.">Don&apos;t think that it&apos;s shy to ask them.</span> It&apos;s very normal that everyone can face difficulties during studying. However, paying attention in class is also important for you to get better results in <span class="flip" tabindex="0" role="button" data-w="your exam" data-r="your exams">your exam</span> because teachers may <span class="flip" tabindex="0" role="button" data-w="just quickly say" data-r="quickly mention">just quickly say</span> the exam key points during the class. If you&apos;re not paying enough attention, you may miss <span class="flip" tabindex="0" role="button" data-w="a lot of  important" data-r="many important">a lot of  important</span> key points.</p>
+        <p>Secondly, I understand that your exam results <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="is one of the thing that makes you struggled That is my suggestion," data-r="are one of the things that make you struggle. My suggestion is," data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;are one of the things that make you struggle. My suggestion is,&#x27;. Compare it with the original." data-note-yue="改正字句：「are one of the things that make you struggle. My suggestion is,」。同原本對比下，睇下有咩唔同。">is one of the thing that makes you struggled That is my suggestion,</span><span class="flip-popup" role="tooltip"></span></span> you can ask me, senior students or even teachers! <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Don&amp;apos;t think that it&amp;apos;s shy to ask them." data-r="Don&amp;apos;t worry about feeling shy when you ask them." data-hint-en="Look at &#x27;think&#x27;, &#x27;that&#x27;, &#x27;it&#x27;s&#x27;, &#x27;to&#x27;. What should they be?" data-hint-yue="睇下 &#x27;think&#x27;, &#x27;that&#x27;, &#x27;it&#x27;s&#x27;, &#x27;to&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;Don&#x27;t worry about feeling shy when you ask them.&#x27;. Compare it with the original." data-note-yue="改正字句：「Don&#x27;t worry about feeling shy when you ask them.」。同原本對比下，睇下有咩唔同。">Don&apos;t think that it&apos;s shy to ask them.</span><span class="flip-popup" role="tooltip"></span></span> It&apos;s very normal that everyone can face difficulties during studying. However, paying attention in class is also important for you to get better results in <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="your exam" data-r="your exams" data-hint-en="Look at &#x27;exam&#x27;. What should it be?" data-hint-yue="睇下「exam」，諗下應該點改？" data-note-en="Corrected wording: &#x27;your exams&#x27;. Compare it with the original." data-note-yue="改正字句：「your exams」。同原本對比下，睇下有咩唔同。">your exam</span><span class="flip-popup" role="tooltip"></span></span> because teachers may <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="just quickly say" data-r="quickly mention" data-hint-en="Look at &#x27;just&#x27;, &#x27;say&#x27;. What should they be?" data-hint-yue="睇下 &#x27;just&#x27;, &#x27;say&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;quickly mention&#x27;. Compare it with the original." data-note-yue="改正字句：「quickly mention」。同原本對比下，睇下有咩唔同。">just quickly say</span><span class="flip-popup" role="tooltip"></span></span> the exam key points during the class. If you&apos;re not paying enough attention, you may miss <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="a lot of  important" data-r="many important" data-hint-en="Look at &#x27;a&#x27;, &#x27;lot&#x27;, &#x27;of&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;lot&#x27;, &#x27;of&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;many important&#x27;. Compare it with the original." data-note-yue="改正字句：「many important」。同原本對比下，睇下有咩唔同。">a lot of  important</span><span class="flip-popup" role="tooltip"></span></span> key points.</p>
 
-        <p>Last but not least, Amy, you&rsquo;re not alone. I will always stand by your side <span class="flip" tabindex="0" role="button" data-w="to encouraging you." data-r="to encourage you.">to encouraging you.</span> I hope these suggestions can help you get rid of <span class="flip" tabindex="0" role="button" data-w="you difficulties." data-r="your difficulties.">you difficulties.</span> If you <span class="flip" tabindex="0" role="button" data-w="further difficulties that you&amp;apos;re facing" data-r="have further difficulties that you are facing">further difficulties that you&apos;re facing</span> and can&apos;t get rid of them. Feel free to ask me and I&apos;ll give some suggestions! I&apos;m always <span class="flip" tabindex="0" role="button" data-w="looking forward for" data-r="looking forward to">looking forward for</span> your reply!</p>
+        <p>Last but not least, Amy, you&rsquo;re not alone. I will always stand by your side <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="to encouraging you." data-r="to encourage you." data-hint-en="Look at &#x27;encouraging&#x27;. What should it be?" data-hint-yue="睇下「encouraging」，諗下應該點改？" data-note-en="Corrected wording: &#x27;to encourage you.&#x27;. Compare it with the original." data-note-yue="改正字句：「to encourage you.」。同原本對比下，睇下有咩唔同。">to encouraging you.</span><span class="flip-popup" role="tooltip"></span></span> I hope these suggestions can help you get rid of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="you difficulties." data-r="your difficulties." data-hint-en="Look at &#x27;you&#x27;. What should it be?" data-hint-yue="睇下「you」，諗下應該點改？" data-note-en="Corrected wording: &#x27;your difficulties.&#x27;. Compare it with the original." data-note-yue="改正字句：「your difficulties.」。同原本對比下，睇下有咩唔同。">you difficulties.</span><span class="flip-popup" role="tooltip"></span></span> If you <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="further difficulties that you&amp;apos;re facing" data-r="have further difficulties that you are facing" data-hint-en="Look at &#x27;you&#x27;re&#x27;. What should it be?" data-hint-yue="睇下「you&#x27;re」，諗下應該點改？" data-note-en="Corrected wording: &#x27;have further difficulties that you are facing&#x27;. Compare it with the original." data-note-yue="改正字句：「have further difficulties that you are facing」。同原本對比下，睇下有咩唔同。">further difficulties that you&apos;re facing</span><span class="flip-popup" role="tooltip"></span></span> and can&apos;t get rid of them. Feel free to ask me and I&apos;ll give some suggestions! I&apos;m always <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="looking forward for" data-r="looking forward to" data-hint-en="Look at &#x27;for&#x27;. What should it be?" data-hint-yue="睇下「for」，諗下應該點改？" data-note-en="Corrected wording: &#x27;looking forward to&#x27;. Compare it with the original." data-note-yue="改正字句：「looking forward to」。同原本對比下，睇下有咩唔同。">looking forward for</span><span class="flip-popup" role="tooltip"></span></span> your reply!</p>
 
         <p>Best wishes,<br>Michelle</p>
       </div>
@@ -215,7 +260,7 @@
 
     <section class="box">
       <h2>Comments</h2>
-      <p class="prompt">Michelle sounds like a real friend. She offers concrete steps and ends with support. Tightening <strong>grammar, spelling, and a few long sentences</strong> will let that warmth come through clearly. Yellow spans are optional <strong>upgrades</strong>. Click to compare.</p>
+      <p class="prompt">Michelle sounds like a real friend. She offers concrete steps and ends with support. Tightening <strong>grammar, spelling, and a few long sentences</strong> will let that warmth come through clearly. Yellow spans are optional <strong>upgrades</strong>. Click a yellow phrase to see a hint, then the correction and explanation.</p>
       <p class="prompt">For a stronger letter, add <strong>one empathic sentence</strong> at the start (acknowledge Amy&rsquo;s letter) and, if you can, <strong>one small study habit</strong> (e.g. a weekly revision plan) so the exam advice feels even more actionable.</p>
       <div class="comment-bilingual">
         <div class="comment-pair comment-pair-upgrade">
@@ -252,41 +297,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

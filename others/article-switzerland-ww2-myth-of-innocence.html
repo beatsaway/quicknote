@@ -190,6 +190,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -204,7 +214,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria:</strong> clear agree or disagree; three pieces of evidence; a conclusion.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -239,20 +249,20 @@
       <div class="letter">
         <h3>The Myth of Innocence: Switzerland&rsquo;s WWII Neutrality Was an Illusion</h3>
 
-        <p>We think of Switzerland as a country of mountains, good chocolate and a very strong sense of neutrality. Switzerland was a country that was surrounded by powerful countries during World War II but did not take sides. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="I don&amp;apos;t think Switzerland was really neutral" data-r="I disagree that Switzerland was truly neutral" data-note-en="Success criteria like clear agree / disagree + truly neutral (task wording)." data-note-yue="成功準則鍾意清楚 agree／disagree + truly neutral（題目用字）。">I don&apos;t think Switzerland was really neutral</span><span class="flip-popup" role="tooltip"></span></span> when I look at what really happened. It was not invaded. It dealt with other countries economically and politically in ways that demonstrate neutrality is more than simply not going to war. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="It&amp;apos;s about doing the right thing.&amp;quot;" data-r="It&amp;apos;s about doing the &amp;apos;right thing&amp;apos; — not making profits." data-note-en="Drop the stray quote. Put right thing in quotes, then contrast with not making profits (matches your gold / trade point)." data-note-yue="清走多餘引號。right thing 加引號，再對比 not making profits（啱你講黃金／貿易）。">It&apos;s about doing the right thing.&rdquo;</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p>We think of Switzerland as a country of mountains, good chocolate and a very strong sense of neutrality. Switzerland was a country that was surrounded by powerful countries during World War II but did not take sides. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="I don&amp;apos;t think Switzerland was really neutral" data-r="I disagree that Switzerland was truly neutral" data-note-en="Success criteria like clear agree / disagree + truly neutral (task wording)." data-note-yue="成功準則鍾意清楚 agree／disagree + truly neutral（題目用字）。" data-hint-en="Look at &#x27;don&#x27;t&#x27;, &#x27;think&#x27;, &#x27;really&#x27;. What should they be?" data-hint-yue="睇下 &#x27;don&#x27;t&#x27;, &#x27;think&#x27;, &#x27;really&#x27;，諗下應該點改？">I don&apos;t think Switzerland was really neutral</span><span class="flip-popup" role="tooltip"></span></span> when I look at what really happened. It was not invaded. It dealt with other countries economically and politically in ways that demonstrate neutrality is more than simply not going to war. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="It&amp;apos;s about doing the right thing.&amp;quot;" data-r="It&amp;apos;s about doing the &amp;apos;right thing&amp;apos; — not making profits." data-note-en="Drop the stray quote. Put right thing in quotes, then contrast with not making profits (matches your gold / trade point)." data-note-yue="清走多餘引號。right thing 加引號，再對比 not making profits（啱你講黃金／貿易）。" data-hint-en="Look at &#x27;right&#x27;, &#x27;thing&#x27;. What should they be?" data-hint-yue="睇下 &#x27;right&#x27;, &#x27;thing&#x27;，諗下應該點改？">It&apos;s about doing the right thing.&rdquo;</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Three things that prove this" data-r="Here are three pieces of evidence" data-note-en="Slightly more formal for a school magazine; still keeps your plan clear." data-note-yue="校刊語氣正式啲；計劃仍然清楚。">Three things that prove this</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Three things that prove this" data-r="Here are three pieces of evidence" data-note-en="Slightly more formal for a school magazine; still keeps your plan clear." data-note-yue="校刊語氣正式啲；計劃仍然清楚。" data-hint-en="Look at &#x27;things&#x27;, &#x27;that&#x27;, &#x27;prove&#x27;, &#x27;this&#x27;. What should they be?" data-hint-yue="睇下 &#x27;things&#x27;, &#x27;that&#x27;, &#x27;prove&#x27;, &#x27;this&#x27;，諗下應該點改？">Three things that prove this</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <h4><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Dealing with the Enemy:" data-r="Dealing with the enemy" data-note-en="Good subhead idea — keep it. Title case or sentence case both work; drop the colon if the next line starts the paragraph." data-note-yue="小標題想法好 — 留低。Title case／sentence case 都得；下一段開句就可唔使冒號。">Dealing with the Enemy:</span><span class="flip-popup" role="tooltip"></span></span></h4>
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="First" data-r="First of all," data-note-en="Under the subhead, open with First of all." data-note-yue="小標題下面用 First of all 開句。">First</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Switzerlands" data-r="Switzerland&amp;apos;s" data-note-en="Possessive: Switzerland&rsquo;s." data-note-yue="所有格：Switzerland&rsquo;s。">Switzerlands</span><span class="flip-popup" role="tooltip"></span></span> economy relied on trade with Nazi Germany that helped the war effort. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Swiss factories made goods" data-r="For example, Swiss factories made goods" data-note-en="Add For example before your concrete detail." data-note-yue="具體細節前加 For example。">Swiss factories made goods</span><span class="flip-popup" role="tooltip"></span></span>, weapons and machines for Germany to avoid being invaded. They also helped Germany and traded with them. This kept the German economy alive even when other countries refused to do business with them.</p>
+        <h4><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Dealing with the Enemy:" data-r="Dealing with the enemy" data-note-en="Good subhead idea — keep it. Title case or sentence case both work; drop the colon if the next line starts the paragraph." data-note-yue="小標題想法好 — 留低。Title case／sentence case 都得；下一段開句就可唔使冒號。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">Dealing with the Enemy:</span><span class="flip-popup" role="tooltip"></span></span></h4>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="First" data-r="First of all," data-note-en="Under the subhead, open with First of all." data-note-yue="小標題下面用 First of all 開句。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">First</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Switzerlands" data-r="Switzerland&amp;apos;s" data-note-en="Possessive: Switzerland&rsquo;s." data-note-yue="所有格：Switzerland&rsquo;s。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">Switzerlands</span><span class="flip-popup" role="tooltip"></span></span> economy relied on trade with Nazi Germany that helped the war effort. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Swiss factories made goods" data-r="For example, Swiss factories made goods" data-note-en="Add For example before your concrete detail." data-note-yue="具體細節前加 For example。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">Swiss factories made goods</span><span class="flip-popup" role="tooltip"></span></span>, weapons and machines for Germany to avoid being invaded. They also helped Germany and traded with them. This kept the German economy alive even when other countries refused to do business with them.</p>
 
-        <h4><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="(add a subhead here)" data-r="Taking stolen gold" data-note-en="Optional match for your other subheads — then keep Secondly in the paragraph." data-note-yue="可選：同其他小標題齊款 — 然後段內留 Secondly。">(add a subhead here)</span><span class="flip-popup" role="tooltip"></span></span></h4>
-        <p>Secondly, the Swiss National Bank took a lot of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="gold from Nazi Germany" data-r="stolen gold from Nazi Germany" data-note-en="stolen matches the word bank and your Holocaust point." data-note-yue="stolen 啱字庫，亦啱你講大屠殺嘅重點。">gold from Nazi Germany</span><span class="flip-popup" role="tooltip"></span></span>. Some of the gold was taken from people in the concentration camps, including wedding rings, gold teeth, and other valuables. The bank also confiscated money stolen from banks in European countries. By accepting this gold, Switzerland <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="profited from the events of the Holocaust" data-r="profited from the Holocaust" data-note-en="Tighter. Keep profit — it is a strong word-bank hit." data-note-yue="精簡啲。留低 profit — 字庫好詞。">profited from the events of the Holocaust</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <h4><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="(add a subhead here)" data-r="Taking stolen gold" data-note-en="Optional match for your other subheads — then keep Secondly in the paragraph." data-note-yue="可選：同其他小標題齊款 — 然後段內留 Secondly。" data-hint-en="Look at &#x27;add&#x27;, &#x27;a&#x27;, &#x27;subhead&#x27;, &#x27;here&#x27;. What should they be?" data-hint-yue="睇下 &#x27;add&#x27;, &#x27;a&#x27;, &#x27;subhead&#x27;, &#x27;here&#x27;，諗下應該點改？">(add a subhead here)</span><span class="flip-popup" role="tooltip"></span></span></h4>
+        <p>Secondly, the Swiss National Bank took a lot of <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="gold from Nazi Germany" data-r="stolen gold from Nazi Germany" data-note-en="stolen matches the word bank and your Holocaust point." data-note-yue="stolen 啱字庫，亦啱你講大屠殺嘅重點。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">gold from Nazi Germany</span><span class="flip-popup" role="tooltip"></span></span>. Some of the gold was taken from people in the concentration camps, including wedding rings, gold teeth, and other valuables. The bank also confiscated money stolen from banks in European countries. By accepting this gold, Switzerland <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="profited from the events of the Holocaust" data-r="profited from the Holocaust" data-note-en="Tighter. Keep profit — it is a strong word-bank hit." data-note-yue="精簡啲。留低 profit — 字庫好詞。" data-hint-en="Look at &#x27;events&#x27;, &#x27;of&#x27;. What should they be?" data-hint-yue="睇下 &#x27;events&#x27;, &#x27;of&#x27;，諗下應該點改？">profited from the events of the Holocaust</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <h4><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Not Helping Refugees" data-r="Not helping refugees" data-note-en="Keep this as a subhead — clear and strong. Sentence case is fine." data-note-yue="留低做小標題 — 清楚有力。Sentence case 都得。">Not Helping Refugees</span><span class="flip-popup" role="tooltip"></span></span></h4>
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Switzerland also didn&amp;apos;t help refugees" data-r="Last but not least, Switzerland also didn&amp;apos;t help refugees" data-note-en="Under the subhead, open with Last but not least." data-note-yue="小標題下面用 Last but not least 開句。">Switzerland also didn&apos;t help refugees</span><span class="flip-popup" role="tooltip"></span></span> trying to escape from the Nazis. Some were allowed to stay, but the country wouldn&rsquo;t let most Jewish refugees in, even when they were running from death. The border guards would often turn families away and send them back to places where they would be killed.</p>
+        <h4><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Not Helping Refugees" data-r="Not helping refugees" data-note-en="Keep this as a subhead — clear and strong. Sentence case is fine." data-note-yue="留低做小標題 — 清楚有力。Sentence case 都得。" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。">Not Helping Refugees</span><span class="flip-popup" role="tooltip"></span></span></h4>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Switzerland also didn&amp;apos;t help refugees" data-r="Last but not least, Switzerland also didn&amp;apos;t help refugees" data-note-en="Under the subhead, open with Last but not least." data-note-yue="小標題下面用 Last but not least 開句。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">Switzerland also didn&apos;t help refugees</span><span class="flip-popup" role="tooltip"></span></span> trying to escape from the Nazis. Some were allowed to stay, but the country wouldn&rsquo;t let most Jewish refugees in, even when they were running from death. The border guards would often turn families away and send them back to places where they would be killed.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="To conclude," data-r="In conclusion," data-note-en="In conclusion is the usual school-magazine closer." data-note-yue="校刊結尾常用 In conclusion。">To conclude,</span><span class="flip-popup" role="tooltip"></span></span> to say that Switzerland had no choice because it is a small country does not take into account the picture of what is right and wrong. Neutrality is not the absence of war. It&rsquo;s about not helping a country that&rsquo;s doing bad stuff and not making money from bad things. Switzerland might not have been invaded<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w=", It helped" data-r=". Still, it helped" data-note-en="Comma splice — start a new sentence." data-note-yue="逗號接兩句 — 開新句。">, It helped</span><span class="flip-popup" role="tooltip"></span></span> Nazi Germany by trading with them, taking their stolen gold, and not helping people who needed it. This implies that <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Switzerlands neutrality" data-r="Switzerland&amp;apos;s neutrality" data-note-en="Possessive: Switzerland&rsquo;s." data-note-yue="所有格：Switzerland&rsquo;s。">Switzerlands neutrality</span><span class="flip-popup" role="tooltip"></span></span> was not true.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="To conclude," data-r="In conclusion," data-note-en="In conclusion is the usual school-magazine closer." data-note-yue="校刊結尾常用 In conclusion。" data-hint-en="Look at &#x27;To&#x27;, &#x27;conclude&#x27;. What should they be?" data-hint-yue="睇下 &#x27;To&#x27;, &#x27;conclude&#x27;，諗下應該點改？">To conclude,</span><span class="flip-popup" role="tooltip"></span></span> to say that Switzerland had no choice because it is a small country does not take into account the picture of what is right and wrong. Neutrality is not the absence of war. It&rsquo;s about not helping a country that&rsquo;s doing bad stuff and not making money from bad things. Switzerland might not have been invaded<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w=", It helped" data-r=". Still, it helped" data-note-en="Comma splice — start a new sentence." data-note-yue="逗號接兩句 — 開新句。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">, It helped</span><span class="flip-popup" role="tooltip"></span></span> Nazi Germany by trading with them, taking their stolen gold, and not helping people who needed it. This implies that <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Switzerlands neutrality" data-r="Switzerland&amp;apos;s neutrality" data-note-en="Possessive: Switzerland&rsquo;s." data-note-yue="所有格：Switzerland&rsquo;s。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">Switzerlands neutrality</span><span class="flip-popup" role="tooltip"></span></span> was not true.</p>
       </div>
     </section>
 
@@ -284,7 +294,7 @@
     </section>
   </main>
 
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -292,37 +302,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -332,85 +326,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

@@ -182,6 +182,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -196,7 +206,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria:</strong> clear agree or disagree; three pieces of evidence; a conclusion.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time. Click the comment box, elsewhere, or green again to hide it. Click green with comment open to go back to yellow.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -234,13 +244,13 @@
 
         <p>I think Switzerland was peaceful, but not truly neutral in WW2. I will tell you some evidence to prove it.</p>
 
-        <p>First of all, it helped both sides of the war like taking <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Nazi&amp;apos;s looted gold" data-r="stolen Nazi gold" data-note-en="Stolen matches the word bank. Nazi gold / Nazis&apos; gold both work." data-note-yue="stolen 啱字庫。Nazi gold／Nazis&apos; gold 都得。">Nazi&apos;s looted gold</span><span class="flip-popup" role="tooltip"></span></span> and trading with countries like the UK and America at the same time. This made them very rich when others <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="can&amp;apos;t even have a penny" data-r="couldn&amp;apos;t even have a penny" data-note-en="Past tense for WW2: couldn&apos;t." data-note-yue="講 WW2 用過去式：couldn&apos;t。">can&apos;t even have a penny</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>First of all, it helped both sides of the war like taking <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Nazi&amp;apos;s looted gold" data-r="stolen Nazi gold" data-note-en="Stolen matches the word bank. Nazi gold / Nazis&apos; gold both work." data-note-yue="stolen 啱字庫。Nazi gold／Nazis&apos; gold 都得。" data-hint-en="Look at &#x27;Nazi&#x27;s&#x27;, &#x27;looted&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Nazi&#x27;s&#x27;, &#x27;looted&#x27;，諗下應該點改？">Nazi&apos;s looted gold</span><span class="flip-popup" role="tooltip"></span></span> and trading with countries like the UK and America at the same time. This made them very rich when others <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="can&amp;apos;t even have a penny" data-r="couldn&amp;apos;t even have a penny" data-note-en="Past tense for WW2: couldn&apos;t." data-note-yue="講 WW2 用過去式：couldn&apos;t。" data-hint-en="Look at &#x27;can&#x27;t&#x27;. What should it be?" data-hint-yue="睇下「can&#x27;t」，諗下應該點改？">can&apos;t even have a penny</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p>Secondly, they excluded anything that didn&rsquo;t make income for them, like when <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the Jewish came for help" data-r="Jewish refugees came for help" data-note-en="Refugee matches the word bank. Jewish people / Jewish refugees is clearer than the Jewish." data-note-yue="refugee 啱字庫。Jewish refugees／Jewish people 比 the Jewish 清楚。">the Jewish came for help</span><span class="flip-popup" role="tooltip"></span></span>, Switzerland turned them away for this reason, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="making them peaceful from doing almost nothing from foreigners" data-r="staying &amp;quot;peaceful&amp;quot; by doing almost nothing to help foreigners" data-note-en="The original is hard to follow. Tie peace to refusing help, and use help + foreigners." data-note-yue="原句難明。把「和平」同拒絕幫助連埋，用 help foreigners。">making them peaceful from doing almost nothing from foreigners</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>Secondly, they excluded anything that didn&rsquo;t make income for them, like when <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="the Jewish came for help" data-r="Jewish refugees came for help" data-note-en="Refugee matches the word bank. Jewish people / Jewish refugees is clearer than the Jewish." data-note-yue="refugee 啱字庫。Jewish refugees／Jewish people 比 the Jewish 清楚。" data-hint-en="Look at &#x27;the&#x27;. What should it be?" data-hint-yue="睇下「the」，諗下應該點改？">the Jewish came for help</span><span class="flip-popup" role="tooltip"></span></span>, Switzerland turned them away for this reason, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="making them peaceful from doing almost nothing from foreigners" data-r="staying &amp;quot;peaceful&amp;quot; by doing almost nothing to help foreigners" data-note-en="The original is hard to follow. Tie peace to refusing help, and use help + foreigners." data-note-yue="原句難明。把「和平」同拒絕幫助連埋，用 help foreigners。" data-hint-en="Look at &#x27;making&#x27;, &#x27;them&#x27;, &#x27;from&#x27;. What should they be?" data-hint-yue="睇下 &#x27;making&#x27;, &#x27;them&#x27;, &#x27;from&#x27;，諗下應該點改？">making them peaceful from doing almost nothing from foreigners</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Lastly," data-r="Last but not least," data-note-en="Success criteria prefer Last but not least." data-note-yue="成功準則用 Last but not least。">Lastly,</span><span class="flip-popup" role="tooltip"></span></span> they <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="take everything they can have" data-r="took everything they could get" data-note-en="Past tense: took / could. Get sounds more natural than have here." data-note-yue="過去式：took／could。呢度 get 比 have 自然。">take everything they can have</span><span class="flip-popup" role="tooltip"></span></span>, but didn&rsquo;t let any of the people out or in. They didn&rsquo;t kill any or help any. Their only mission is to take money, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="not to help the country to take more money and gold" data-r="not to help others — only to profit from gold and trade" data-note-en="The ending repeated take money. Profit + gold / trade matches the word bank and your point." data-note-yue="結尾重複 take money。profit + gold／trade 啱字庫同你嘅重點。">not to help the country to take more money and gold</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Lastly," data-r="Last but not least," data-note-en="Success criteria prefer Last but not least." data-note-yue="成功準則用 Last but not least。" data-hint-en="Look at &#x27;Lastly&#x27;. What should it be?" data-hint-yue="睇下「Lastly」，諗下應該點改？">Lastly,</span><span class="flip-popup" role="tooltip"></span></span> they <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="take everything they can have" data-r="took everything they could get" data-note-en="Past tense: took / could. Get sounds more natural than have here." data-note-yue="過去式：took／could。呢度 get 比 have 自然。" data-hint-en="Look at &#x27;take&#x27;, &#x27;can&#x27;, &#x27;have&#x27;. What should they be?" data-hint-yue="睇下 &#x27;take&#x27;, &#x27;can&#x27;, &#x27;have&#x27;，諗下應該點改？">take everything they can have</span><span class="flip-popup" role="tooltip"></span></span>, but didn&rsquo;t let any of the people out or in. They didn&rsquo;t kill any or help any. Their only mission is to take money, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="not to help the country to take more money and gold" data-r="not to help others — only to profit from gold and trade" data-note-en="The ending repeated take money. Profit + gold / trade matches the word bank and your point." data-note-yue="結尾重複 take money。profit + gold／trade 啱字庫同你嘅重點。" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。">not to help the country to take more money and gold</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="There are still who think" data-r="In conclusion, there are still people who think" data-note-en="Label the ending. Add people after still." data-note-yue="標示結論。still 後面加 people。">There are still who think</span><span class="flip-popup" role="tooltip"></span></span> Switzerland is a good country, though they don&rsquo;t have mercy for anything. We should change our minds from thinking a WW2-style Switzerland is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="kind then" data-r="kind." data-note-en="End with a full stop. Then is unnecessary here." data-note-yue="用句號收結。呢度唔使 then。">kind then</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="There are still who think" data-r="In conclusion, there are still people who think" data-note-en="Label the ending. Add people after still." data-note-yue="標示結論。still 後面加 people。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">There are still who think</span><span class="flip-popup" role="tooltip"></span></span> Switzerland is a good country, though they don&rsquo;t have mercy for anything. We should change our minds from thinking a WW2-style Switzerland is <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="kind then" data-r="kind." data-note-en="End with a full stop. Then is unnecessary here." data-note-yue="用句號收結。呢度唔使 then。" data-hint-en="Look at &#x27;then&#x27;. What should it be?" data-hint-yue="睇下「then」，諗下應該點改？">kind then</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -271,7 +281,7 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -279,37 +289,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -319,85 +313,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

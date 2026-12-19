@@ -182,6 +182,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -196,7 +206,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria:</strong> clear more useful / less useful; introduction; three reasons; conclusion.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time. Click the comment box, elsewhere, or green again to hide it. Click green with comment open to go back to yellow.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -232,15 +242,15 @@
       <div class="letter">
         <h3>Drones or robot dogs for survival in Hong Kong?</h3>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Speaking of survival with technology," data-r="In a wartime situation in Hong Kong," data-note-en="The task is wartime Hong Kong survival — open with that context, not a vague technology hook." data-note-yue="題目係戰時香港生存 — 開頭要有呢個情境，唔好用空泛嘅 technology 開場。">Speaking of survival with technology,</span><span class="flip-popup" role="tooltip"></span></span> I think lots of people would think about robots. However, if you really need one, would you rather choose a drone or a robot dog? <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="I would want to have a robot dog" data-r="I would choose a robot dog as more useful than a drone" data-note-en="Add the success-criteria comparison: more useful / less useful." data-note-yue="補成功準則比較：more useful／less useful。">I would want to have a robot dog</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Speaking of survival with technology," data-r="In a wartime situation in Hong Kong," data-note-en="The task is wartime Hong Kong survival — open with that context, not a vague technology hook." data-note-yue="題目係戰時香港生存 — 開頭要有呢個情境，唔好用空泛嘅 technology 開場。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">Speaking of survival with technology,</span><span class="flip-popup" role="tooltip"></span></span> I think lots of people would think about robots. However, if you really need one, would you rather choose a drone or a robot dog? <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="I would want to have a robot dog" data-r="I would choose a robot dog as more useful than a drone" data-note-en="Add the success-criteria comparison: more useful / less useful." data-note-yue="補成功準則比較：more useful／less useful。" data-hint-en="Look at &#x27;want&#x27;, &#x27;to&#x27;, &#x27;have&#x27;. What should they be?" data-hint-yue="睇下 &#x27;want&#x27;, &#x27;to&#x27;, &#x27;have&#x27;，諗下應該點改？">I would want to have a robot dog</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="My first reason is that" data-r="First of all," data-note-en="Use First of all from the useful-words list." data-note-yue="用字庫 First of all。">My first reason is that</span><span class="flip-popup" role="tooltip"></span></span> you can keep it as a pet, so you won&rsquo;t get bored when you&rsquo;re lonely. It can also help you by <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="equipping a gun" data-r="carrying a camera for surveillance" data-note-en="Softer school-magazine tone; surveillance is in the word bank." data-note-yue="校刊語氣柔啲；surveillance 喺字庫。">equipping a gun</span><span class="flip-popup" role="tooltip"></span></span>, so you will be safe.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="My first reason is that" data-r="First of all," data-note-en="Use First of all from the useful-words list." data-note-yue="用字庫 First of all。" data-hint-en="Look at &#x27;My&#x27;, &#x27;reason&#x27;, &#x27;is&#x27;, &#x27;that&#x27;. What should they be?" data-hint-yue="睇下 &#x27;My&#x27;, &#x27;reason&#x27;, &#x27;is&#x27;, &#x27;that&#x27;，諗下應該點改？">My first reason is that</span><span class="flip-popup" role="tooltip"></span></span> you can keep it as a pet, so you won&rsquo;t get bored when you&rsquo;re lonely. It can also help you by <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="equipping a gun" data-r="carrying a camera for surveillance" data-note-en="Softer school-magazine tone; surveillance is in the word bank." data-note-yue="校刊語氣柔啲；surveillance 喺字庫。" data-hint-en="Look at &#x27;equipping&#x27;, &#x27;gun&#x27;. What should they be?" data-hint-yue="睇下 &#x27;equipping&#x27;, &#x27;gun&#x27;，諗下應該點改？">equipping a gun</span><span class="flip-popup" role="tooltip"></span></span>, so you will be safe.</p>
 
-        <p>Secondly, it is easier for a drone to break than a robot dog. That means <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="if you had a fight with a person having a drone, you would win easily because of its flexibility" data-r="a robot dog handles dense city terrain better between buildings" data-note-en="Keep durability; drop the unclear fight / flexibility idea. Use terrain / buildings." data-note-yue="保留耐用；刪走亂嘅 fight／flexibility。用 terrain／buildings。">if you had a fight with a person having a drone, you would win easily because of its flexibility</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>Secondly, it is easier for a drone to break than a robot dog. That means <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="if you had a fight with a person having a drone, you would win easily because of its flexibility" data-r="a robot dog handles dense city terrain better between buildings" data-note-en="Keep durability; drop the unclear fight / flexibility idea. Use terrain / buildings." data-note-yue="保留耐用；刪走亂嘅 fight／flexibility。用 terrain／buildings。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">if you had a fight with a person having a drone, you would win easily because of its flexibility</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Lastly," data-r="Last but not least," data-note-en="Use Last but not least for the final reason." data-note-yue="最後一點用 Last but not least。">Lastly,</span><span class="flip-popup" role="tooltip"></span></span> it can make decisions for you, like what you need to do during times when you have no food. An animal companion is always beside you when you need it. A drone just flies with you, only <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="protecting you with weapons" data-r="watching from above, not helping you escape or find supplies" data-note-en="Softer contrast; try escape / supply from the word bank." data-note-yue="對比柔啲；試字庫 escape／supply。">protecting you with weapons</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Lastly," data-r="Last but not least," data-note-en="Use Last but not least for the final reason." data-note-yue="最後一點用 Last but not least。" data-hint-en="Look at &#x27;Lastly&#x27;. What should it be?" data-hint-yue="睇下「Lastly」，諗下應該點改？">Lastly,</span><span class="flip-popup" role="tooltip"></span></span> it can make decisions for you, like what you need to do during times when you have no food. An animal companion is always beside you when you need it. A drone just flies with you, only <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="protecting you with weapons" data-r="watching from above, not helping you escape or find supplies" data-note-en="Softer contrast; try escape / supply from the word bank." data-note-yue="對比柔啲；試字庫 escape／supply。" data-hint-en="Look at &#x27;protecting&#x27;, &#x27;with&#x27;, &#x27;weapons&#x27;. What should they be?" data-hint-yue="睇下 &#x27;protecting&#x27;, &#x27;with&#x27;, &#x27;weapons&#x27;，諗下應該點改？">protecting you with weapons</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="In a whole," data-r="In conclusion," data-note-en="In a whole is wrong — use In conclusion." data-note-yue="In a whole 錯 — 用 In conclusion。">In a whole,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="you can choose anything" data-r="drones are less useful than robot dogs" data-note-en="Restate more/less useful — do not leave the ending open." data-note-yue="重申 more／less useful — 結尾唔好開放。">you can choose anything</span><span class="flip-popup" role="tooltip"></span></span> after reading my work though. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="It&amp;apos;s your own opinion after all." data-r="for my own survival in wartime Hong Kong." data-note-en="Finish on your survival view, not &lsquo;any opinion is fine.&rsquo;" data-note-yue="用你嘅生存立場收結，唔好話邊個意見都得。">It&apos;s your own opinion after all.</span><span class="flip-popup" role="tooltip"></span></span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="In a whole," data-r="In conclusion," data-note-en="In a whole is wrong — use In conclusion." data-note-yue="In a whole 錯 — 用 In conclusion。" data-hint-en="Look at &#x27;a&#x27;, &#x27;whole&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;whole&#x27;，諗下應該點改？">In a whole,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="you can choose anything" data-r="drones are less useful than robot dogs" data-note-en="Restate more/less useful — do not leave the ending open." data-note-yue="重申 more／less useful — 結尾唔好開放。" data-hint-en="Look at &#x27;you&#x27;, &#x27;can&#x27;, &#x27;choose&#x27;, &#x27;anything&#x27;. What should they be?" data-hint-yue="睇下 &#x27;you&#x27;, &#x27;can&#x27;, &#x27;choose&#x27;, &#x27;anything&#x27;，諗下應該點改？">you can choose anything</span><span class="flip-popup" role="tooltip"></span></span> after reading my work though. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="It&amp;apos;s your own opinion after all." data-r="for my own survival in wartime Hong Kong." data-note-en="Finish on your survival view, not &lsquo;any opinion is fine.&rsquo;" data-note-yue="用你嘅生存立場收結，唔好話邊個意見都得。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">It&apos;s your own opinion after all.</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -271,7 +281,7 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -279,37 +289,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -319,85 +313,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

@@ -109,6 +109,51 @@
       margin: 0 0 0.5rem;
       font-size: 0.88rem;
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -152,19 +197,19 @@
 
     <section class="box">
       <div class="letter">
-        <h3>Letter to Amy<span class="flip" tabindex="0" role="button" data-w="-" data-r=" —">-</span> convince her not to go.</h3>
+        <h3>Letter to Amy<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="-" data-r=" —" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27; —&#x27;. Compare it with the original." data-note-yue="改正字句：「 —」。同原本對比下，睇下有咩唔同。">-</span><span class="flip-popup" role="tooltip"></span></span> convince her not to go.</h3>
 
-        <p>Dear <span class="flip" tabindex="0" role="button" data-w="Amy" data-r="Amy,">Amy</span></p>
+        <p>Dear <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Amy" data-r="Amy," data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;Amy,&#x27;. Compare it with the original." data-note-yue="改正字句：「Amy,」。同原本對比下，睇下有咩唔同。">Amy</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>I've heard that <span class="flip" tabindex="0" role="button" data-w="you'll be back to" data-r="you're planning to return to">you'll be back to</span> the late 1980s <span class="flip" tabindex="0" role="button" data-w="in" data-r="and visit">in</span> Kowloon Walled City for one day. <span class="flip" tabindex="0" role="button" data-w="However I" data-r="However, I">However I</span> really think that it's a bad idea because the living environment was awful, <span class="flip" tabindex="0" role="button" data-w="overcrowding and there were a lot of criminal activities" data-r="the place was severely overcrowded, and there was a lot of criminal activity">overcrowding and there were a lot of criminal activities</span>! I think you should think twice before you go<span class="flip" tabindex="0" role="button" data-w="!" data-r=".">!</span></p>
+        <p>I've heard that <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="you'll be back to" data-r="you're planning to return to" data-hint-en="Look at &#x27;you&#x27;ll&#x27;, &#x27;be&#x27;, &#x27;back&#x27;. What should they be?" data-hint-yue="睇下 &#x27;you&#x27;ll&#x27;, &#x27;be&#x27;, &#x27;back&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;you&#x27;re planning to return to&#x27;. Compare it with the original." data-note-yue="改正字句：「you&#x27;re planning to return to」。同原本對比下，睇下有咩唔同。">you'll be back to</span><span class="flip-popup" role="tooltip"></span></span> the late 1980s <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="in" data-r="and visit" data-hint-en="Look at &#x27;in&#x27;. What should it be?" data-hint-yue="睇下「in」，諗下應該點改？" data-note-en="Corrected wording: &#x27;and visit&#x27;. Compare it with the original." data-note-yue="改正字句：「and visit」。同原本對比下，睇下有咩唔同。">in</span><span class="flip-popup" role="tooltip"></span></span> Kowloon Walled City for one day. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="However I" data-r="However, I" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;However, I&#x27;. Compare it with the original." data-note-yue="改正字句：「However, I」。同原本對比下，睇下有咩唔同。">However I</span><span class="flip-popup" role="tooltip"></span></span> really think that it's a bad idea because the living environment was awful, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="overcrowding and there were a lot of criminal activities" data-r="the place was severely overcrowded, and there was a lot of criminal activity" data-hint-en="Look at &#x27;overcrowding&#x27;, &#x27;were&#x27;, &#x27;activities&#x27;. What should they be?" data-hint-yue="睇下 &#x27;overcrowding&#x27;, &#x27;were&#x27;, &#x27;activities&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;the place was severely overcrowded, and there was a lot of criminal activity&#x27;. Compare it with the original." data-note-yue="改正字句：「the place was severely overcrowded, and there was a lot of criminal activity」。同原本對比下，睇下有咩唔同。">overcrowding and there were a lot of criminal activities</span><span class="flip-popup" role="tooltip"></span></span>! I think you should think twice before you go<span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="!" data-r="." data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。" data-note-en="Corrected wording: &#x27;.&#x27;. Compare it with the original." data-note-yue="改正字句：「.」。同原本對比下，睇下有咩唔同。">!</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>First of all, <span class="flip" tabindex="0" role="button" data-w="the people" data-r="many people">the people</span> who lived in Kowloon Walled City had a <span class="flip" tabindex="0" role="button" data-w="bad hygiene mindset" data-r="poor hygiene habits">bad hygiene mindset</span>. They threw their rubbish <span class="flip" tabindex="0" role="button" data-w="on the rooftop of the buildings, there were only 3 water pipes supply for If I were you, I won't let me get a chance to get there! &quot;around 50000 residents in there." data-r="onto the rooftops, and there were only three water pipes for about 50,000 residents. If I were you, I wouldn't risk going there!">on the rooftop of the buildings, there were only 3 water pipes supply for If I were you, I won't let me get a chance to get there! "around 50000 residents in there.</span></p>
+        <p>First of all, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the people" data-r="many people" data-hint-en="Look at &#x27;the&#x27;. What should it be?" data-hint-yue="睇下「the」，諗下應該點改？" data-note-en="Corrected wording: &#x27;many people&#x27;. Compare it with the original." data-note-yue="改正字句：「many people」。同原本對比下，睇下有咩唔同。">the people</span><span class="flip-popup" role="tooltip"></span></span> who lived in Kowloon Walled City had a <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="bad hygiene mindset" data-r="poor hygiene habits" data-hint-en="Look at &#x27;bad&#x27;, &#x27;mindset&#x27;. What should they be?" data-hint-yue="睇下 &#x27;bad&#x27;, &#x27;mindset&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;poor hygiene habits&#x27;. Compare it with the original." data-note-yue="改正字句：「poor hygiene habits」。同原本對比下，睇下有咩唔同。">bad hygiene mindset</span><span class="flip-popup" role="tooltip"></span></span>. They threw their rubbish <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="on the rooftop of the buildings, there were only 3 water pipes supply for If I were you, I won't let me get a chance to get there! &quot;around 50000 residents in there." data-r="onto the rooftops, and there were only three water pipes for about 50,000 residents. If I were you, I wouldn't risk going there!" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;onto the rooftops, and there were only three water pipes for about 50,000 residents. If I were you, I wouldn&#x27;t risk going there!&#x27;. Compare it with the original." data-note-yue="改正字句：「onto the rooftops, and there were only three water pipes for about 50,000 residents. If I were you, I wouldn&#x27;t risk going there!」。同原本對比下，睇下有咩唔同。">on the rooftop of the buildings, there were only 3 water pipes supply for If I were you, I won't let me get a chance to get there! "around 50000 residents in there.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>Secondly, when you get there, <span class="flip" tabindex="0" role="button" data-w="I think that maybe you even can't walk with a small step" data-r="you might not even be able to take a single step easily">I think that maybe you even can't walk with a small step</span>! It's because <span class="flip" tabindex="0" role="button" data-w="their roads on Kaukon" data-r="the roads in Kowloon">their roads on Kaukon</span> Walled City were maze-like alleys. Their alleys were full of rubbish <span class="flip" tabindex="0" role="button" data-w="on each side. and dark" data-r="on both sides, and they were dark">on each side. and dark</span>. Imagine that <span class="flip" tabindex="0" role="button" data-w="around 50000 residents living in around 400 m2 areas" data-r="about 50,000 residents living in an area of roughly 400 m²">around 50000 residents living in around 400 m2 areas</span> in Kowloon Walled City! Therefore their houses were very <span class="flip" tabindex="0" role="button" data-w="close with" data-r="close to">close with</span> each other <span class="flip" tabindex="0" role="button" data-w="so their roads" data-r=", so the roads">so their roads</span> were very narrow and dark. <span class="flip" tabindex="0" role="button" data-w="What's more is that, can you believe that even though the density in Kowloon Walled City is high but they still have places to build school and church" data-r="What is more, can you believe that, even though the density in Kowloon Walled City was extremely high, they still found space to build schools and churches">What's more is that, can you believe that even though the density in Kowloon Walled City is high but they still have places to build school and church</span>! <span class="flip" tabindex="0" role="button" data-w="When I knew it, I unconsciously made a &quot;Uh!&quot; sound!" data-r="When I read that, I couldn't help saying, &ldquo;Uh!&rdquo;">When I knew it, I unconsciously made a "Uh!" sound!</span></p>
+        <p>Secondly, when you get there, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I think that maybe you even can't walk with a small step" data-r="you might not even be able to take a single step easily" data-hint-en="Read the highlighted phrase again. Check grammar, word order and spelling." data-hint-yue="重讀黃色字句，檢查文法、詞序同串法。" data-note-en="Corrected wording: &#x27;you might not even be able to take a single step easily&#x27;. Compare it with the original." data-note-yue="改正字句：「you might not even be able to take a single step easily」。同原本對比下，睇下有咩唔同。">I think that maybe you even can't walk with a small step</span><span class="flip-popup" role="tooltip"></span></span>! It's because <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="their roads on Kaukon" data-r="the roads in Kowloon" data-hint-en="Look at &#x27;their&#x27;, &#x27;on&#x27;, &#x27;Kaukon&#x27;. What should they be?" data-hint-yue="睇下 &#x27;their&#x27;, &#x27;on&#x27;, &#x27;Kaukon&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;the roads in Kowloon&#x27;. Compare it with the original." data-note-yue="改正字句：「the roads in Kowloon」。同原本對比下，睇下有咩唔同。">their roads on Kaukon</span><span class="flip-popup" role="tooltip"></span></span> Walled City were maze-like alleys. Their alleys were full of rubbish <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="on each side. and dark" data-r="on both sides, and they were dark" data-hint-en="Look at &#x27;each&#x27;, &#x27;side&#x27;. What should they be?" data-hint-yue="睇下 &#x27;each&#x27;, &#x27;side&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;on both sides, and they were dark&#x27;. Compare it with the original." data-note-yue="改正字句：「on both sides, and they were dark」。同原本對比下，睇下有咩唔同。">on each side. and dark</span><span class="flip-popup" role="tooltip"></span></span>. Imagine that <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="around 50000 residents living in around 400 m2 areas" data-r="about 50,000 residents living in an area of roughly 400 m²" data-hint-en="Look at &#x27;around&#x27;, &#x27;50000&#x27;, &#x27;m2&#x27;, &#x27;areas&#x27;. What should they be?" data-hint-yue="睇下 &#x27;around&#x27;, &#x27;50000&#x27;, &#x27;m2&#x27;, &#x27;areas&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;about 50,000 residents living in an area of roughly 400 m²&#x27;. Compare it with the original." data-note-yue="改正字句：「about 50,000 residents living in an area of roughly 400 m²」。同原本對比下，睇下有咩唔同。">around 50000 residents living in around 400 m2 areas</span><span class="flip-popup" role="tooltip"></span></span> in Kowloon Walled City! Therefore their houses were very <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="close with" data-r="close to" data-hint-en="Look at &#x27;with&#x27;. What should it be?" data-hint-yue="睇下「with」，諗下應該點改？" data-note-en="Corrected wording: &#x27;close to&#x27;. Compare it with the original." data-note-yue="改正字句：「close to」。同原本對比下，睇下有咩唔同。">close with</span><span class="flip-popup" role="tooltip"></span></span> each other <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="so their roads" data-r=", so the roads" data-hint-en="Look at &#x27;their&#x27;. What should it be?" data-hint-yue="睇下「their」，諗下應該點改？" data-note-en="Corrected wording: &#x27;, so the roads&#x27;. Compare it with the original." data-note-yue="改正字句：「, so the roads」。同原本對比下，睇下有咩唔同。">so their roads</span><span class="flip-popup" role="tooltip"></span></span> were very narrow and dark. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="What's more is that, can you believe that even though the density in Kowloon Walled City is high but they still have places to build school and church" data-r="What is more, can you believe that, even though the density in Kowloon Walled City was extremely high, they still found space to build schools and churches" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;What is more, can you believe that, even though the density in Kowloon Walled City was extremely high, they still found space to build schools and churches&#x27;. Compare it with the original." data-note-yue="改正字句：「What is more, can you believe that, even though the density in Kowloon Walled City was extremely high, they still found space to build schools and churches」。同原本對比下，睇下有咩唔同。">What's more is that, can you believe that even though the density in Kowloon Walled City is high but they still have places to build school and church</span><span class="flip-popup" role="tooltip"></span></span>! <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="When I knew it, I unconsciously made a &quot;Uh!&quot; sound!" data-r="When I read that, I couldn't help saying, &ldquo;Uh!&rdquo;" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;When I read that, I couldn&#x27;t help saying, “Uh!”&#x27;. Compare it with the original." data-note-yue="改正字句：「When I read that, I couldn&#x27;t help saying, “Uh!”」。同原本對比下，睇下有咩唔同。">When I knew it, I unconsciously made a "Uh!" sound!</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>Last but not least, <span class="flip" tabindex="0" role="button" data-w="criminal activities were legal" data-r="many illegal activities went unpunished">criminal activities were legal</span>, for example, they could buy or sell <span class="flip" tabindex="0" role="button" data-w="dogs meat" data-r="dog meat">dogs meat</span>, they could find a cheap dentist there to remove an aching wisdom <span class="flip" tabindex="0" role="button" data-w="touth without having licence?." data-r="tooth without a licence.">touth without having licence?.</span> <span class="flip" tabindex="0" role="button" data-w="It's because there weren't any regulations." data-r="That was because there weren't many regulations.">It's because there weren't any regulations.</span> Moreover, <span class="flip" tabindex="0" role="button" data-w="there were a lot of criminals living there" data-r="many criminals lived there">there were a lot of criminals living there</span>. Therefore there were a <span class="flip" tabindex="0" role="button" data-w="Iot" data-r="lot">Iot</span> of risks, <span class="flip" tabindex="0" role="button" data-w="You" data-r="you">You</span> need to stay safe while walking along the roads!</p>
+        <p>Last but not least, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="criminal activities were legal" data-r="many illegal activities went unpunished" data-hint-en="Look at &#x27;criminal&#x27;, &#x27;were&#x27;, &#x27;legal&#x27;. What should they be?" data-hint-yue="睇下 &#x27;criminal&#x27;, &#x27;were&#x27;, &#x27;legal&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;many illegal activities went unpunished&#x27;. Compare it with the original." data-note-yue="改正字句：「many illegal activities went unpunished」。同原本對比下，睇下有咩唔同。">criminal activities were legal</span><span class="flip-popup" role="tooltip"></span></span>, for example, they could buy or sell <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="dogs meat" data-r="dog meat" data-hint-en="Look at &#x27;dogs&#x27;. What should it be?" data-hint-yue="睇下「dogs」，諗下應該點改？" data-note-en="Corrected wording: &#x27;dog meat&#x27;. Compare it with the original." data-note-yue="改正字句：「dog meat」。同原本對比下，睇下有咩唔同。">dogs meat</span><span class="flip-popup" role="tooltip"></span></span>, they could find a cheap dentist there to remove an aching wisdom <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="touth without having licence?." data-r="tooth without a licence." data-hint-en="Look at &#x27;touth&#x27;, &#x27;having&#x27;. What should they be?" data-hint-yue="睇下 &#x27;touth&#x27;, &#x27;having&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;tooth without a licence.&#x27;. Compare it with the original." data-note-yue="改正字句：「tooth without a licence.」。同原本對比下，睇下有咩唔同。">touth without having licence?.</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="It's because there weren't any regulations." data-r="That was because there weren't many regulations." data-hint-en="Look at &#x27;It&#x27;s&#x27;, &#x27;any&#x27;. What should they be?" data-hint-yue="睇下 &#x27;It&#x27;s&#x27;, &#x27;any&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;That was because there weren&#x27;t many regulations.&#x27;. Compare it with the original." data-note-yue="改正字句：「That was because there weren&#x27;t many regulations.」。同原本對比下，睇下有咩唔同。">It's because there weren't any regulations.</span><span class="flip-popup" role="tooltip"></span></span> Moreover, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there were a lot of criminals living there" data-r="many criminals lived there" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;many criminals lived there&#x27;. Compare it with the original." data-note-yue="改正字句：「many criminals lived there」。同原本對比下，睇下有咩唔同。">there were a lot of criminals living there</span><span class="flip-popup" role="tooltip"></span></span>. Therefore there were a <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Iot" data-r="lot" data-hint-en="Look at &#x27;Iot&#x27;. What should it be?" data-hint-yue="睇下「Iot」，諗下應該點改？" data-note-en="Corrected wording: &#x27;lot&#x27;. Compare it with the original." data-note-yue="改正字句：「lot」。同原本對比下，睇下有咩唔同。">Iot</span><span class="flip-popup" role="tooltip"></span></span> of risks, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="You" data-r="you" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。" data-note-en="Corrected wording: &#x27;you&#x27;. Compare it with the original." data-note-yue="改正字句：「you」。同原本對比下，睇下有咩唔同。">You</span><span class="flip-popup" role="tooltip"></span></span> need to stay safe while walking along the roads!</p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="With these reasons that I write to you" data-r="For these reasons">With these reasons that I write to you</span>, I think you should reconsider before you go there. <span class="flip" tabindex="0" role="button" data-w="Don't feel regretful after going there!" data-r="Don't wait until you regret going!">Don't feel regretful after going there!</span> <span class="flip" tabindex="0" role="button" data-w="Write a letter to me after  making a final decision.  See you soon!" data-r="Write to me after you make a final decision. See you soon!">Write a letter to me after  making a final decision.  See you soon!</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="With these reasons that I write to you" data-r="For these reasons" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;For these reasons&#x27;. Compare it with the original." data-note-yue="改正字句：「For these reasons」。同原本對比下，睇下有咩唔同。">With these reasons that I write to you</span><span class="flip-popup" role="tooltip"></span></span>, I think you should reconsider before you go there. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Don't feel regretful after going there!" data-r="Don't wait until you regret going!" data-hint-en="Look at &#x27;feel&#x27;, &#x27;regretful&#x27;, &#x27;after&#x27;, &#x27;there&#x27;. What should they be?" data-hint-yue="睇下 &#x27;feel&#x27;, &#x27;regretful&#x27;, &#x27;after&#x27;, &#x27;there&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;Don&#x27;t wait until you regret going!&#x27;. Compare it with the original." data-note-yue="改正字句：「Don&#x27;t wait until you regret going!」。同原本對比下，睇下有咩唔同。">Don't feel regretful after going there!</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Write a letter to me after  making a final decision.  See you soon!" data-r="Write to me after you make a final decision. See you soon!" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;Write to me after you make a final decision. See you soon!&#x27;. Compare it with the original." data-note-yue="改正字句：「Write to me after you make a final decision. See you soon!」。同原本對比下，睇下有咩唔同。">Write a letter to me after  making a final decision.  See you soon!</span><span class="flip-popup" role="tooltip"></span></span></p>
 
         <p>Best wishes,<br>Michelle</p>
       </div>
@@ -172,44 +217,132 @@
 
     <section class="box">
       <h2>Comments</h2>
-      <p class="prompt">Your letter shows strong research and a clear three-part argument. The <strong>yellow</strong> bits are optional <strong>upgrades</strong> (only where something changes). Click a highlight to compare with a suggested wording.</p>
+      <p class="prompt">Your letter shows strong research and a clear three-part argument. The <strong>yellow</strong> bits are optional <strong>upgrades</strong> (only where something changes). Click a highlight to see a hint, then the correction and explanation.</p>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

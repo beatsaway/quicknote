@@ -155,6 +155,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -205,15 +250,15 @@
       <div class="letter">
         <h3>Why some people support the Great Firewall</h3>
 
-        <p>The Great Firewall is a <span class="flip" tabindex="0" role="button" data-w="wall-like system that prevents Chinese people from using social media from other countries" data-r="system that blocks many foreign websites and social media platforms">wall-like system that prevents Chinese people from using social media from other countries</span>, like Instagram, Facebook and even <span class="flip" tabindex="0" role="button" data-w="Youtube" data-r="YouTube">Youtube</span>. <span class="flip" tabindex="0" role="button" data-w="I will tell you three of my opinions about it." data-r="In this article, I will explain three reasons why some people think it is a good thing.">I will tell you three of my opinions about it.</span></p>
+        <p>The Great Firewall is a <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="wall-like system that prevents Chinese people from using social media from other countries" data-r="system that blocks many foreign websites and social media platforms" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;system that blocks many foreign websites and social media platforms&#x27;. Compare it with the original." data-note-yue="改正字句：「system that blocks many foreign websites and social media platforms」。同原本對比下，睇下有咩唔同。">wall-like system that prevents Chinese people from using social media from other countries</span><span class="flip-popup" role="tooltip"></span></span>, like Instagram, Facebook and even <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Youtube" data-r="YouTube" data-hint-en="Check the capital letters." data-hint-yue="檢查大細階。" data-note-en="Corrected wording: &#x27;YouTube&#x27;. Compare it with the original." data-note-yue="改正字句：「YouTube」。同原本對比下，睇下有咩唔同。">Youtube</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I will tell you three of my opinions about it." data-r="In this article, I will explain three reasons why some people think it is a good thing." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;In this article, I will explain three reasons why some people think it is a good thing.&#x27;. Compare it with the original." data-note-yue="改正字句：「In this article, I will explain three reasons why some people think it is a good thing.」。同原本對比下，睇下有咩唔同。">I will tell you three of my opinions about it.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="At first," data-r="First,">At first,</span> <span class="flip" tabindex="0" role="button" data-w="it could secure data on public Wi-Fi, that means" data-r="it can help improve online safety on public Wi-Fi. This means">it could secure data on public Wi-Fi, that means</span> <span class="flip" tabindex="0" role="button" data-w="the people there will only use the Internet from China" data-r="users mainly use approved domestic websites and services">the people there will only use the Internet from China</span>. I think it <span class="flip" tabindex="0" role="button" data-w="is quite secure from preventing any bad things happening in there" data-r="helps block harmful online content from spreading easily">is quite secure from preventing any bad things happening in there</span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="At first," data-r="First," data-hint-en="Look at &#x27;At&#x27;. What should it be?" data-hint-yue="睇下「At」，諗下應該點改？" data-note-en="Corrected wording: &#x27;First,&#x27;. Compare it with the original." data-note-yue="改正字句：「First,」。同原本對比下，睇下有咩唔同。">At first,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="it could secure data on public Wi-Fi, that means" data-r="it can help improve online safety on public Wi-Fi. This means" data-hint-en="Look at &#x27;could&#x27;, &#x27;secure&#x27;, &#x27;data&#x27;, &#x27;that&#x27;. What should they be?" data-hint-yue="睇下 &#x27;could&#x27;, &#x27;secure&#x27;, &#x27;data&#x27;, &#x27;that&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;it can help improve online safety on public Wi-Fi. This means&#x27;. Compare it with the original." data-note-yue="改正字句：「it can help improve online safety on public Wi-Fi. This means」。同原本對比下，睇下有咩唔同。">it could secure data on public Wi-Fi, that means</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="the people there will only use the Internet from China" data-r="users mainly use approved domestic websites and services" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;users mainly use approved domestic websites and services&#x27;. Compare it with the original." data-note-yue="改正字句：「users mainly use approved domestic websites and services」。同原本對比下，睇下有咩唔同。">the people there will only use the Internet from China</span><span class="flip-popup" role="tooltip"></span></span>. I think it <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="is quite secure from preventing any bad things happening in there" data-r="helps block harmful online content from spreading easily" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;helps block harmful online content from spreading easily&#x27;. Compare it with the original." data-note-yue="改正字句：「helps block harmful online content from spreading easily」。同原本對比下，睇下有咩唔同。">is quite secure from preventing any bad things happening in there</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p>Secondly, <span class="flip" tabindex="0" role="button" data-w="there might be misinformation in other countries that will make the Chinese feel stressed" data-r="foreign websites may spread misinformation, which could cause public anxiety">there might be misinformation in other countries that will make the Chinese feel stressed</span> and <span class="flip" tabindex="0" role="button" data-w="make things become serious" data-r="make social problems more serious">make things become serious</span>. <span class="flip" tabindex="0" role="button" data-w="Just because of the Great Firewall, those things won&amp;apos;t happen easily." data-r="The Great Firewall limits exposure to such content, so these problems are less likely to spread.">Just because of the Great Firewall, those things won&apos;t happen easily.</span></p>
+        <p>Secondly, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there might be misinformation in other countries that will make the Chinese feel stressed" data-r="foreign websites may spread misinformation, which could cause public anxiety" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;foreign websites may spread misinformation, which could cause public anxiety&#x27;. Compare it with the original." data-note-yue="改正字句：「foreign websites may spread misinformation, which could cause public anxiety」。同原本對比下，睇下有咩唔同。">there might be misinformation in other countries that will make the Chinese feel stressed</span><span class="flip-popup" role="tooltip"></span></span> and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="make things become serious" data-r="make social problems more serious" data-hint-en="Look at &#x27;things&#x27;, &#x27;become&#x27;. What should they be?" data-hint-yue="睇下 &#x27;things&#x27;, &#x27;become&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;make social problems more serious&#x27;. Compare it with the original." data-note-yue="改正字句：「make social problems more serious」。同原本對比下，睇下有咩唔同。">make things become serious</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="Just because of the Great Firewall, those things won&amp;apos;t happen easily." data-r="The Great Firewall limits exposure to such content, so these problems are less likely to spread." data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;The Great Firewall limits exposure to such content, so these problems are less likely to spread.&#x27;. Compare it with the original." data-note-yue="改正字句：「The Great Firewall limits exposure to such content, so these problems are less likely to spread.」。同原本對比下，睇下有咩唔同。">Just because of the Great Firewall, those things won&apos;t happen easily.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>Lastly, <span class="flip" tabindex="0" role="button" data-w="if you really want to get into other social media apps, be cautious, as the government created a complicated &amp;apos;list&amp;apos; before" data-r="supporters argue that the government keeps strict control before">if you really want to get into other social media apps, be cautious, as the government created a complicated &apos;list&apos; before</span> <span class="flip" tabindex="0" role="button" data-w="letting people in social media apps from other countries" data-r="letting people use foreign social media apps">letting people in social media apps from other countries</span>. The most famous one is VPN. You need a lot of personal information and <span class="flip" tabindex="0" role="button" data-w="a whole setting of instructions to get in" data-r="many steps and personal details to gain access legally">a whole setting of instructions to get in</span>. In addition, you have to pay for it.</p>
+        <p>Lastly, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="if you really want to get into other social media apps, be cautious, as the government created a complicated &amp;apos;list&amp;apos; before" data-r="supporters argue that the government keeps strict control before" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;supporters argue that the government keeps strict control before&#x27;. Compare it with the original." data-note-yue="改正字句：「supporters argue that the government keeps strict control before」。同原本對比下，睇下有咩唔同。">if you really want to get into other social media apps, be cautious, as the government created a complicated &apos;list&apos; before</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="letting people in social media apps from other countries" data-r="letting people use foreign social media apps" data-hint-en="Look at &#x27;in&#x27;, &#x27;from&#x27;, &#x27;other&#x27;, &#x27;countries&#x27;. What should they be?" data-hint-yue="睇下 &#x27;in&#x27;, &#x27;from&#x27;, &#x27;other&#x27;, &#x27;countries&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;letting people use foreign social media apps&#x27;. Compare it with the original." data-note-yue="改正字句：「letting people use foreign social media apps」。同原本對比下，睇下有咩唔同。">letting people in social media apps from other countries</span><span class="flip-popup" role="tooltip"></span></span>. The most famous one is VPN. You need a lot of personal information and <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="a whole setting of instructions to get in" data-r="many steps and personal details to gain access legally" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。" data-note-en="Corrected wording: &#x27;many steps and personal details to gain access legally&#x27;. Compare it with the original." data-note-yue="改正字句：「many steps and personal details to gain access legally」。同原本對比下，睇下有咩唔同。">a whole setting of instructions to get in</span><span class="flip-popup" role="tooltip"></span></span>. In addition, you have to pay for it.</p>
 
-        <p><span class="flip" tabindex="0" role="button" data-w="In a whole," data-r="Overall,">In a whole,</span> I think <span class="flip" tabindex="0" role="button" data-w="there a lot of advantages in the Great Firewall" data-r="there are many advantages to the Great Firewall">there a lot of advantages in the Great Firewall</span>. I hope more countries can <span class="flip" tabindex="0" role="button" data-w="make a setting like this!" data-r="create a similar system to protect online stability.">make a setting like this!</span></p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="In a whole," data-r="Overall," data-hint-en="Look at &#x27;In&#x27;, &#x27;a&#x27;, &#x27;whole&#x27;. What should they be?" data-hint-yue="睇下 &#x27;In&#x27;, &#x27;a&#x27;, &#x27;whole&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;Overall,&#x27;. Compare it with the original." data-note-yue="改正字句：「Overall,」。同原本對比下，睇下有咩唔同。">In a whole,</span><span class="flip-popup" role="tooltip"></span></span> I think <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="there a lot of advantages in the Great Firewall" data-r="there are many advantages to the Great Firewall" data-hint-en="Look at &#x27;a&#x27;, &#x27;lot&#x27;, &#x27;of&#x27;, &#x27;in&#x27;. What should they be?" data-hint-yue="睇下 &#x27;a&#x27;, &#x27;lot&#x27;, &#x27;of&#x27;, &#x27;in&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;there are many advantages to the Great Firewall&#x27;. Compare it with the original." data-note-yue="改正字句：「there are many advantages to the Great Firewall」。同原本對比下，睇下有咩唔同。">there a lot of advantages in the Great Firewall</span><span class="flip-popup" role="tooltip"></span></span>. I hope more countries can <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="make a setting like this!" data-r="create a similar system to protect online stability." data-hint-en="Look at &#x27;make&#x27;, &#x27;setting&#x27;, &#x27;like&#x27;, &#x27;this&#x27;. What should they be?" data-hint-yue="睇下 &#x27;make&#x27;, &#x27;setting&#x27;, &#x27;like&#x27;, &#x27;this&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;create a similar system to protect online stability.&#x27;. Compare it with the original." data-note-yue="改正字句：「create a similar system to protect online stability.」。同原本對比下，睇下有咩唔同。">make a setting like this!</span><span class="flip-popup" role="tooltip"></span></span></p>
       </div>
     </section>
 
@@ -248,41 +293,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

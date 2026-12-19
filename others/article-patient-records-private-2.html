@@ -148,6 +148,51 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-correct.show-note { box-shadow: 0 0 0 2px var(--accent, #1565c0); }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      top: calc(100% + 6px);
+      min-width: 14rem;
+      max-width: 18rem;
+      padding: 0.55rem 0.65rem;
+      background: #fff;
+      border: 1px solid var(--accent, #1565c0);
+      border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text, #1a1a1a);
+    }
+    .flip-popup.show { display: block; cursor: pointer; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-popup .note-en,
+    .flip-popup .note-yue { margin: 0 0 0.45rem; }
+    .flip-popup .note-yue:last-child { margin-bottom: 0; }
+    .flip-popup .lang-tag {
+      display: inline-block;
+      margin-right: 0.3rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
+    .flip-wrap {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+    }
   </style>
 </head>
 <body>
@@ -197,9 +242,9 @@
 
         <p>At first, the patient wouldn&apos;t want their medical data getting leaked out and make other people see it. Even if it&apos;s just normal diseases, they may not want anything (like their name) to be seen.</p>
 
-        <p>Next, the patient&apos;s account might be <span class="flip" tabindex="0" role="button" data-w="hacked by the doctor" data-r="hacked by criminals">hacked by the doctor</span> even though there&apos;s just a little information about the patient. After a while, his/her money will be taken. It is also very hard to get the money back. <span class="flip" tabindex="0" role="button" data-w="I think the only solution is to work harder then." data-r="">I think the only solution is to work harder then.</span></p>
+        <p>Next, the patient&apos;s account might be <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="hacked by the doctor" data-r="hacked by criminals" data-hint-en="Look at &#x27;the&#x27;, &#x27;doctor&#x27;. What should they be?" data-hint-yue="睇下 &#x27;the&#x27;, &#x27;doctor&#x27;，諗下應該點改？" data-note-en="Corrected wording: &#x27;hacked by criminals&#x27;. Compare it with the original." data-note-yue="改正字句：「hacked by criminals」。同原本對比下，睇下有咩唔同。">hacked by the doctor</span><span class="flip-popup" role="tooltip"></span></span> even though there&apos;s just a little information about the patient. After a while, his/her money will be taken. It is also very hard to get the money back. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="I think the only solution is to work harder then." data-r="" data-hint-en="Look closely at the highlighted phrase and check the grammar." data-hint-yue="仔細睇黃色字句嘅文法。" data-note-en="Corrected wording: &#x27;&#x27;. Compare it with the original." data-note-yue="改正字句：「」。同原本對比下，睇下有咩唔同。">I think the only solution is to work harder then.</span><span class="flip-popup" role="tooltip"></span></span></p>
 
-        <p>Hospitals can create some anti-scamming apps to <span class="flip" tabindex="0" role="button" data-w="prevent doctors from hacking into a patient&amp;apos;s account" data-r="stop hackers breaking into patient accounts">prevent doctors from hacking into a patient&apos;s account</span>. The government can call the citizens to focus while seeing a doctor. That means if they did anything that felt suspicious, they should be aware of the doctor.</p>
+        <p>Hospitals can create some anti-scamming apps to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" data-w="prevent doctors from hacking into a patient&amp;apos;s account" data-r="stop hackers breaking into patient accounts" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。" data-note-en="Corrected wording: &#x27;stop hackers breaking into patient accounts&#x27;. Compare it with the original." data-note-yue="改正字句：「stop hackers breaking into patient accounts」。同原本對比下，睇下有咩唔同。">prevent doctors from hacking into a patient&apos;s account</span><span class="flip-popup" role="tooltip"></span></span>. The government can call the citizens to focus while seeing a doctor. That means if they did anything that felt suspicious, they should be aware of the doctor.</p>
       </div>
     </section>
 
@@ -226,43 +271,129 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
     t.innerHTML = s;
     return t.value;
   }
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    if (w === null) return;
-    var rAttr = el.getAttribute('data-r');
-    if (rAttr === null) return;
-    w = decode(w);
-    var r = decode(rAttr);
-    el.classList.toggle('show-correct', el.textContent === r);
+
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
-  function toggle(el) {
-    var w = el.getAttribute('data-w');
-    if (w === null) return;
-    var rAttr = el.getAttribute('data-r');
-    if (rAttr === null) return;
-    w = decode(w);
-    var r = decode(rAttr);
-    el.textContent = el.textContent === r ? w : r;
-    syncClass(el);
+
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
+    popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
+    if (en) {
+      var pEn = document.createElement('p');
+      pEn.className = 'note-en';
+      pEn.innerHTML = '<span class="lang-tag">EN</span>' + en;
+      popup.appendChild(pEn);
+    }
+    if (yue) {
+      var pYue = document.createElement('p');
+      pYue.className = 'note-yue';
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
+      popup.appendChild(pYue);
+    }
   }
+
+  function paint(el, state) {
+    var w = decode(el.getAttribute('data-w') || '');
+    var r = decode(el.getAttribute('data-r') || '');
+    if (!w || !r) return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
+    }
+  }
+
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
+
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
+  }
+
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
-    el.addEventListener('click', function () { toggle(el); });
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
+    el.addEventListener('click', function (e) {
+      e.stopPropagation();
+      advance(el);
+    });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        toggle(el);
+        advance(el);
       }
     });
+  });
+
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
+    popup.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

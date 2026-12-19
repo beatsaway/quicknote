@@ -190,6 +190,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -204,7 +214,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria.</strong> Three named qualities. Each one explained. A close that points at a real teacher.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written. The stars around the three labels are the draft's markdown, and the yellow shows the cleaner form.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time. Click the comment box, elsewhere, or green again to hide it. Click green with comment open to go back to yellow.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -242,15 +252,15 @@
       <div class="letter">
         <h3>What makes a good teacher?</h3>
 
-        <p>A good teacher goes beyond <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="entertainment" data-r="entertaining" data-note-en="A teacher entertains. After goes beyond, the -ing form names the activity itself." data-note-yue="老師係做 entertaining 呢個動作。goes beyond 後面用 -ing 形式。">entertainment</span><span class="flip-popup" role="tooltip"></span></span>&mdash;they challenge, believe in, and make a lasting impact on students. Three essential qualities define such teachers:</p>
+        <p>A good teacher goes beyond <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="entertainment" data-r="entertaining" data-note-en="A teacher entertains. After goes beyond, the -ing form names the activity itself." data-note-yue="老師係做 entertaining 呢個動作。goes beyond 後面用 -ing 形式。" data-hint-en="Look at &#x27;entertainment&#x27;. What should it be?" data-hint-yue="睇下「entertainment」，諗下應該點改？">entertainment</span><span class="flip-popup" role="tooltip"></span></span>&mdash;they challenge, believe in, and make a lasting impact on students. Three essential qualities define such teachers:</p>
 
-        <p><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="*1. Keen Observation:*" data-r="1. Keen Observation." data-note-en="Drop the stars and the colon. The label is a heading, and the explanation is a new sentence." data-note-yue="唔要星號同冒號。標題係小標題，解釋另起一句。">*1. Keen Observation:*</span><span class="flip-popup" role="tooltip"></span></span></strong> Great teachers pay close attention, scanning the classroom for students who need support. They <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="recognize" data-r="recognise" data-note-en="HK and UK spelling. Six letters after re, no z." data-note-yue="港／英式串法。re 後面用 s，唔用 z。">recognize</span><span class="flip-popup" role="tooltip"></span></span> those who struggle in silence or finish early, ensuring that no student fades into the background. Every student feels seen and valued.</p>
+        <p><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="*1. Keen Observation:*" data-r="1. Keen Observation." data-note-en="Drop the stars and the colon. The label is a heading, and the explanation is a new sentence." data-note-yue="唔要星號同冒號。標題係小標題，解釋另起一句。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">*1. Keen Observation:*</span><span class="flip-popup" role="tooltip"></span></span></strong> Great teachers pay close attention, scanning the classroom for students who need support. They <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="recognize" data-r="recognise" data-note-en="HK and UK spelling. Six letters after re, no z." data-note-yue="港／英式串法。re 後面用 s，唔用 z。" data-hint-en="Look at &#x27;recognize&#x27;. What should it be?" data-hint-yue="睇下「recognize」，諗下應該點改？">recognize</span><span class="flip-popup" role="tooltip"></span></span> those who struggle in silence or finish early, ensuring that no student fades into the background. Every student feels seen and valued.</p>
 
-        <p><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="*2. Empathetic Encouragement:*" data-r="2. Empathetic Encouragement." data-note-en="Same fix as point one. A clean label needs no stars and no colon." data-note-yue="同第一點一樣。標題唔使星號同冒號。">*2. Empathetic Encouragement:*</span><span class="flip-popup" role="tooltip"></span></span></strong> They show care and support, especially in challenging situations. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Rather than criticize," data-r="Rather than criticizing," data-note-en="Rather than takes the -ing form when it opens the sentence. There is no verb in front for criticize to match." data-note-yue="rather than 放句首要接 -ing。前面冇動詞，criticize 冇得對應。">Rather than criticize,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="inspiring teachers" data-r="great teachers" data-note-en="Keep one name for teachers. Point one already calls them great teachers." data-note-yue="老師嘅名稱要統一。第一點已經用 great teachers。">inspiring teachers</span><span class="flip-popup" role="tooltip"></span></span> respond patiently, breaking down concepts until students understand. They create an environment where mistakes are viewed as opportunities for growth, allowing students to learn without fear.</p>
+        <p><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="*2. Empathetic Encouragement:*" data-r="2. Empathetic Encouragement." data-note-en="Same fix as point one. A clean label needs no stars and no colon." data-note-yue="同第一點一樣。標題唔使星號同冒號。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">*2. Empathetic Encouragement:*</span><span class="flip-popup" role="tooltip"></span></span></strong> They show care and support, especially in challenging situations. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Rather than criticize," data-r="Rather than criticizing," data-note-en="Rather than takes the -ing form when it opens the sentence. There is no verb in front for criticize to match." data-note-yue="rather than 放句首要接 -ing。前面冇動詞，criticize 冇得對應。" data-hint-en="Look at &#x27;criticize&#x27;. What should it be?" data-hint-yue="睇下「criticize」，諗下應該點改？">Rather than criticize,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="inspiring teachers" data-r="great teachers" data-note-en="Keep one name for teachers. Point one already calls them great teachers." data-note-yue="老師嘅名稱要統一。第一點已經用 great teachers。" data-hint-en="Look at &#x27;inspiring&#x27;. What should it be?" data-hint-yue="睇下「inspiring」，諗下應該點改？">inspiring teachers</span><span class="flip-popup" role="tooltip"></span></span> respond patiently, breaking down concepts until students understand. They create an environment where mistakes are viewed as opportunities for growth, allowing students to learn without fear.</p>
 
-        <p><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="*3. Adaptability:*" data-r="3. Adaptability." data-note-en="Same again. Three clean labels read as one set." data-note-yue="第三點都一樣。三個標題齊款先似一套。">*3. Adaptability:*</span><span class="flip-popup" role="tooltip"></span></span></strong> Understanding that each student learns differently, great teachers adjust their methods to fit individual styles. They employ various teaching techniques&mdash;lectures, group work, and hands-on activities&mdash;while monitoring student responses to maintain engagement and facilitate learning.</p>
+        <p><strong><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="*3. Adaptability:*" data-r="3. Adaptability." data-note-en="Same again. Three clean labels read as one set." data-note-yue="第三點都一樣。三個標題齊款先似一套。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">*3. Adaptability:*</span><span class="flip-popup" role="tooltip"></span></span></strong> Understanding that each student learns differently, great teachers adjust their methods to fit individual styles. They employ various teaching techniques&mdash;lectures, group work, and hands-on activities&mdash;while monitoring student responses to maintain engagement and facilitate learning.</p>
 
-        <p>Such teachers, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="like" data-r="such as" data-note-en="such as introduces examples. like compares one thing with another." data-note-yue="舉例用 such as。like 係比較。">like</span><span class="flip-popup" role="tooltip"></span></span> my primary school English <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="teacher Mrs. Lin," data-r="teacher, Mrs. Lin," data-note-en="Add the missing comma before the name. Mrs. Lin renames your teacher, so the name sits between two commas." data-note-yue="名字前面漏咗逗號。Mrs. Lin 係補充，要夾喺兩個逗號中間。">teacher Mrs. Lin,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="instill" data-r="instil" data-note-en="HK and UK spelling. One l, not two." data-note-yue="港／英式串法。一個 l，唔係兩個。">instill</span><span class="flip-popup" role="tooltip"></span></span> courage and belief in their students.</p>
+        <p>Such teachers, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="like" data-r="such as" data-note-en="such as introduces examples. like compares one thing with another." data-note-yue="舉例用 such as。like 係比較。" data-hint-en="Look at &#x27;like&#x27;. What should it be?" data-hint-yue="睇下「like」，諗下應該點改？">like</span><span class="flip-popup" role="tooltip"></span></span> my primary school English <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="teacher Mrs. Lin," data-r="teacher, Mrs. Lin," data-note-en="Add the missing comma before the name. Mrs. Lin renames your teacher, so the name sits between two commas." data-note-yue="名字前面漏咗逗號。Mrs. Lin 係補充，要夾喺兩個逗號中間。" data-hint-en="Check the punctuation and spacing." data-hint-yue="檢查標點同空格。">teacher Mrs. Lin,</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="instill" data-r="instil" data-note-en="HK and UK spelling. One l, not two." data-note-yue="港／英式串法。一個 l，唔係兩個。" data-hint-en="Look at &#x27;instill&#x27;. What should it be?" data-hint-yue="睇下「instill」，諗下應該點改？">instill</span><span class="flip-popup" role="tooltip"></span></span> courage and belief in their students.</p>
       </div>
     </section>
 
@@ -285,7 +295,7 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -293,45 +303,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-    var rect = popup.getBoundingClientRect();
-    if (rect.right > window.innerWidth - 8) {
-      popup.style.left = 'auto';
-      popup.style.right = '0';
-    } else {
-      popup.style.left = '0';
-      popup.style.right = 'auto';
-    }
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -341,85 +327,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

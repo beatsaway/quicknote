@@ -190,6 +190,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -204,7 +214,7 @@
       <ul class="task-bullets">
         <li><strong>Success criteria.</strong> Clear stance. Examples. A short conclusion.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits. The rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> to green plus comment. Only one comment at a time.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -239,15 +249,15 @@
       <div class="letter">
         <h3>The school rules</h3>
 
-        <p>What do you think of the school rules? <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Is it strict or lenient?" data-r="Are they strict or lenient?" data-note-en="rules is plural, so Are they." data-note-yue="rules 係複數，用 Are they。">Is it strict or lenient?</span><span class="flip-popup" role="tooltip"></span></span> For me, I think <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="it's quite strict sometimes, especially appearence" data-r="they are quite strict sometimes, especially the appearance rules" data-note-en="they = the rules. Spelling: appearance." data-note-yue="they = 校規。串法：appearance。">it's quite strict sometimes, especially appearence</span><span class="flip-popup" role="tooltip"></span></span>! However, I think there are also some rules <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="quite good" data-r="that are quite good" data-note-en="that are quite good completes the sentence." data-note-yue="that are quite good 令句子完整。">quite good</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>What do you think of the school rules? <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Is it strict or lenient?" data-r="Are they strict or lenient?" data-note-en="rules is plural, so Are they." data-note-yue="rules 係複數，用 Are they。" data-hint-en="Look at &#x27;Is&#x27;, &#x27;it&#x27;. What should they be?" data-hint-yue="睇下 &#x27;Is&#x27;, &#x27;it&#x27;，諗下應該點改？">Is it strict or lenient?</span><span class="flip-popup" role="tooltip"></span></span> For me, I think <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="it's quite strict sometimes, especially appearence" data-r="they are quite strict sometimes, especially the appearance rules" data-note-en="they = the rules. Spelling: appearance." data-note-yue="they = 校規。串法：appearance。" data-hint-en="Look at &#x27;it&#x27;s&#x27;, &#x27;appearence&#x27;. What should they be?" data-hint-yue="睇下 &#x27;it&#x27;s&#x27;, &#x27;appearence&#x27;，諗下應該點改？">it's quite strict sometimes, especially appearence</span><span class="flip-popup" role="tooltip"></span></span>! However, I think there are also some rules <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="quite good" data-r="that are quite good" data-note-en="that are quite good completes the sentence." data-note-yue="that are quite good 令句子完整。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">quite good</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="For me, I think the appetirence rules are really strict" data-r="First of all, I think the appearance rules are really strict" data-note-en="First of all for your first example. Spelling: appearance. You already said For me." data-note-yue="第一個例子用 First of all。串法：appearance。開頭已講過 For me。">For me, I think the appetirence rules are really strict</span><span class="flip-popup" role="tooltip"></span></span>! For example, the fringe <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="cannot over the eyebrowns" data-r="cannot go over the eyebrows" data-note-en="cannot go over. Spelling: eyebrows." data-note-yue="cannot go over。串法：eyebrows。">cannot over the eyebrowns</span><span class="flip-popup" role="tooltip"></span></span>, which our <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="disclipired teachers and prefect alway- catch me" data-r="disciplined teachers and prefects always catch me for" data-note-en="disciplined. prefects (plural). always. catch me for (need for)." data-note-yue="disciplined。prefects（複數）。always。catch me for。">disclipired teachers and prefect alway- catch me</span><span class="flip-popup" role="tooltip"></span></span>! I really hate it! I think if it <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="won't disturb others, then why they should catch us" data-r="does not disturb others, why should they catch us" data-note-en="does not for a general rule. why should they (question word order)." data-note-yue="一般規則用 does not。why should they（問句詞序）。">won't disturb others, then why they should catch us</span><span class="flip-popup" role="tooltip"></span></span>?</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="For me, I think the appetirence rules are really strict" data-r="First of all, I think the appearance rules are really strict" data-note-en="First of all for your first example. Spelling: appearance. You already said For me." data-note-yue="第一個例子用 First of all。串法：appearance。開頭已講過 For me。" data-hint-en="Look at &#x27;For&#x27;, &#x27;me&#x27;, &#x27;appetirence&#x27;. What should they be?" data-hint-yue="睇下 &#x27;For&#x27;, &#x27;me&#x27;, &#x27;appetirence&#x27;，諗下應該點改？">For me, I think the appetirence rules are really strict</span><span class="flip-popup" role="tooltip"></span></span>! For example, the fringe <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="cannot over the eyebrowns" data-r="cannot go over the eyebrows" data-note-en="cannot go over. Spelling: eyebrows." data-note-yue="cannot go over。串法：eyebrows。" data-hint-en="Look at &#x27;eyebrowns&#x27;. What should it be?" data-hint-yue="睇下「eyebrowns」，諗下應該點改？">cannot over the eyebrowns</span><span class="flip-popup" role="tooltip"></span></span>, which our <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="disclipired teachers and prefect alway- catch me" data-r="disciplined teachers and prefects always catch me for" data-note-en="disciplined. prefects (plural). always. catch me for (need for)." data-note-yue="disciplined。prefects（複數）。always。catch me for。" data-hint-en="Look at &#x27;disclipired&#x27;, &#x27;prefect&#x27;, &#x27;alway&#x27;. What should they be?" data-hint-yue="睇下 &#x27;disclipired&#x27;, &#x27;prefect&#x27;, &#x27;alway&#x27;，諗下應該點改？">disclipired teachers and prefect alway- catch me</span><span class="flip-popup" role="tooltip"></span></span>! I really hate it! I think if it <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="won't disturb others, then why they should catch us" data-r="does not disturb others, why should they catch us" data-note-en="does not for a general rule. why should they (question word order)." data-note-yue="一般規則用 does not。why should they（問句詞序）。" data-hint-en="Look at &#x27;won&#x27;t&#x27;, &#x27;then&#x27;. What should they be?" data-hint-yue="睇下 &#x27;won&#x27;t&#x27;, &#x27;then&#x27;，諗下應該點改？">won't disturb others, then why they should catch us</span><span class="flip-popup" role="tooltip"></span></span>?</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="The second one is that we can't use phone during lunch time" data-r="Secondly, we cannot use phones during lunchtime" data-note-en="Secondly. phones (plural). lunchtime (one word)." data-note-yue="Secondly。phones（複數）。lunchtime（一個字）。">The second one is that we can't use phone during lunch time</span><span class="flip-popup" role="tooltip"></span></span>. We can only use <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="it during using coupons to buy lunch" data-r="them when we use coupons to buy lunch" data-note-en="them = phones. when we use (not during using)." data-note-yue="them = 手機。when we use（唔係 during using）。">it during using coupons to buy lunch</span><span class="flip-popup" role="tooltip"></span></span>. Our school said that they <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="scared we will lose the face-to-face relationships" data-r="are afraid we will lose face-to-face relationships" data-note-en="are afraid (not scared we). face-to-face relationships." data-note-yue="are afraid（唔係 scared we）。face-to-face relationships。">scared we will lose the face-to-face relationships</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="However I think it won't happened" data-r="However, I think that will not happen" data-note-en="Comma after However. will not happen (not happened)." data-note-yue="However 後面加逗號。will not happen（唔係 happened）。">However I think it won't happened</span><span class="flip-popup" role="tooltip"></span></span> because we also want to play and chat with friends during lunch time.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="The second one is that we can't use phone during lunch time" data-r="Secondly, we cannot use phones during lunchtime" data-note-en="Secondly. phones (plural). lunchtime (one word)." data-note-yue="Secondly。phones（複數）。lunchtime（一個字）。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">The second one is that we can't use phone during lunch time</span><span class="flip-popup" role="tooltip"></span></span>. We can only use <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="it during using coupons to buy lunch" data-r="them when we use coupons to buy lunch" data-note-en="them = phones. when we use (not during using)." data-note-yue="them = 手機。when we use（唔係 during using）。" data-hint-en="Look at &#x27;it&#x27;, &#x27;during&#x27;, &#x27;using&#x27;. What should they be?" data-hint-yue="睇下 &#x27;it&#x27;, &#x27;during&#x27;, &#x27;using&#x27;，諗下應該點改？">it during using coupons to buy lunch</span><span class="flip-popup" role="tooltip"></span></span>. Our school said that they <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="scared we will lose the face-to-face relationships" data-r="are afraid we will lose face-to-face relationships" data-note-en="are afraid (not scared we). face-to-face relationships." data-note-yue="are afraid（唔係 scared we）。face-to-face relationships。" data-hint-en="Look at &#x27;scared&#x27;, &#x27;the&#x27;. What should they be?" data-hint-yue="睇下 &#x27;scared&#x27;, &#x27;the&#x27;，諗下應該點改？">scared we will lose the face-to-face relationships</span><span class="flip-popup" role="tooltip"></span></span>. <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="However I think it won't happened" data-r="However, I think that will not happen" data-note-en="Comma after However. will not happen (not happened)." data-note-yue="However 後面加逗號。will not happen（唔係 happened）。" data-hint-en="Look at &#x27;it&#x27;, &#x27;won&#x27;t&#x27;, &#x27;happened&#x27;. What should they be?" data-hint-yue="睇下 &#x27;it&#x27;, &#x27;won&#x27;t&#x27;, &#x27;happened&#x27;，諗下應該點改？">However I think it won't happened</span><span class="flip-popup" role="tooltip"></span></span> because we also want to play and chat with friends during lunch time.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="What I like the most is that we can go out to eat lunch outside in Form. !!" data-r="What I like most is that we can go out for lunch in Form 1!" data-note-en="like most (drop the). Form 1. One exclamation mark. go out for lunch is enough." data-note-yue="like most（唔使 the）。Form 1。一個感嘆號。go out for lunch 就夠。">What I like the most is that we can go out to eat lunch outside in Form. !!</span><span class="flip-popup" role="tooltip"></span></span> It's because our class teacher said that our school <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="don't have any shopping malls nearby so they trust us won't forget to back to school" data-r="does not have any shopping malls nearby, so they trust we will not forget to come back to school" data-note-en="school does not (singular). come back (not back to). they trust we will not." data-note-yue="school does not（單數）。come back（唔係 back to）。they trust we will not。">don't have any shopping malls nearby so they trust us won't forget to back to school</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="What I like the most is that we can go out to eat lunch outside in Form. !!" data-r="What I like most is that we can go out for lunch in Form 1!" data-note-en="like most (drop the). Form 1. One exclamation mark. go out for lunch is enough." data-note-yue="like most（唔使 the）。Form 1。一個感嘆號。go out for lunch 就夠。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">What I like the most is that we can go out to eat lunch outside in Form. !!</span><span class="flip-popup" role="tooltip"></span></span> It's because our class teacher said that our school <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="don't have any shopping malls nearby so they trust us won't forget to back to school" data-r="does not have any shopping malls nearby, so they trust we will not forget to come back to school" data-note-en="school does not (singular). come back (not back to). they trust we will not." data-note-yue="school does not（單數）。come back（唔係 back to）。they trust we will not。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">don't have any shopping malls nearby so they trust us won't forget to back to school</span><span class="flip-popup" role="tooltip"></span></span>.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Although I know school rules are mostly strict but I know the school also want us to be good students and be plain but I hope they can strict rules to become less strict in some days" data-r="In conclusion, although I know school rules are mostly strict, I also know the school wants us to be good, well-behaved students. I still hope they can make some rules less strict someday" data-note-en="Do not use Although + but. wants (singular). well-behaved (not plain). make &hellip; less strict. someday." data-note-yue="唔好 Although + but。wants（單數）。well-behaved（唔係 plain）。make &hellip; less strict。someday。">Although I know school rules are mostly strict but I know the school also want us to be good students and be plain but I hope they can strict rules to become less strict in some days</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Although I know school rules are mostly strict but I know the school also want us to be good students and be plain but I hope they can strict rules to become less strict in some days" data-r="In conclusion, although I know school rules are mostly strict, I also know the school wants us to be good, well-behaved students. I still hope they can make some rules less strict someday" data-note-en="Do not use Although + but. wants (singular). well-behaved (not plain). make &hellip; less strict. someday." data-note-yue="唔好 Although + but。wants（單數）。well-behaved（唔係 plain）。make &hellip; less strict。someday。" data-hint-en="Some words may be extra or in the wrong form. Check what can change." data-hint-yue="可能有字多咗或者詞形錯，睇下邊度要改。">Although I know school rules are mostly strict but I know the school also want us to be good students and be plain but I hope they can strict rules to become less strict in some days</span><span class="flip-popup" role="tooltip"></span></span>.</p>
       </div>
     </section>
 
@@ -279,7 +289,7 @@
     </section>
   </main>
 
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -287,37 +297,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -327,85 +321,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>

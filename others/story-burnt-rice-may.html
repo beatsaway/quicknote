@@ -188,6 +188,16 @@
       letter-spacing: 0.04em;
       color: var(--accent);
     }
+    .flip.show-hint { box-shadow: 0 0 0 2px #f9a825; }
+    .flip.show-hint.show-note { box-shadow: 0 0 0 2px #f9a825; }
+    .flip-popup .note-title {
+      margin: 0 0 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent, #1565c0);
+    }
   </style>
 </head>
 <body>
@@ -202,7 +212,7 @@
       <ul class="task-bullets">
         <li>Retell the full story in English. Use past tense for what happened.</li>
         <li>Only short <strong>yellow</strong> phrases are suggested edits; the rest is the draft as written.</li>
-        <li>Click flow. <strong>Yellow</strong> &rarr; green + comment. Only one comment at a time. Click the comment box, elsewhere, or green again to hide it.</li>
+        <li>Click flow. <strong>Yellow</strong> &rarr; yellow + hint &rarr; green + explanation &rarr; yellow (original). Only one comment at a time.</li>
       </ul>
       <div class="word-list">
         <strong>Useful words</strong>
@@ -237,15 +247,15 @@
       <div class="letter">
         <h3>Burnt rice</h3>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Yesterday night," data-r="Last night," data-note-en="Last night is the natural English for 尋晚." data-note-yue="尋晚 用 Last night 最自然。">Yesterday night,</span><span class="flip-popup" role="tooltip"></span></span> May wanted to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="cook a meal to" data-r="cook a meal for" data-note-en="cook &hellip; for someone (not to)." data-note-yue="cook &hellip; for someone（唔係 to）。">cook a meal to</span><span class="flip-popup" role="tooltip"></span></span> her family.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Yesterday night," data-r="Last night," data-note-en="Last night is the natural English for 尋晚." data-note-yue="尋晚 用 Last night 最自然。" data-hint-en="Look at &#x27;Yesterday&#x27;. What should it be?" data-hint-yue="睇下「Yesterday」，諗下應該點改？">Yesterday night,</span><span class="flip-popup" role="tooltip"></span></span> May wanted to <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="cook a meal to" data-r="cook a meal for" data-note-en="cook &hellip; for someone (not to)." data-note-yue="cook &hellip; for someone（唔係 to）。" data-hint-en="Look at &#x27;to&#x27;. What should it be?" data-hint-yue="睇下「to」，諗下應該點改？">cook a meal to</span><span class="flip-popup" role="tooltip"></span></span> her family.</p>
 
-        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="She preoccupied" data-r="She was preoccupied" data-note-en="Need was + preoccupied (be + adjective)." data-note-yue="要 was + preoccupied。">She preoccupied</span><span class="flip-popup" role="tooltip"></span></span> with her iPhone, forgot to watch the stove.</p>
+        <p><span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="She preoccupied" data-r="She was preoccupied" data-note-en="Need was + preoccupied (be + adjective)." data-note-yue="要 was + preoccupied。" data-hint-en="A word may be missing. Check what needs to be added or changed." data-hint-yue="可能漏咗字，睇下要加或者改咩。">She preoccupied</span><span class="flip-popup" role="tooltip"></span></span> with her iPhone, forgot to watch the stove.</p>
 
-        <p>&ldquo;<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Why have burnt smell?" data-r="Why is there a burnt smell?" data-note-en="Natural question: Why is there a &hellip; smell?" data-note-yue="自然問法：Why is there a &hellip; smell?">Why have burnt smell?</span><span class="flip-popup" role="tooltip"></span></span>&rdquo; She <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="open" data-r="opened" data-note-en="Past tense: opened." data-note-yue="過去式：opened。">open</span><span class="flip-popup" role="tooltip"></span></span> the pot lid, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="discover" data-r="and discovered" data-note-en="Past tense + and links the two actions." data-note-yue="過去式；and 連接兩個動作。">discover</span><span class="flip-popup" role="tooltip"></span></span> the meal completely burnt.</p>
+        <p>&ldquo;<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="Why have burnt smell?" data-r="Why is there a burnt smell?" data-note-en="Natural question: Why is there a &hellip; smell?" data-note-yue="自然問法：Why is there a &hellip; smell?" data-hint-en="Look at &#x27;have&#x27;. What should it be?" data-hint-yue="睇下「have」，諗下應該點改？">Why have burnt smell?</span><span class="flip-popup" role="tooltip"></span></span>&rdquo; She <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="open" data-r="opened" data-note-en="Past tense: opened." data-note-yue="過去式：opened。" data-hint-en="Look at &#x27;open&#x27;. What should it be?" data-hint-yue="睇下「open」，諗下應該點改？">open</span><span class="flip-popup" role="tooltip"></span></span> the pot lid, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="discover" data-r="and discovered" data-note-en="Past tense + and links the two actions." data-note-yue="過去式；and 連接兩個動作。" data-hint-en="Look at &#x27;discover&#x27;. What should it be?" data-hint-yue="睇下「discover」，諗下應該點改？">discover</span><span class="flip-popup" role="tooltip"></span></span> the meal completely burnt.</p>
 
-        <p>She was so sad, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="feel" data-r="and felt" data-note-en="Past tense: felt. Add and." data-note-yue="過去式 felt；加 and。">feel</span><span class="flip-popup" role="tooltip"></span></span> useless. Her brother <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="sad" data-r="said," data-note-en="said (not sad). Typo / mix-up with 話." data-note-yue="said（唔係 sad）。同「話」搞亂咗。">sad</span><span class="flip-popup" role="tooltip"></span></span> &lsquo;<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="buy takeaway" data-r="Let&amp;apos;s order takeaway!" data-note-en="Brother suggests ordering takeaway — use Let&rsquo;s order &hellip;" data-note-yue="細佬提議叫外賣 — 用 Let&rsquo;s order &hellip;">buy takeaway</span><span class="flip-popup" role="tooltip"></span></span>&rsquo;.</p>
+        <p>She was so sad, <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="feel" data-r="and felt" data-note-en="Past tense: felt. Add and." data-note-yue="過去式 felt；加 and。" data-hint-en="Look at &#x27;feel&#x27;. What should it be?" data-hint-yue="睇下「feel」，諗下應該點改？">feel</span><span class="flip-popup" role="tooltip"></span></span> useless. Her brother <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="sad" data-r="said," data-note-en="said (not sad). Typo / mix-up with 話." data-note-yue="said（唔係 sad）。同「話」搞亂咗。" data-hint-en="Look at &#x27;sad&#x27;. What should it be?" data-hint-yue="睇下「sad」，諗下應該點改？">sad</span><span class="flip-popup" role="tooltip"></span></span> &lsquo;<span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="buy takeaway" data-r="Let&amp;apos;s order takeaway!" data-note-en="Brother suggests ordering takeaway — use Let&rsquo;s order &hellip;" data-note-yue="細佬提議叫外賣 — 用 Let&rsquo;s order &hellip;" data-hint-en="Look at &#x27;buy&#x27;. What should it be?" data-hint-yue="睇下「buy」，諗下應該點改？">buy takeaway</span><span class="flip-popup" role="tooltip"></span></span>&rsquo;.</p>
 
-        <p>They <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="buy" data-r="bought" data-note-en="Past tense: bought." data-note-yue="過去式：bought。">buy</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="one Pizza, one family eat so happy" data-r="a pizza, and the whole family ate happily" data-note-en="a pizza (not one Pizza); whole family + past tense ate." data-note-yue="a pizza；whole family + 過去式 ate。">one Pizza, one family eat so happy</span><span class="flip-popup" role="tooltip"></span></span>. May <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="sad" data-r="said" data-note-en="said again — May 話." data-note-yue="又係 said — May 話。">sad</span><span class="flip-popup" role="tooltip"></span></span> next time she will <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="focus cook a meal" data-r="focus when she cooks a meal" data-note-en="focus when &hellip; / concentrate on cooking — not focus cook." data-note-yue="focus when &hellip;／concentrate on cooking — 唔係 focus cook。">focus cook a meal</span><span class="flip-popup" role="tooltip"></span></span>.</p>
+        <p>They <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="buy" data-r="bought" data-note-en="Past tense: bought." data-note-yue="過去式：bought。" data-hint-en="Look at &#x27;buy&#x27;. What should it be?" data-hint-yue="睇下「buy」，諗下應該點改？">buy</span><span class="flip-popup" role="tooltip"></span></span> <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="one Pizza, one family eat so happy" data-r="a pizza, and the whole family ate happily" data-note-en="a pizza (not one Pizza); whole family + past tense ate." data-note-yue="a pizza；whole family + 過去式 ate。" data-hint-en="Look at &#x27;one&#x27;, &#x27;eat&#x27;, &#x27;so&#x27;, &#x27;happy&#x27;. What should they be?" data-hint-yue="睇下 &#x27;one&#x27;, &#x27;eat&#x27;, &#x27;so&#x27;, &#x27;happy&#x27;，諗下應該點改？">one Pizza, one family eat so happy</span><span class="flip-popup" role="tooltip"></span></span>. May <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="sad" data-r="said" data-note-en="said again — May 話." data-note-yue="又係 said — May 話。" data-hint-en="Look at &#x27;sad&#x27;. What should it be?" data-hint-yue="睇下「sad」，諗下應該點改？">sad</span><span class="flip-popup" role="tooltip"></span></span> next time she will <span class="flip-wrap"><span class="flip" tabindex="0" role="button" aria-expanded="false" data-w="focus cook a meal" data-r="focus when she cooks a meal" data-note-en="focus when &hellip; / concentrate on cooking — not focus cook." data-note-yue="focus when &hellip;／concentrate on cooking — 唔係 focus cook。" data-hint-en="Look at &#x27;cook&#x27;. What should it be?" data-hint-yue="睇下「cook」，諗下應該點改？">focus cook a meal</span><span class="flip-popup" role="tooltip"></span></span>.</p>
       </div>
     </section>
 
@@ -276,7 +286,7 @@
       </div>
     </section>
   </main>
-  <script>
+    <script>
 (function () {
   function decode(s) {
     var t = document.createElement('textarea');
@@ -284,37 +294,21 @@
     return t.value;
   }
 
-  function hideComment(wrap) {
-    if (!wrap) return;
-    var flip = wrap.querySelector('.flip');
-    var popup = wrap.querySelector('.flip-popup');
-    if (flip) flip.classList.remove('show-note');
-    if (flip) flip.setAttribute('aria-expanded', 'false');
-    if (popup) popup.classList.remove('show');
+  function getPopup(el) {
+    var wrap = el.closest ? el.closest('.flip-wrap') : el.parentElement;
+    return wrap ? wrap.querySelector('.flip-popup') : null;
   }
 
-  function hideAllComments(exceptWrap) {
-    document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-      if (wrap === exceptWrap) return;
-      hideComment(wrap);
-    });
-  }
-
-  function openComment(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
-    if (!popup) return;
-    hideAllComments(wrap);
-    el.classList.add('show-note');
-    el.setAttribute('aria-expanded', 'true');
-    fillPopup(popup, el);
-    popup.classList.add('show');
-  }
-
-  function fillPopup(popup, el) {
-    var en = decode(el.getAttribute('data-note-en') || '');
-    var yue = decode(el.getAttribute('data-note-yue') || '');
+  function fillPopup(popup, el, state) {
+    var enAttr = state === 1 ? 'data-hint-en' : 'data-note-en';
+    var yueAttr = state === 1 ? 'data-hint-yue' : 'data-note-yue';
+    var en = decode(el.getAttribute(enAttr) || '');
+    var yue = decode(el.getAttribute(yueAttr) || '');
     popup.innerHTML = '';
+    var title = document.createElement('p');
+    title.className = 'note-title';
+    title.textContent = state === 1 ? 'Hint \u00b7 \u63d0\u793a' : 'Explanation \u00b7 \u89e3\u91cb';
+    popup.appendChild(title);
     if (en) {
       var pEn = document.createElement('p');
       pEn.className = 'note-en';
@@ -324,85 +318,97 @@
     if (yue) {
       var pYue = document.createElement('p');
       pYue.className = 'note-yue';
-      pYue.innerHTML = '<span class="lang-tag">粵</span>' + yue;
+      pYue.innerHTML = '<span class="lang-tag">\u7CB5</span>' + yue;
       popup.appendChild(pYue);
     }
   }
 
-  function syncClass(el) {
-    var w = el.getAttribute('data-w');
-    var r = el.getAttribute('data-r');
-    if (!w || !r) return;
-    w = decode(w);
-    r = decode(r);
-    el.classList.toggle('show-correct', el.textContent === r);
-  }
-
-  function resetFlip(el) {
-    var w = el.getAttribute('data-w');
-    if (!w) return;
-    el.textContent = decode(w);
-    el.classList.remove('show-note');
-    el.setAttribute('aria-expanded', 'false');
-    syncClass(el);
-    var popup = el.parentElement && el.parentElement.querySelector('.flip-popup');
-    if (popup) popup.classList.remove('show');
-  }
-
-  function handleFlip(el) {
-    var wrap = el.parentElement;
-    var popup = wrap && wrap.querySelector('.flip-popup');
+  function paint(el, state) {
     var w = decode(el.getAttribute('data-w') || '');
     var r = decode(el.getAttribute('data-r') || '');
     if (!w || !r) return;
-
-    var isGreen = el.textContent === r;
-    var commentOpen = popup && popup.classList.contains('show');
-
-    if (!isGreen) {
-      hideAllComments(wrap);
-      el.textContent = r;
-      syncClass(el);
-      openComment(el);
-      return;
+    el.setAttribute('data-state', String(state));
+    el.textContent = state === 2 ? r : w;
+    el.classList.toggle('show-correct', state === 2);
+    el.classList.toggle('show-hint', state === 1);
+    el.classList.toggle('show-note', state !== 0);
+    el.setAttribute('aria-expanded', state === 0 ? 'false' : 'true');
+    var popup = getPopup(el);
+    if (!popup) return;
+    if (state === 0) {
+      popup.classList.remove('show');
+      popup.innerHTML = '';
+    } else {
+      fillPopup(popup, el, state);
+      popup.classList.add('show');
     }
+  }
 
-    if (!commentOpen) {
-      openComment(el);
-      return;
-    }
+  function stateOf(el) {
+    var s = parseInt(el.getAttribute('data-state') || '0', 10);
+    return isNaN(s) ? 0 : s;
+  }
 
-    resetFlip(el);
+  function closeOthers(exceptEl) {
+    document.querySelectorAll('.flip').forEach(function (other) {
+      if (other === exceptEl) return;
+      var popup = getPopup(other);
+      if (popup) popup.classList.remove('show');
+      var st = stateOf(other);
+      if (st === 1) {
+        other.setAttribute('data-state', '0');
+        other.textContent = decode(other.getAttribute('data-w') || '');
+        other.classList.remove('show-hint', 'show-note');
+        other.setAttribute('aria-expanded', 'false');
+      } else if (st === 2) {
+        other.classList.remove('show-note');
+      }
+    });
+  }
+
+  function advance(el) {
+    var st = stateOf(el);
+    var next = st === 0 ? 1 : (st === 1 ? 2 : 0);
+    closeOthers(el);
+    paint(el, next);
   }
 
   document.querySelectorAll('.flip').forEach(function (el) {
     var w = el.getAttribute('data-w');
     if (w) el.textContent = decode(w);
-    syncClass(el);
+    el.setAttribute('data-state', '0');
+    el.setAttribute('aria-expanded', 'false');
     el.addEventListener('click', function (e) {
       e.stopPropagation();
-      handleFlip(el);
+      advance(el);
     });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleFlip(el);
+        advance(el);
       }
     });
   });
 
-  document.querySelectorAll('.flip-wrap').forEach(function (wrap) {
-    var popup = wrap.querySelector('.flip-popup');
-    if (!popup) return;
+  document.querySelectorAll('.flip-popup').forEach(function (popup) {
     popup.addEventListener('click', function (e) {
       e.stopPropagation();
-      hideComment(wrap);
+      var wrap = popup.parentElement;
+      var flip = wrap && wrap.querySelector('.flip');
+      if (!flip) return;
+      if (stateOf(flip) === 2) {
+        popup.classList.remove('show');
+        flip.classList.remove('show-note');
+        flip.setAttribute('aria-expanded', 'true');
+      } else {
+        paint(flip, 0);
+      }
     });
   });
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest('.flip-wrap')) return;
-    hideAllComments(null);
+    if (e.target && e.target.closest && e.target.closest('.flip-wrap')) return;
+    closeOthers(null);
   });
 })();
   </script>
